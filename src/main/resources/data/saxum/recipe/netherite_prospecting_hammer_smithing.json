@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "#minecraft:netherite_tool_materials",
+  "base": "saxum:diamond_prospecting_hammer",
+  "result": {
+    "id": "saxum:netherite_prospecting_hammer"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}

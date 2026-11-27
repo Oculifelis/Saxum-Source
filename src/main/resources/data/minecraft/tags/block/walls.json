@@ -1,0 +1,24 @@
+{
+  "values": [
+    "saxum:seepstone_wall",
+    "saxum:seepstone_cobble_wall",
+    "saxum:mossy_seepstone_cobble_wall",
+    "saxum:polished_seepstone_wall",
+    "saxum:seepstone_brick_wall",
+    "saxum:shearslate_wall",
+    "saxum:shearslate_cobble_wall",
+    "saxum:mossy_shearslate_cobble_wall",
+    "saxum:polished_shearslate_wall",
+    "saxum:shearslate_brick_wall",
+    "saxum:lustrine_wall",
+    "saxum:lustrine_cobble_wall",
+    "saxum:mossy_lustrine_cobble_wall",
+    "saxum:polished_lustrine_wall",
+    "saxum:lustrine_brick_wall",
+    "saxum:hearthrock_wall",
+    "saxum:hearthrock_cobble_wall",
+    "saxum:mossy_hearthrock_cobble_wall",
+    "saxum:polished_hearthrock_wall",
+    "saxum:hearthrock_brick_wall"
+  ]
+}

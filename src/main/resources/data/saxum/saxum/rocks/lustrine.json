@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    "saxum:lustrine",
+    "saxum:lustrine_cobble",
+    "saxum:mossy_lustrine_cobble",
+    "saxum:polished_lustrine",
+    "saxum:lustrine_bricks",
+    "saxum:cracked_lustrine_bricks",
+    "saxum:mossy_lustrine_bricks",
+    "saxum:lustrine_tiles",
+    "saxum:chiseled_lustrine",
+    "saxum:lustrine_pillar",
+    "saxum:lustrine_stairs",
+    "saxum:lustrine_slab",
+    "saxum:lustrine_wall",
+    "saxum:lustrine_cobble_stairs",
+    "saxum:lustrine_cobble_slab",
+    "saxum:lustrine_cobble_wall",
+    "saxum:mossy_lustrine_cobble_stairs",
+    "saxum:mossy_lustrine_cobble_slab",
+    "saxum:mossy_lustrine_cobble_wall",
+    "saxum:polished_lustrine_stairs",
+    "saxum:polished_lustrine_slab",
+    "saxum:polished_lustrine_wall",
+    "saxum:lustrine_brick_stairs",
+    "saxum:lustrine_brick_slab",
+    "saxum:lustrine_brick_wall"
+  ],
+  "kind": "saxum.kind.metamorphic",
+  "traits": [],
+  "sample": "saxum:lustrine_sample"
+}

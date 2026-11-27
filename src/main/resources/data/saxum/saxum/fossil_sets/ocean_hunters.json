@@ -1,0 +1,10 @@
+{
+  "name": "saxum.fossil_set.ocean_hunters",
+  "pieces": [
+    "saxum:shark_tooth",
+    "saxum:fish_fossil",
+    "saxum:belemnite_fossil"
+  ],
+  "radius": 4,
+  "reward": "saxum:fossil_set/ocean_hunters"
+}

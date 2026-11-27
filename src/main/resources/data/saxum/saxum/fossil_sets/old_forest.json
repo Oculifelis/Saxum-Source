@@ -1,0 +1,10 @@
+{
+  "name": "saxum.fossil_set.old_forest",
+  "pieces": [
+    "saxum:fern_fossil",
+    "saxum:amber_insect",
+    "saxum:ginkgo_fossil"
+  ],
+  "radius": 4,
+  "reward": "saxum:fossil_set/old_forest"
+}

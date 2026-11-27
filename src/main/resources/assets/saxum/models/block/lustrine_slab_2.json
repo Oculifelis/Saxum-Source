@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "saxum:block/lustrine_2",
+    "top": "saxum:block/lustrine_2",
+    "side": "saxum:block/lustrine_2"
+  }
+}

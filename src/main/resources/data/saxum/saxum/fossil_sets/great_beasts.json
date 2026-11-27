@@ -1,0 +1,10 @@
+{
+  "name": "saxum.fossil_set.great_beasts",
+  "pieces": [
+    "saxum:raptor_claw",
+    "saxum:mammoth_tusk",
+    "saxum:dinosaur_egg_fossil"
+  ],
+  "radius": 4,
+  "reward": "saxum:fossil_set/great_beasts"
+}

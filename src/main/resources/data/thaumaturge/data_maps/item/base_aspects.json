@@ -1,0 +1,2882 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "values": {
+    "saxum:seepstone": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_cobble": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_cobble_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_cobble_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_cobble_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_seepstone_cobble": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_seepstone_cobble_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_seepstone_cobble_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_seepstone_cobble_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_seepstone": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_seepstone_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_seepstone_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_seepstone_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_brick_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_brick_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_brick_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:cracked_seepstone_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_seepstone_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_tiles": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:chiseled_seepstone": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_pillar": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_sample": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:cognitio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_cobble": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_cobble_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_cobble_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_cobble_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_shearslate_cobble": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_shearslate_cobble_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_shearslate_cobble_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_shearslate_cobble_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_shearslate": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_shearslate_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_shearslate_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_shearslate_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_brick_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_brick_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_brick_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:cracked_shearslate_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_shearslate_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_tiles": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:chiseled_shearslate": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_pillar": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_sample": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:cognitio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_cobble": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_cobble_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_cobble_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_cobble_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_lustrine_cobble": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_lustrine_cobble_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_lustrine_cobble_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_lustrine_cobble_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_lustrine": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_lustrine_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_lustrine_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_lustrine_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_brick_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_brick_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_brick_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:cracked_lustrine_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_lustrine_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_tiles": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:chiseled_lustrine": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_pillar": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:lustrine_sample": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:cognitio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:hearthrock": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:hearthrock_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:hearthrock_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:hearthrock_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:hearthrock_cobble": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:hearthrock_cobble_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:hearthrock_cobble_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:hearthrock_cobble_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_hearthrock_cobble": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_hearthrock_cobble_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_hearthrock_cobble_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_hearthrock_cobble_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_hearthrock": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:polished_hearthrock_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_hearthrock_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_hearthrock_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:hearthrock_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:hearthrock_brick_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:hearthrock_brick_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:hearthrock_brick_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:cracked_hearthrock_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_hearthrock_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:hearthrock_tiles": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:chiseled_hearthrock": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:hearthrock_pillar": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:hearthrock_sample": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:cognitio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:flint_prospecting_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:sensus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:copper_prospecting_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:sensus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:iron_prospecting_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:sensus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:gold_prospecting_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:sensus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:diamond_prospecting_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:sensus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:netherite_prospecting_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:sensus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:bronze_prospecting_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:sensus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:brass_prospecting_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:sensus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:steel_prospecting_hammer": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:instrumentum",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:sensus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:ammonite_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:trilobite_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:fern_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:fish_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:crinoid_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:sea_urchin_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shark_tooth": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:amber_insect": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:raptor_claw": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mammoth_tusk": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:nautilus_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:belemnite_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:coral_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:ginkgo_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:sand_dollar_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:dinosaur_egg_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:seepstone_fossil": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:mortuus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shearslate_tile": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:field_journal": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:cognitio",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:shell": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:praemunio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:pyrite_cube": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:calcite_crystal": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:olivine": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    }
+  }
+}

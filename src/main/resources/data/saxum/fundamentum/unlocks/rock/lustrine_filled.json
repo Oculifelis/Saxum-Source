@@ -1,0 +1,8 @@
+{
+  "name": "unlock.saxum.rock.lustrine_filled",
+  "icon": "saxum:chiseled_lustrine",
+  "hidden": false,
+  "parents": [
+    "saxum:rock/lustrine"
+  ]
+}

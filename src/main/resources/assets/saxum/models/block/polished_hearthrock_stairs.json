@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "saxum:block/polished_hearthrock",
+    "top": "saxum:block/polished_hearthrock",
+    "side": "saxum:block/polished_hearthrock"
+  }
+}

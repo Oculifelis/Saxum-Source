@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "saxum:block/polished_shearslate",
+    "top": "saxum:block/polished_shearslate",
+    "side": "saxum:block/polished_shearslate"
+  }
+}

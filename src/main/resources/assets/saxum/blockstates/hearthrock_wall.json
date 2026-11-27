@@ -1,0 +1,559 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "saxum:block/hearthrock_wall_post"
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_post_1"
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_post_2"
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_post_3"
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_post_4"
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_post_5"
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_post_6"
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_post_7"
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_post_8"
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_post_9"
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_post_10"
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_post_11"
+        }
+      ],
+      "when": {
+        "up": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/hearthrock_wall_side",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_1",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_2",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_3",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_4",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_5",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_6",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_7",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_8",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_9",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_10",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_11",
+          "uvlock": true
+        }
+      ],
+      "when": {
+        "north": "low"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/hearthrock_wall_side",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_1",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_2",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_3",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_4",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_5",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_6",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_7",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_8",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_9",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_10",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_11",
+          "uvlock": true,
+          "y": 90
+        }
+      ],
+      "when": {
+        "east": "low"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/hearthrock_wall_side",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_1",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_2",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_3",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_4",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_5",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_6",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_7",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_8",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_9",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_10",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_11",
+          "uvlock": true,
+          "y": 180
+        }
+      ],
+      "when": {
+        "south": "low"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/hearthrock_wall_side",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_1",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_2",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_3",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_4",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_5",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_6",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_7",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_8",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_9",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_10",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_11",
+          "uvlock": true,
+          "y": 270
+        }
+      ],
+      "when": {
+        "west": "low"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_1",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_2",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_3",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_4",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_5",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_6",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_7",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_8",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_9",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_10",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_11",
+          "uvlock": true
+        }
+      ],
+      "when": {
+        "north": "tall"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_1",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_2",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_3",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_4",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_5",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_6",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_7",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_8",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_9",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_10",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_11",
+          "uvlock": true,
+          "y": 90
+        }
+      ],
+      "when": {
+        "east": "tall"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_1",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_2",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_3",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_4",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_5",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_6",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_7",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_8",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_9",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_10",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_11",
+          "uvlock": true,
+          "y": 180
+        }
+      ],
+      "when": {
+        "south": "tall"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_1",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_2",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_3",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_4",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_5",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_6",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_7",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_8",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_9",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_10",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/hearthrock_wall_side_tall_11",
+          "uvlock": true,
+          "y": 270
+        }
+      ],
+      "when": {
+        "west": "tall"
+      }
+    }
+  ]
+}

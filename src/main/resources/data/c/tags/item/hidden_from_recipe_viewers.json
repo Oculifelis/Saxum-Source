@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "metallurgy"
+      }
+    }
+  ],
+  "values": [
+    "saxum:bronze_prospecting_hammer",
+    "saxum:brass_prospecting_hammer",
+    "saxum:steel_prospecting_hammer"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_hearthrock"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_1"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_2"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_3"
+      }
+    ]
+  }
+}

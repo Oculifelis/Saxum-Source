@@ -1,0 +1,10 @@
+{
+  "name": "saxum.fossil_set.deep_reef",
+  "pieces": [
+    "saxum:coral_fossil",
+    "saxum:nautilus_fossil",
+    "saxum:sand_dollar_fossil"
+  ],
+  "radius": 4,
+  "reward": "saxum:fossil_set/deep_reef"
+}

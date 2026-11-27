@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:polished_hearthrock",
+  "result": {
+    "count": 1,
+    "id": "saxum:hearthrock_tiles"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "saxum:block/fern_fossil"
+    },
+    "facing=east": {
+      "model": "saxum:block/fern_fossil",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "saxum:block/fern_fossil",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "saxum:block/fern_fossil",
+      "y": 270
+    }
+  }
+}

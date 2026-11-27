@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:seepstone_cobble",
+  "result": {
+    "count": 1,
+    "id": "saxum:seepstone_cobble_stairs"
+  }
+}

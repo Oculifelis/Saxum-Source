@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/seepstone_cobble"
+      },
+      {
+        "model": "saxum:block/seepstone_cobble_1"
+      },
+      {
+        "model": "saxum:block/seepstone_cobble_2"
+      },
+      {
+        "model": "saxum:block/seepstone_cobble_3"
+      }
+    ]
+  }
+}

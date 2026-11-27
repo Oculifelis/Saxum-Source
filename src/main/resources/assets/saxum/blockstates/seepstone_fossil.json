@@ -1,0 +1,180 @@
+{
+  "variants": {
+    "dusted=0": [
+      {
+        "model": "saxum:block/seepstone_fossil_0"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_1"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_2"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_3"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_4"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_5"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_6"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_7"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_8"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_9"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_10"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_11"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_12"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_0_13"
+      }
+    ],
+    "dusted=1": [
+      {
+        "model": "saxum:block/seepstone_fossil_1"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_1"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_2"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_3"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_4"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_5"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_6"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_7"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_8"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_9"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_10"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_11"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_12"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_1_13"
+      }
+    ],
+    "dusted=2": [
+      {
+        "model": "saxum:block/seepstone_fossil_2"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_1"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_2"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_3"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_4"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_5"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_6"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_7"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_8"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_9"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_10"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_11"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_12"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_2_13"
+      }
+    ],
+    "dusted=3": [
+      {
+        "model": "saxum:block/seepstone_fossil_3"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_1"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_2"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_3"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_4"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_5"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_6"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_7"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_8"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_9"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_10"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_11"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_12"
+      },
+      {
+        "model": "saxum:block/seepstone_fossil_3_13"
+      }
+    ]
+  }
+}

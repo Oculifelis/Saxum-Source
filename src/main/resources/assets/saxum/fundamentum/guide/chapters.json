@@ -1,0 +1,12 @@
+{
+  "title": "Saxum",
+  "icon": "saxum:field_journal",
+  "chapters": [
+    {
+      "id": "saxum:overview",
+      "title": "Saxum",
+      "icon": "saxum:field_journal",
+      "order": 1
+    }
+  ]
+}

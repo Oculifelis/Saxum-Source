@@ -1,0 +1,30 @@
+{
+  "name": "saxum.province.marble_hollow",
+  "ore_note": "saxum.province.marble_hollow.ores",
+  "main_rock": "saxum:lustrine",
+  "weight": 1,
+  "bands": [
+    {
+      "block": "saxum:lustrine",
+      "min_y": -10,
+      "max_y": 70,
+      "wave": 5.0,
+      "fold_amplitude": 6.0,
+      "fold_wavelength": 140.0
+    },
+    {
+      "block": "saxum:shearslate",
+      "min_y": -40,
+      "max_y": -12,
+      "wave": 2.0,
+      "fold_amplitude": 0.0,
+      "fold_wavelength": 0.0
+    }
+  ],
+  "extra_features": [
+    "saxum:extra/lapis",
+    "saxum:extra/gold"
+  ],
+  "boulder_chance": 0.1,
+  "boulder_block": "saxum:lustrine"
+}

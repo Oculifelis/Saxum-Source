@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "saxum:shearslate",
+    "saxum:shearslate_cobble",
+    "saxum:mossy_shearslate_cobble",
+    "saxum:polished_shearslate",
+    "saxum:shearslate_bricks",
+    "saxum:cracked_shearslate_bricks",
+    "saxum:mossy_shearslate_bricks",
+    "saxum:shearslate_tiles",
+    "saxum:chiseled_shearslate",
+    "saxum:shearslate_pillar",
+    "saxum:shearslate_stairs",
+    "saxum:shearslate_slab",
+    "saxum:shearslate_wall",
+    "saxum:shearslate_cobble_stairs",
+    "saxum:shearslate_cobble_slab",
+    "saxum:shearslate_cobble_wall",
+    "saxum:mossy_shearslate_cobble_stairs",
+    "saxum:mossy_shearslate_cobble_slab",
+    "saxum:mossy_shearslate_cobble_wall",
+    "saxum:polished_shearslate_stairs",
+    "saxum:polished_shearslate_slab",
+    "saxum:polished_shearslate_wall",
+    "saxum:shearslate_brick_stairs",
+    "saxum:shearslate_brick_slab",
+    "saxum:shearslate_brick_wall"
+  ],
+  "kind": "saxum.kind.metamorphic",
+  "traits": [
+    "saxum:cleaving"
+  ],
+  "sample": "saxum:shearslate_sample"
+}

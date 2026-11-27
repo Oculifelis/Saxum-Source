@@ -1,0 +1,24 @@
+{
+  "values": [
+    "saxum:seepstone_stairs",
+    "saxum:seepstone_cobble_stairs",
+    "saxum:mossy_seepstone_cobble_stairs",
+    "saxum:polished_seepstone_stairs",
+    "saxum:seepstone_brick_stairs",
+    "saxum:shearslate_stairs",
+    "saxum:shearslate_cobble_stairs",
+    "saxum:mossy_shearslate_cobble_stairs",
+    "saxum:polished_shearslate_stairs",
+    "saxum:shearslate_brick_stairs",
+    "saxum:lustrine_stairs",
+    "saxum:lustrine_cobble_stairs",
+    "saxum:mossy_lustrine_cobble_stairs",
+    "saxum:polished_lustrine_stairs",
+    "saxum:lustrine_brick_stairs",
+    "saxum:hearthrock_stairs",
+    "saxum:hearthrock_cobble_stairs",
+    "saxum:mossy_hearthrock_cobble_stairs",
+    "saxum:polished_hearthrock_stairs",
+    "saxum:hearthrock_brick_stairs"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/shearslate"
+      },
+      {
+        "model": "saxum:block/shearslate_1"
+      },
+      {
+        "model": "saxum:block/shearslate_2"
+      },
+      {
+        "model": "saxum:block/shearslate_3"
+      },
+      {
+        "model": "saxum:block/shearslate_4"
+      },
+      {
+        "model": "saxum:block/shearslate_5"
+      }
+    ]
+  }
+}

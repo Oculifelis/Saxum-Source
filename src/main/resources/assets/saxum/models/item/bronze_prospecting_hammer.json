@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "saxum:item/bronze_prospecting_hammer"
+  }
+}

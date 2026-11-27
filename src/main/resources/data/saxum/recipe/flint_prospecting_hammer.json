@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "#saxum:flint_tool_materials",
+    "#": "minecraft:stick"
+  },
+  "pattern": [
+    "XXX",
+    "X#X",
+    " # "
+  ],
+  "result": {
+    "count": 1,
+    "id": "saxum:flint_prospecting_hammer"
+  }
+}

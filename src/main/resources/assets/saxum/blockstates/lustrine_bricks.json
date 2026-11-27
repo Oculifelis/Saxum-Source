@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/lustrine_bricks"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_1"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_2"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_3"
+      }
+    ]
+  }
+}

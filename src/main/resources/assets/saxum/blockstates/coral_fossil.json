@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "saxum:block/coral_fossil"
+    },
+    "facing=east": {
+      "model": "saxum:block/coral_fossil",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "saxum:block/coral_fossil",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "saxum:block/coral_fossil",
+      "y": 270
+    }
+  }
+}

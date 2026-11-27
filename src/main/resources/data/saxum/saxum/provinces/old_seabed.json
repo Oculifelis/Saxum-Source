@@ -1,0 +1,33 @@
+{
+  "name": "saxum.province.old_seabed",
+  "ore_note": "saxum.province.old_seabed.ores",
+  "main_rock": "saxum:seepstone",
+  "weight": 1,
+  "bands": [
+    {
+      "block": "saxum:seepstone",
+      "min_y": 20,
+      "max_y": 90,
+      "wave": 6.0,
+      "fold_amplitude": 4.0,
+      "fold_wavelength": 160.0
+    },
+    {
+      "block": "saxum:shearslate",
+      "min_y": -10,
+      "max_y": 16,
+      "wave": 3.0,
+      "fold_amplitude": 0.0,
+      "fold_wavelength": 0.0
+    }
+  ],
+  "extra_features": [
+    "saxum:extra/coal",
+    "saxum:extra/clay"
+  ],
+  "boulder_chance": 0.1,
+  "boulder_block": "saxum:seepstone",
+  "fossil_chance": 0.35,
+  "fossil_block": "saxum:seepstone_fossil",
+  "fossil_host": "saxum:seepstone"
+}

@@ -1,0 +1,14 @@
+build/
+.gradle/
+run/
+run-server/
+run-gametest/
+*.log
+*.out
+libs/
+localrepo/
+/NOTES.md
+/DECISIONS.md
+review/
+.idea/
+__pycache__/

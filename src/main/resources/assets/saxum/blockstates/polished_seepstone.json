@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_seepstone"
+      },
+      {
+        "model": "saxum:block/polished_seepstone_1"
+      },
+      {
+        "model": "saxum:block/polished_seepstone_2"
+      },
+      {
+        "model": "saxum:block/polished_seepstone_3"
+      }
+    ]
+  }
+}

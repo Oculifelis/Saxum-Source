@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/hearthrock_brick_slab"
+      },
+      {
+        "model": "saxum:block/hearthrock_brick_slab_1"
+      },
+      {
+        "model": "saxum:block/hearthrock_brick_slab_2"
+      },
+      {
+        "model": "saxum:block/hearthrock_brick_slab_3"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/hearthrock_bricks"
+      },
+      {
+        "model": "saxum:block/hearthrock_bricks_1"
+      },
+      {
+        "model": "saxum:block/hearthrock_bricks_2"
+      },
+      {
+        "model": "saxum:block/hearthrock_bricks_3"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/hearthrock_brick_slab_top"
+      },
+      {
+        "model": "saxum:block/hearthrock_brick_slab_top_1"
+      },
+      {
+        "model": "saxum:block/hearthrock_brick_slab_top_2"
+      },
+      {
+        "model": "saxum:block/hearthrock_brick_slab_top_3"
+      }
+    ]
+  }
+}

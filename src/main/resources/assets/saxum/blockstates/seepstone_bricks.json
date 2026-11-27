@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/seepstone_bricks"
+      },
+      {
+        "model": "saxum:block/seepstone_bricks_1"
+      },
+      {
+        "model": "saxum:block/seepstone_bricks_2"
+      },
+      {
+        "model": "saxum:block/seepstone_bricks_3"
+      }
+    ]
+  }
+}

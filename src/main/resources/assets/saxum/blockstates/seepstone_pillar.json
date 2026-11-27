@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "saxum:block/seepstone_pillar"
+    },
+    "axis=z": {
+      "model": "saxum:block/seepstone_pillar_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "saxum:block/seepstone_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

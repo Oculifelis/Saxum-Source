@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "saxum:block/shark_tooth"
+    },
+    "facing=east": {
+      "model": "saxum:block/shark_tooth",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "saxum:block/shark_tooth",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "saxum:block/shark_tooth",
+      "y": 270
+    }
+  }
+}

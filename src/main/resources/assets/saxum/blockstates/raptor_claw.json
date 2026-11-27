@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "saxum:block/raptor_claw"
+    },
+    "facing=east": {
+      "model": "saxum:block/raptor_claw",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "saxum:block/raptor_claw",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "saxum:block/raptor_claw",
+      "y": 270
+    }
+  }
+}

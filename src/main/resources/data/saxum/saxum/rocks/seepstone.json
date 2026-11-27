@@ -1,0 +1,35 @@
+{
+  "blocks": [
+    "saxum:seepstone",
+    "saxum:seepstone_cobble",
+    "saxum:mossy_seepstone_cobble",
+    "saxum:polished_seepstone",
+    "saxum:seepstone_bricks",
+    "saxum:cracked_seepstone_bricks",
+    "saxum:mossy_seepstone_bricks",
+    "saxum:seepstone_tiles",
+    "saxum:chiseled_seepstone",
+    "saxum:seepstone_pillar",
+    "saxum:seepstone_stairs",
+    "saxum:seepstone_slab",
+    "saxum:seepstone_wall",
+    "saxum:seepstone_cobble_stairs",
+    "saxum:seepstone_cobble_slab",
+    "saxum:seepstone_cobble_wall",
+    "saxum:mossy_seepstone_cobble_stairs",
+    "saxum:mossy_seepstone_cobble_slab",
+    "saxum:mossy_seepstone_cobble_wall",
+    "saxum:polished_seepstone_stairs",
+    "saxum:polished_seepstone_slab",
+    "saxum:polished_seepstone_wall",
+    "saxum:seepstone_brick_stairs",
+    "saxum:seepstone_brick_slab",
+    "saxum:seepstone_brick_wall",
+    "saxum:seepstone_fossil"
+  ],
+  "kind": "saxum.kind.sedimentary",
+  "traits": [
+    "saxum:porous"
+  ],
+  "sample": "saxum:seepstone_sample"
+}

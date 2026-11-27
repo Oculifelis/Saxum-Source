@@ -1,0 +1,191 @@
+{
+  "id": "saxum:field_journal",
+  "title": "Field Journal",
+  "subtitle": "Saxum",
+  "style": "fundamentum:lab_notebook",
+  "icon": "saxum:field_journal",
+  "intro": "Notes on the rocks, provinces and fossils found underground. Rock pages open as samples come in.",
+  "categories": [
+    {
+      "id": "rocks",
+      "title": "Rocks",
+      "icon": "saxum:seepstone_sample"
+    },
+    {
+      "id": "provinces",
+      "title": "Provinces",
+      "icon": "saxum:iron_prospecting_hammer"
+    },
+    {
+      "id": "fossils",
+      "title": "Fossils",
+      "icon": "saxum:ammonite_fossil"
+    }
+  ],
+  "entries": [
+    {
+      "id": "saxum:seepstone",
+      "category": "rocks",
+      "title": "Seepstone",
+      "subtitle": "Sedimentary",
+      "icon": "saxum:seepstone",
+      "order": 1,
+      "unlock": "saxum:rock/seepstone",
+      "facts": [
+        "A soft, porous seabed rock. Dripstone grows twice as fast under it.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:shearslate",
+      "category": "rocks",
+      "title": "Shearslate",
+      "subtitle": "Metamorphic",
+      "icon": "saxum:shearslate",
+      "order": 2,
+      "unlock": "saxum:rock/shearslate",
+      "facts": [
+        "A slate that splits into thin tiles when mined.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:lustrine",
+      "category": "rocks",
+      "title": "Lustrine",
+      "subtitle": "Metamorphic",
+      "icon": "saxum:lustrine",
+      "order": 3,
+      "unlock": "saxum:rock/lustrine",
+      "facts": [
+        "A pale marble with a faint shimmer. Its polished forms give off a little light.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:hearthrock",
+      "category": "rocks",
+      "title": "Hearthrock",
+      "subtitle": "Igneous",
+      "icon": "saxum:hearthrock",
+      "order": 4,
+      "unlock": "saxum:rock/hearthrock",
+      "facts": [
+        "A dark rock that holds heat. Furnaces on it cook faster.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:province_old_seabed",
+      "category": "provinces",
+      "title": "Old Seabed",
+      "subtitle": "Seepstone",
+      "icon": "saxum:seepstone",
+      "order": 5,
+      "unlock": "saxum:province/old_seabed",
+      "facts": [
+        "The main rock here is Seepstone.",
+        "Coal and clay sit in the soft seabed rock. Fossils are common."
+      ]
+    },
+    {
+      "id": "saxum:province_folded_belt",
+      "category": "provinces",
+      "title": "Folded Belt",
+      "subtitle": "Shearslate",
+      "icon": "saxum:shearslate",
+      "order": 6,
+      "unlock": "saxum:province/folded_belt",
+      "facts": [
+        "The main rock here is Shearslate.",
+        "Iron and copper run through the folded slate."
+      ]
+    },
+    {
+      "id": "saxum:province_marble_hollow",
+      "category": "provinces",
+      "title": "Marble Hollow",
+      "subtitle": "Lustrine",
+      "icon": "saxum:lustrine",
+      "order": 7,
+      "unlock": "saxum:province/marble_hollow",
+      "facts": [
+        "The main rock here is Lustrine.",
+        "Lapis and gold sit in the pale marble."
+      ]
+    },
+    {
+      "id": "saxum:province_deep_root",
+      "category": "provinces",
+      "title": "Deep Root",
+      "subtitle": "Hearthrock",
+      "icon": "saxum:hearthrock",
+      "order": 8,
+      "unlock": "saxum:province/deep_root",
+      "facts": [
+        "The main rock here is Hearthrock.",
+        "Redstone and diamond lie deep in the dark basalt-like rock."
+      ]
+    },
+    {
+      "id": "saxum:set_sea_floor",
+      "category": "fossils",
+      "title": "Sea Floor",
+      "subtitle": "Fossil Set",
+      "icon": "saxum:ammonite_fossil",
+      "order": 9,
+      "facts": [
+        "Pieces: Ammonite Fossil, Trilobite Fossil, Crinoid Fossil, Sea Urchin Fossil.",
+        "Placing every piece within 4 blocks of the others completes the set once."
+      ]
+    },
+    {
+      "id": "saxum:set_old_forest",
+      "category": "fossils",
+      "title": "Old Forest",
+      "subtitle": "Fossil Set",
+      "icon": "saxum:fern_fossil",
+      "order": 10,
+      "facts": [
+        "Pieces: Fern Fossil, Amber Insect, Ginkgo Fossil.",
+        "Placing every piece within 4 blocks of the others completes the set once."
+      ]
+    },
+    {
+      "id": "saxum:set_great_beasts",
+      "category": "fossils",
+      "title": "Great Beasts",
+      "subtitle": "Fossil Set",
+      "icon": "saxum:raptor_claw",
+      "order": 11,
+      "facts": [
+        "Pieces: Raptor Claw, Mammoth Tusk, Dinosaur Egg Fossil.",
+        "Placing every piece within 4 blocks of the others completes the set once."
+      ]
+    },
+    {
+      "id": "saxum:set_ocean_hunters",
+      "category": "fossils",
+      "title": "Ocean Hunters",
+      "subtitle": "Fossil Set",
+      "icon": "saxum:shark_tooth",
+      "order": 12,
+      "facts": [
+        "Pieces: Shark Tooth, Fish Fossil, Belemnite Fossil.",
+        "Placing every piece within 4 blocks of the others completes the set once."
+      ]
+    },
+    {
+      "id": "saxum:set_deep_reef",
+      "category": "fossils",
+      "title": "Deep Reef",
+      "subtitle": "Fossil Set",
+      "icon": "saxum:coral_fossil",
+      "order": 13,
+      "facts": [
+        "Pieces: Coral Fossil, Nautilus Fossil, Sand Dollar Fossil.",
+        "Placing every piece within 4 blocks of the others completes the set once."
+      ]
+    }
+  ]
+}

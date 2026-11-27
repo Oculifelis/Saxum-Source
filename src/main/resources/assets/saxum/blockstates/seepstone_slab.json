@@ -1,0 +1,82 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/seepstone_slab"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_1"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_2"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_3"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_4"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_5"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_6"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_7"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/seepstone"
+      },
+      {
+        "model": "saxum:block/seepstone_1"
+      },
+      {
+        "model": "saxum:block/seepstone_2"
+      },
+      {
+        "model": "saxum:block/seepstone_3"
+      },
+      {
+        "model": "saxum:block/seepstone_4"
+      },
+      {
+        "model": "saxum:block/seepstone_5"
+      },
+      {
+        "model": "saxum:block/seepstone_6"
+      },
+      {
+        "model": "saxum:block/seepstone_7"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/seepstone_slab_top"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_top_1"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_top_2"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_top_3"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_top_4"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_top_5"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_top_6"
+      },
+      {
+        "model": "saxum:block/seepstone_slab_top_7"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/hearthrock_cobble"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_1"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_2"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_3"
+      }
+    ]
+  }
+}

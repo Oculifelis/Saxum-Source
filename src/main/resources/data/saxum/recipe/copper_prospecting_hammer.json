@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "X": "#minecraft:copper_tool_materials",
+    "#": "minecraft:stick"
+  },
+  "pattern": [
+    "XXX",
+    "X#X",
+    " # "
+  ],
+  "result": {
+    "count": 1,
+    "id": "saxum:copper_prospecting_hammer"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/lustrine_cobble"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_1"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_2"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_3"
+      }
+    ]
+  }
+}

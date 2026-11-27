@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "saxum:hearthrock",
+    "saxum:hearthrock_cobble",
+    "saxum:mossy_hearthrock_cobble",
+    "saxum:polished_hearthrock",
+    "saxum:hearthrock_bricks",
+    "saxum:cracked_hearthrock_bricks",
+    "saxum:mossy_hearthrock_bricks",
+    "saxum:hearthrock_tiles",
+    "saxum:chiseled_hearthrock",
+    "saxum:hearthrock_pillar",
+    "saxum:hearthrock_stairs",
+    "saxum:hearthrock_slab",
+    "saxum:hearthrock_wall",
+    "saxum:hearthrock_cobble_stairs",
+    "saxum:hearthrock_cobble_slab",
+    "saxum:hearthrock_cobble_wall",
+    "saxum:mossy_hearthrock_cobble_stairs",
+    "saxum:mossy_hearthrock_cobble_slab",
+    "saxum:mossy_hearthrock_cobble_wall",
+    "saxum:polished_hearthrock_stairs",
+    "saxum:polished_hearthrock_slab",
+    "saxum:polished_hearthrock_wall",
+    "saxum:hearthrock_brick_stairs",
+    "saxum:hearthrock_brick_slab",
+    "saxum:hearthrock_brick_wall"
+  ],
+  "kind": "saxum.kind.igneous",
+  "traits": [
+    "saxum:heat_holding"
+  ],
+  "sample": "saxum:hearthrock_sample"
+}

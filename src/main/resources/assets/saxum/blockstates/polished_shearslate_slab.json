@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "saxum:block/polished_shearslate_slab"
+    },
+    "type=double": {
+      "model": "saxum:block/polished_shearslate"
+    },
+    "type=top": {
+      "model": "saxum:block/polished_shearslate_slab_top"
+    }
+  }
+}

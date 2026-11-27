@@ -1,0 +1,30 @@
+{
+  "name": "saxum.province.deep_root",
+  "ore_note": "saxum.province.deep_root.ores",
+  "main_rock": "saxum:hearthrock",
+  "weight": 1,
+  "bands": [
+    {
+      "block": "saxum:hearthrock",
+      "min_y": -64,
+      "max_y": 10,
+      "wave": 6.0,
+      "fold_amplitude": 8.0,
+      "fold_wavelength": 120.0
+    },
+    {
+      "block": "saxum:lustrine",
+      "min_y": 12,
+      "max_y": 40,
+      "wave": 3.0,
+      "fold_amplitude": 4.0,
+      "fold_wavelength": 120.0
+    }
+  ],
+  "extra_features": [
+    "saxum:extra/redstone",
+    "saxum:extra/diamond"
+  ],
+  "boulder_chance": 0.08,
+  "boulder_block": "saxum:hearthrock"
+}

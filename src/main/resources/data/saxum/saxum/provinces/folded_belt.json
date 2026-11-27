@@ -1,0 +1,30 @@
+{
+  "name": "saxum.province.folded_belt",
+  "ore_note": "saxum.province.folded_belt.ores",
+  "main_rock": "saxum:shearslate",
+  "weight": 1,
+  "bands": [
+    {
+      "block": "saxum:shearslate",
+      "min_y": -20,
+      "max_y": 80,
+      "wave": 4.0,
+      "fold_amplitude": 18.0,
+      "fold_wavelength": 96.0
+    },
+    {
+      "block": "saxum:seepstone",
+      "min_y": 40,
+      "max_y": 70,
+      "wave": 2.0,
+      "fold_amplitude": 10.0,
+      "fold_wavelength": 96.0
+    }
+  ],
+  "extra_features": [
+    "saxum:extra/iron",
+    "saxum:extra/copper"
+  ],
+  "boulder_chance": 0.12,
+  "boulder_block": "saxum:shearslate"
+}

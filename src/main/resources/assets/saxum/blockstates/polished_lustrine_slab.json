@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/polished_lustrine_slab"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_1"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_2"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_3"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/polished_lustrine"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_1"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_2"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_3"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/polished_lustrine_slab_top"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_1"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_2"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_3"
+      }
+    ]
+  }
+}

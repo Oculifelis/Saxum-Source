@@ -1,0 +1,11 @@
+{
+  "name": "saxum.fossil_set.sea_floor",
+  "pieces": [
+    "saxum:ammonite_fossil",
+    "saxum:trilobite_fossil",
+    "saxum:crinoid_fossil",
+    "saxum:sea_urchin_fossil"
+  ],
+  "radius": 4,
+  "reward": "saxum:fossil_set/sea_floor"
+}
