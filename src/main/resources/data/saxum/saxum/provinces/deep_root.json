@@ -23,7 +23,10 @@
   ],
   "extra_features": [
     "saxum:extra/redstone",
-    "saxum:extra/diamond"
+    "saxum:extra/diamond",
+    "saxum:extra/hearth_column",
+    "saxum:extra/deep_vents",
+    "saxum:extra/deep_root_geode"
   ],
   "boulder_chance": 0.08,
   "boulder_block": "saxum:hearthrock"

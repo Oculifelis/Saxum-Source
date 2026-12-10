@@ -20,9 +20,10 @@ public final class Saxum {
         SaxumRegistries.register(bus);
         bus.addListener((net.neoforged.neoforge.event.BlockEntityTypeAddBlocksEvent e) ->
                 e.modify(net.minecraft.world.level.block.entity.BlockEntityType.BRUSHABLE_BLOCK,
-                        com.oculifelis.saxum.registry.SaxumBlocks.SEEPSTONE_FOSSIL.get()));
+                        com.oculifelis.saxum.registry.SaxumBlocks.GUTTALITE_FOSSIL.get()));
         NeoForge.EVENT_BUS.addListener(SaxumData::onReload);
         NeoForge.EVENT_BUS.addListener(SaxumEvents::onPickup);
+        NeoForge.EVENT_BUS.addListener(SaxumEvents::onSpawnCheck);
     }
 
     public static Identifier id(String path) {

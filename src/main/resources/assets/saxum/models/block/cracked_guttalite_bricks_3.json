@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "saxum:block/cracked_guttalite_bricks_3"
+  }
+}

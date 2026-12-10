@@ -1,8 +1,0 @@
-{
-  "name": "unlock.saxum.rock.seepstone_filled",
-  "icon": "saxum:chiseled_seepstone",
-  "hidden": false,
-  "parents": [
-    "saxum:rock/seepstone"
-  ]
-}

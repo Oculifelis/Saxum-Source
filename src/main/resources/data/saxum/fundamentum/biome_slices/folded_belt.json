@@ -1,0 +1,10 @@
+{
+  "biome": "saxum:folded_belt",
+  "dimension": "minecraft:overworld",
+  "share": {
+    "with": "minecraft:windswept_hills",
+    "axis": "weirdness",
+    "side": "high"
+  },
+  "weight": 0.4
+}

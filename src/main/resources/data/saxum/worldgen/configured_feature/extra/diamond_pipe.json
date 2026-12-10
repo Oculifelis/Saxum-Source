@@ -1,0 +1,18 @@
+{
+  "type": "saxum:pipe",
+  "config": {
+    "rock": {
+      "Name": "saxum:siphonite"
+    },
+    "ore": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:diamond_ore"
+      }
+    },
+    "ore_chance": 0.03,
+    "radius": 2,
+    "min_y": -58,
+    "below_surface": 8
+  }
+}

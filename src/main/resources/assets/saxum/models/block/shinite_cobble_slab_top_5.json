@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "saxum:block/shinite_cobble_5",
+    "top": "saxum:block/shinite_cobble_5",
+    "side": "saxum:block/shinite_cobble_5"
+  }
+}

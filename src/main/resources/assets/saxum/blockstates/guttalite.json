@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/guttalite"
+      },
+      {
+        "model": "saxum:block/guttalite_1"
+      },
+      {
+        "model": "saxum:block/guttalite_2"
+      },
+      {
+        "model": "saxum:block/guttalite_3"
+      },
+      {
+        "model": "saxum:block/guttalite_4"
+      },
+      {
+        "model": "saxum:block/guttalite_5"
+      },
+      {
+        "model": "saxum:block/guttalite_6"
+      },
+      {
+        "model": "saxum:block/guttalite_7"
+      },
+      {
+        "model": "saxum:block/guttalite_8"
+      },
+      {
+        "model": "saxum:block/guttalite_9"
+      },
+      {
+        "model": "saxum:block/guttalite_10"
+      },
+      {
+        "model": "saxum:block/guttalite_11"
+      }
+    ]
+  }
+}

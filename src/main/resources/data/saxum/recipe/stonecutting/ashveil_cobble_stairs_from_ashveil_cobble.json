@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:ashveil_cobble",
+  "result": {
+    "count": 1,
+    "id": "saxum:ashveil_cobble_stairs"
+  }
+}

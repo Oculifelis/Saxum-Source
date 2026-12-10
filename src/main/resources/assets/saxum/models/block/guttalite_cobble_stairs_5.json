@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "saxum:block/guttalite_cobble_5",
+    "top": "saxum:block/guttalite_cobble_5",
+    "side": "saxum:block/guttalite_cobble_5"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:bitumite",
+  "result": {
+    "count": 1,
+    "id": "saxum:bitumite_wall"
+  }
+}

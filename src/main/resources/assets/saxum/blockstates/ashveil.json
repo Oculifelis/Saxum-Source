@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/ashveil"
+      },
+      {
+        "model": "saxum:block/ashveil_1"
+      },
+      {
+        "model": "saxum:block/ashveil_2"
+      },
+      {
+        "model": "saxum:block/ashveil_3"
+      },
+      {
+        "model": "saxum:block/ashveil_4"
+      },
+      {
+        "model": "saxum:block/ashveil_5"
+      },
+      {
+        "model": "saxum:block/ashveil_6"
+      },
+      {
+        "model": "saxum:block/ashveil_7"
+      }
+    ]
+  }
+}

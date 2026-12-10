@@ -1,0 +1,106 @@
+{
+  "variants": {
+    "axis=y": [
+      {
+        "model": "saxum:block/mirebed_pillar"
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_1"
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_2"
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_3"
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_4"
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_5"
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_6"
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_7"
+      }
+    ],
+    "axis=z": [
+      {
+        "model": "saxum:block/mirebed_pillar_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_1_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_2_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_3_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_4_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_5_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_6_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_7_horizontal",
+        "x": 90
+      }
+    ],
+    "axis=x": [
+      {
+        "model": "saxum:block/mirebed_pillar_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_1_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_2_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_3_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_4_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_5_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_6_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/mirebed_pillar_7_horizontal",
+        "x": 90,
+        "y": 90
+      }
+    ]
+  }
+}

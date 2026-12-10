@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/schizolith"
+      },
+      {
+        "model": "saxum:block/schizolith_1"
+      },
+      {
+        "model": "saxum:block/schizolith_2"
+      },
+      {
+        "model": "saxum:block/schizolith_3"
+      },
+      {
+        "model": "saxum:block/schizolith_4"
+      },
+      {
+        "model": "saxum:block/schizolith_5"
+      }
+    ]
+  }
+}

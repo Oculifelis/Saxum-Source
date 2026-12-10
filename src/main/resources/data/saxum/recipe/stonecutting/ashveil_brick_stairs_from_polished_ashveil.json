@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:polished_ashveil",
+  "result": {
+    "count": 1,
+    "id": "saxum:ashveil_brick_stairs"
+  }
+}

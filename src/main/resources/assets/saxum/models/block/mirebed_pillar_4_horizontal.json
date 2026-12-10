@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "saxum:block/mirebed_pillar_top",
+    "side": "saxum:block/mirebed_pillar_4"
+  }
+}

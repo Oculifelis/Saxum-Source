@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "saxum:schizolith",
+    "saxum:schizolith_cobble",
+    "saxum:mossy_schizolith_cobble",
+    "saxum:polished_schizolith",
+    "saxum:schizolith_bricks",
+    "saxum:cracked_schizolith_bricks",
+    "saxum:mossy_schizolith_bricks",
+    "saxum:schizolith_tiles",
+    "saxum:chiseled_schizolith",
+    "saxum:schizolith_pillar",
+    "saxum:schizolith_stairs",
+    "saxum:schizolith_slab",
+    "saxum:schizolith_wall",
+    "saxum:schizolith_cobble_stairs",
+    "saxum:schizolith_cobble_slab",
+    "saxum:schizolith_cobble_wall",
+    "saxum:mossy_schizolith_cobble_stairs",
+    "saxum:mossy_schizolith_cobble_slab",
+    "saxum:mossy_schizolith_cobble_wall",
+    "saxum:polished_schizolith_stairs",
+    "saxum:polished_schizolith_slab",
+    "saxum:polished_schizolith_wall",
+    "saxum:schizolith_brick_stairs",
+    "saxum:schizolith_brick_slab",
+    "saxum:schizolith_brick_wall"
+  ],
+  "kind": "saxum.kind.metamorphic",
+  "traits": [
+    "saxum:cleaving"
+  ],
+  "sample": "saxum:schizolith_sample"
+}

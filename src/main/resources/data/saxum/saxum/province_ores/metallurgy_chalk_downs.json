@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "province": "saxum:chalk_downs",
+  "features": [
+    "saxum:compat/metallurgy/phosphorite",
+    "saxum:compat/metallurgy/potash",
+    "saxum:compat/metallurgy/manganese"
+  ],
+  "metals": [
+    "saxum.metal.phosphorite",
+    "saxum.metal.potash",
+    "saxum.metal.manganese"
+  ]
+}

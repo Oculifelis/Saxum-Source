@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "saxum:block/lepidite_pillar_top",
+    "side": "saxum:block/lepidite_pillar_8"
+  }
+}

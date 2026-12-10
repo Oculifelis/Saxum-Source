@@ -1,0 +1,8 @@
+{
+  "name": "unlock.saxum.rock.ashveil_filled",
+  "icon": "saxum:chiseled_ashveil",
+  "hidden": false,
+  "parents": [
+    "saxum:rock/ashveil"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "type": "saxum:cave_dressing",
+  "config": {
+    "block": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "saxum:quartz_cluster"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "saxum:calcite_cluster"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "saxum:pyrite_cluster"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "saxum:olivine_cluster"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "minecraft:amethyst_cluster"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "tries": 48,
+    "ceiling": false,
+    "min_y": -50,
+    "max_y": 60
+  }
+}

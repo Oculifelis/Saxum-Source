@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:mossy_guttalite_cobble",
+  "result": {
+    "count": 1,
+    "id": "saxum:mossy_guttalite_cobble_stairs"
+  }
+}

@@ -1,0 +1,5004 @@
+{
+  "variants": {
+    "facing=east,half=bottom,shape=inner_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "y": 270
+      }
+    ],
+    "facing=east,half=bottom,shape=inner_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23"
+      }
+    ],
+    "facing=east,half=bottom,shape=outer_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "y": 270
+      }
+    ],
+    "facing=east,half=bottom,shape=outer_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23"
+      }
+    ],
+    "facing=east,half=bottom,shape=straight": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_1"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_2"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_3"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_4"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_5"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_6"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_7"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_8"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_9"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_10"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_11"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_12"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_13"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_14"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_15"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_16"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_17"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_18"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_19"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_20"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_21"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_22"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_23"
+      }
+    ],
+    "facing=east,half=top,shape=inner_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "x": 180
+      }
+    ],
+    "facing=east,half=top,shape=inner_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    ],
+    "facing=east,half=top,shape=outer_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "x": 180
+      }
+    ],
+    "facing=east,half=top,shape=outer_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    ],
+    "facing=east,half=top,shape=straight": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_1",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_2",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_3",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_4",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_5",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_6",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_7",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_8",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_9",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_10",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_11",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_12",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_13",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_14",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_15",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_16",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_17",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_18",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_19",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_20",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_21",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_22",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_23",
+        "uvlock": true,
+        "x": 180
+      }
+    ],
+    "facing=north,half=bottom,shape=inner_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "y": 180
+      }
+    ],
+    "facing=north,half=bottom,shape=inner_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "y": 270
+      }
+    ],
+    "facing=north,half=bottom,shape=outer_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "y": 180
+      }
+    ],
+    "facing=north,half=bottom,shape=outer_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "y": 270
+      }
+    ],
+    "facing=north,half=bottom,shape=straight": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_1",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_2",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_3",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_4",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_5",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_6",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_7",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_8",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_9",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_10",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_11",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_12",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_13",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_14",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_15",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_16",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_17",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_18",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_19",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_20",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_21",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_22",
+        "uvlock": true,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_23",
+        "uvlock": true,
+        "y": 270
+      }
+    ],
+    "facing=north,half=top,shape=inner_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    ],
+    "facing=north,half=top,shape=inner_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "x": 180
+      }
+    ],
+    "facing=north,half=top,shape=outer_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    ],
+    "facing=north,half=top,shape=outer_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "x": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "x": 180
+      }
+    ],
+    "facing=north,half=top,shape=straight": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    ],
+    "facing=south,half=bottom,shape=inner_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23"
+      }
+    ],
+    "facing=south,half=bottom,shape=inner_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "y": 90
+      }
+    ],
+    "facing=south,half=bottom,shape=outer_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22"
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23"
+      }
+    ],
+    "facing=south,half=bottom,shape=outer_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "y": 90
+      }
+    ],
+    "facing=south,half=bottom,shape=straight": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_1",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_2",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_3",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_4",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_5",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_6",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_7",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_8",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_9",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_10",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_11",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_12",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_13",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_14",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_15",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_16",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_17",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_18",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_19",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_20",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_21",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_22",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_23",
+        "uvlock": true,
+        "y": 90
+      }
+    ],
+    "facing=south,half=top,shape=inner_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    ],
+    "facing=south,half=top,shape=inner_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    ],
+    "facing=south,half=top,shape=outer_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    ],
+    "facing=south,half=top,shape=outer_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    ],
+    "facing=south,half=top,shape=straight": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    ],
+    "facing=west,half=bottom,shape=inner_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "y": 90
+      }
+    ],
+    "facing=west,half=bottom,shape=inner_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "y": 180
+      }
+    ],
+    "facing=west,half=bottom,shape=outer_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "y": 90
+      }
+    ],
+    "facing=west,half=bottom,shape=outer_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "y": 180
+      }
+    ],
+    "facing=west,half=bottom,shape=straight": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_1",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_2",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_3",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_4",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_5",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_6",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_7",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_8",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_9",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_10",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_11",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_12",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_13",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_14",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_15",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_16",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_17",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_18",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_19",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_20",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_21",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_22",
+        "uvlock": true,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_23",
+        "uvlock": true,
+        "y": 180
+      }
+    ],
+    "facing=west,half=top,shape=inner_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    ],
+    "facing=west,half=top,shape=inner_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_inner_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    ],
+    "facing=west,half=top,shape=outer_left": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    ],
+    "facing=west,half=top,shape=outer_right": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_outer_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    ],
+    "facing=west,half=top,shape=straight": [
+      {
+        "model": "saxum:block/siphonite_brick_stairs",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_1",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_2",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_3",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_4",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_5",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_6",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_7",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_8",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_9",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_10",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_11",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_12",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_13",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_14",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_15",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_16",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_17",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_18",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_19",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_20",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_21",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_22",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "saxum:block/siphonite_brick_stairs_23",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    ]
+  }
+}

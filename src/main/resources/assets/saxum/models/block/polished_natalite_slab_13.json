@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "saxum:block/polished_natalite_13",
+    "top": "saxum:block/polished_natalite_13",
+    "side": "saxum:block/polished_natalite_13"
+  }
+}

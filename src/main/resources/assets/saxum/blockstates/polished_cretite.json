@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_cretite"
+      },
+      {
+        "model": "saxum:block/polished_cretite_1"
+      },
+      {
+        "model": "saxum:block/polished_cretite_2"
+      },
+      {
+        "model": "saxum:block/polished_cretite_3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "saxum.province.ash_fields",
+  "ore_note": "saxum.province.ash_fields.ores",
+  "main_rock": "saxum:ashveil",
+  "weight": 1,
+  "bands": [
+    {
+      "block": "saxum:ashveil",
+      "min_y": 20,
+      "max_y": 100,
+      "wave": 5.0,
+      "fold_amplitude": 4.0,
+      "fold_wavelength": 150.0
+    },
+    {
+      "block": "saxum:terracite",
+      "min_y": 52,
+      "max_y": 66,
+      "wave": 3.0,
+      "fold_amplitude": 2.0,
+      "fold_wavelength": 120.0
+    },
+    {
+      "block": "saxum:hearthrock",
+      "min_y": -40,
+      "max_y": 22,
+      "wave": 4.0,
+      "fold_amplitude": 6.0,
+      "fold_wavelength": 110.0
+    }
+  ],
+  "extra_features": [
+    "saxum:extra/redstone",
+    "saxum:extra/ash_vents",
+    "saxum:extra/hot_spring",
+    "saxum:extra/froth_stone_pockets",
+    "saxum:extra/quartz_vault"
+  ],
+  "boulder_chance": 0.08,
+  "boulder_block": "saxum:ashveil",
+  "compat_features": [
+    "saxum:compat/sulfur_spikes",
+    "saxum:compat/sulfur_ore"
+  ]
+}

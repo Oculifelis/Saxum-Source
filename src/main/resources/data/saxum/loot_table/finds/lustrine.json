@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:archaeology",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "saxum:calcite_crystal",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:quartz",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "random_sequence": "saxum:finds/lustrine"
+}

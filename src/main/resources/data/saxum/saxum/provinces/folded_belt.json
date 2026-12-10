@@ -1,11 +1,11 @@
 {
   "name": "saxum.province.folded_belt",
   "ore_note": "saxum.province.folded_belt.ores",
-  "main_rock": "saxum:shearslate",
+  "main_rock": "saxum:schizolith",
   "weight": 1,
   "bands": [
     {
-      "block": "saxum:shearslate",
+      "block": "saxum:schizolith",
       "min_y": -20,
       "max_y": 80,
       "wave": 4.0,
@@ -13,7 +13,7 @@
       "fold_wavelength": 96.0
     },
     {
-      "block": "saxum:seepstone",
+      "block": "saxum:guttalite",
       "min_y": 40,
       "max_y": 70,
       "wave": 2.0,
@@ -23,8 +23,10 @@
   ],
   "extra_features": [
     "saxum:extra/iron",
-    "saxum:extra/copper"
+    "saxum:extra/copper",
+    "saxum:extra/slate_tor",
+    "saxum:extra/folded_belt_geode"
   ],
   "boulder_chance": 0.12,
-  "boulder_block": "saxum:shearslate"
+  "boulder_block": "saxum:schizolith"
 }

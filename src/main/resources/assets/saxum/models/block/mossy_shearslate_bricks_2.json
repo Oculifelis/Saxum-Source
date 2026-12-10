@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "saxum:block/mossy_shearslate_bricks_2"
-  }
-}

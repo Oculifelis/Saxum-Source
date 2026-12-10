@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    "saxum:froth_stone",
+    "saxum:froth_stone_cobble",
+    "saxum:mossy_froth_stone_cobble",
+    "saxum:polished_froth_stone",
+    "saxum:froth_stone_bricks",
+    "saxum:cracked_froth_stone_bricks",
+    "saxum:mossy_froth_stone_bricks",
+    "saxum:froth_stone_tiles",
+    "saxum:chiseled_froth_stone",
+    "saxum:froth_stone_pillar",
+    "saxum:froth_stone_stairs",
+    "saxum:froth_stone_slab",
+    "saxum:froth_stone_wall",
+    "saxum:froth_stone_cobble_stairs",
+    "saxum:froth_stone_cobble_slab",
+    "saxum:froth_stone_cobble_wall",
+    "saxum:mossy_froth_stone_cobble_stairs",
+    "saxum:mossy_froth_stone_cobble_slab",
+    "saxum:mossy_froth_stone_cobble_wall",
+    "saxum:polished_froth_stone_stairs",
+    "saxum:polished_froth_stone_slab",
+    "saxum:polished_froth_stone_wall",
+    "saxum:froth_stone_brick_stairs",
+    "saxum:froth_stone_brick_slab",
+    "saxum:froth_stone_brick_wall"
+  ],
+  "kind": "saxum.kind.igneous",
+  "traits": [],
+  "sample": "saxum:froth_stone_sample"
+}

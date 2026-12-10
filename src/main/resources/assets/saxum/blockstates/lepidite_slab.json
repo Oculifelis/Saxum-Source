@@ -1,0 +1,118 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/lepidite_slab"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_1"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_2"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_3"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_4"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_5"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_6"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_7"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_8"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_9"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_10"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_11"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/lepidite"
+      },
+      {
+        "model": "saxum:block/lepidite_1"
+      },
+      {
+        "model": "saxum:block/lepidite_2"
+      },
+      {
+        "model": "saxum:block/lepidite_3"
+      },
+      {
+        "model": "saxum:block/lepidite_4"
+      },
+      {
+        "model": "saxum:block/lepidite_5"
+      },
+      {
+        "model": "saxum:block/lepidite_6"
+      },
+      {
+        "model": "saxum:block/lepidite_7"
+      },
+      {
+        "model": "saxum:block/lepidite_8"
+      },
+      {
+        "model": "saxum:block/lepidite_9"
+      },
+      {
+        "model": "saxum:block/lepidite_10"
+      },
+      {
+        "model": "saxum:block/lepidite_11"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/lepidite_slab_top"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_top_1"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_top_2"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_top_3"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_top_4"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_top_5"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_top_6"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_top_7"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_top_8"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_top_9"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_top_10"
+      },
+      {
+        "model": "saxum:block/lepidite_slab_top_11"
+      }
+    ]
+  }
+}

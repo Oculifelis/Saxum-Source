@@ -2,6 +2,9 @@ package com.oculifelis.saxum.world;
 
 import com.mojang.serialization.Codec;
 import com.oculifelis.saxum.data.ProvinceDef;
+import com.oculifelis.saxum.data.ProvinceOresDef;
+import java.util.ArrayList;
+import java.util.List;
 import com.oculifelis.saxum.data.SaxumData;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
@@ -34,13 +37,16 @@ public class ProvinceExtrasFeature extends Feature<NoneFeatureConfiguration> {
         ChunkPos cp = ChunkPos.containing(ctx.origin());
         int cx = cp.getMinBlockX() + 8;
         int cz = cp.getMinBlockZ() + 8;
-        ProvinceMap.Sample s = map.sample(cx, cz);
-        ProvinceDef p = SaxumData.derived().provinceList().get(s.province());
+        int pi = SaxumWorld.provinceAt(level, map, cx, cz);
+        ProvinceDef p = SaxumData.derived().provinceList().get(pi);
         RandomSource random = ctx.random();
         boolean any = false;
         Registry<PlacedFeature> placed = level.registryAccess().lookupOrThrow(Registries.PLACED_FEATURE);
         BlockPos origin = new BlockPos(cp.getMinBlockX(), level.getMinY(), cp.getMinBlockZ());
-        for (Identifier id : p.extraFeatures()) {
+        List<Identifier> run = new ArrayList<>(p.extraFeatures());
+        run.addAll(p.compatFeatures());
+        for (ProvinceOresDef o : SaxumData.oresFor(SaxumData.derived().provinceIds().get(pi))) run.addAll(o.features());
+        for (Identifier id : run) {
             var f = placed.get(ResourceKey.create(Registries.PLACED_FEATURE, id));
             if (f.isPresent()) any |= f.get().value().place(level, ctx.chunkGenerator(), random, origin);
         }

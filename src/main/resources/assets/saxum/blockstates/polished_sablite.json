@@ -1,0 +1,78 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_sablite"
+      },
+      {
+        "model": "saxum:block/polished_sablite_1"
+      },
+      {
+        "model": "saxum:block/polished_sablite_2"
+      },
+      {
+        "model": "saxum:block/polished_sablite_3"
+      },
+      {
+        "model": "saxum:block/polished_sablite_4"
+      },
+      {
+        "model": "saxum:block/polished_sablite_5"
+      },
+      {
+        "model": "saxum:block/polished_sablite_6"
+      },
+      {
+        "model": "saxum:block/polished_sablite_7"
+      },
+      {
+        "model": "saxum:block/polished_sablite_8"
+      },
+      {
+        "model": "saxum:block/polished_sablite_9"
+      },
+      {
+        "model": "saxum:block/polished_sablite_10"
+      },
+      {
+        "model": "saxum:block/polished_sablite_11"
+      },
+      {
+        "model": "saxum:block/polished_sablite_12"
+      },
+      {
+        "model": "saxum:block/polished_sablite_13"
+      },
+      {
+        "model": "saxum:block/polished_sablite_14"
+      },
+      {
+        "model": "saxum:block/polished_sablite_15"
+      },
+      {
+        "model": "saxum:block/polished_sablite_16"
+      },
+      {
+        "model": "saxum:block/polished_sablite_17"
+      },
+      {
+        "model": "saxum:block/polished_sablite_18"
+      },
+      {
+        "model": "saxum:block/polished_sablite_19"
+      },
+      {
+        "model": "saxum:block/polished_sablite_20"
+      },
+      {
+        "model": "saxum:block/polished_sablite_21"
+      },
+      {
+        "model": "saxum:block/polished_sablite_22"
+      },
+      {
+        "model": "saxum:block/polished_sablite_23"
+      }
+    ]
+  }
+}

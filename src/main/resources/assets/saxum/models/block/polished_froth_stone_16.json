@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "saxum:block/polished_froth_stone_16"
+  }
+}

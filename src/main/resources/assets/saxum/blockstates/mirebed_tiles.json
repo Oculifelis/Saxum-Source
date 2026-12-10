@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/mirebed_tiles"
+      },
+      {
+        "model": "saxum:block/mirebed_tiles_1"
+      },
+      {
+        "model": "saxum:block/mirebed_tiles_2"
+      },
+      {
+        "model": "saxum:block/mirebed_tiles_3"
+      }
+    ]
+  }
+}

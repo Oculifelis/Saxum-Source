@@ -1,0 +1,112 @@
+{
+  "type": "minecraft:archaeology",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "saxum:ammonite_fossil",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:trilobite_fossil",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:crinoid_fossil",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:sea_urchin_fossil",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:shark_tooth",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:fish_fossil",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:nautilus_fossil",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:belemnite_fossil",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:coral_fossil",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:sand_dollar_fossil",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:fern_fossil",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:amber_insect",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:ginkgo_fossil",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:raptor_claw",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:mammoth_tusk",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:dinosaur_egg_fossil",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:shell",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:pyrite_cube",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:calcite_crystal",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "saxum:olivine",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "random_sequence": "saxum:archaeology/guttalite_fossil"
+}

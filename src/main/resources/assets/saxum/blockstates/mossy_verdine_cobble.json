@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/mossy_verdine_cobble"
+      },
+      {
+        "model": "saxum:block/mossy_verdine_cobble_1"
+      },
+      {
+        "model": "saxum:block/mossy_verdine_cobble_2"
+      },
+      {
+        "model": "saxum:block/mossy_verdine_cobble_3"
+      }
+    ]
+  }
+}

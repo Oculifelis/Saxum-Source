@@ -1,0 +1,35 @@
+{
+  "blocks": [
+    "saxum:cretite",
+    "saxum:cretite_cobble",
+    "saxum:mossy_cretite_cobble",
+    "saxum:polished_cretite",
+    "saxum:cretite_bricks",
+    "saxum:cracked_cretite_bricks",
+    "saxum:mossy_cretite_bricks",
+    "saxum:cretite_tiles",
+    "saxum:chiseled_cretite",
+    "saxum:cretite_pillar",
+    "saxum:cretite_stairs",
+    "saxum:cretite_slab",
+    "saxum:cretite_wall",
+    "saxum:cretite_cobble_stairs",
+    "saxum:cretite_cobble_slab",
+    "saxum:cretite_cobble_wall",
+    "saxum:mossy_cretite_cobble_stairs",
+    "saxum:mossy_cretite_cobble_slab",
+    "saxum:mossy_cretite_cobble_wall",
+    "saxum:polished_cretite_stairs",
+    "saxum:polished_cretite_slab",
+    "saxum:polished_cretite_wall",
+    "saxum:cretite_brick_stairs",
+    "saxum:cretite_brick_slab",
+    "saxum:cretite_brick_wall"
+  ],
+  "kind": "saxum.kind.sedimentary",
+  "traits": [
+    "saxum:crumbling",
+    "saxum:fluxing"
+  ],
+  "sample": "saxum:cretite_sample"
+}

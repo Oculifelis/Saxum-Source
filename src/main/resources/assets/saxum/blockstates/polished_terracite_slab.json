@@ -1,0 +1,190 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/polished_terracite_slab"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_1"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_2"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_3"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_4"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_5"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_6"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_7"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_8"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_9"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_10"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_11"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_12"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_13"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_14"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_15"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_16"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_17"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_18"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_19"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/polished_terracite"
+      },
+      {
+        "model": "saxum:block/polished_terracite_1"
+      },
+      {
+        "model": "saxum:block/polished_terracite_2"
+      },
+      {
+        "model": "saxum:block/polished_terracite_3"
+      },
+      {
+        "model": "saxum:block/polished_terracite_4"
+      },
+      {
+        "model": "saxum:block/polished_terracite_5"
+      },
+      {
+        "model": "saxum:block/polished_terracite_6"
+      },
+      {
+        "model": "saxum:block/polished_terracite_7"
+      },
+      {
+        "model": "saxum:block/polished_terracite_8"
+      },
+      {
+        "model": "saxum:block/polished_terracite_9"
+      },
+      {
+        "model": "saxum:block/polished_terracite_10"
+      },
+      {
+        "model": "saxum:block/polished_terracite_11"
+      },
+      {
+        "model": "saxum:block/polished_terracite_12"
+      },
+      {
+        "model": "saxum:block/polished_terracite_13"
+      },
+      {
+        "model": "saxum:block/polished_terracite_14"
+      },
+      {
+        "model": "saxum:block/polished_terracite_15"
+      },
+      {
+        "model": "saxum:block/polished_terracite_16"
+      },
+      {
+        "model": "saxum:block/polished_terracite_17"
+      },
+      {
+        "model": "saxum:block/polished_terracite_18"
+      },
+      {
+        "model": "saxum:block/polished_terracite_19"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/polished_terracite_slab_top"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_1"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_2"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_3"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_4"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_5"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_6"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_7"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_8"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_9"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_10"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_11"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_12"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_13"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_14"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_15"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_16"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_17"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_18"
+      },
+      {
+        "model": "saxum:block/polished_terracite_slab_top_19"
+      }
+    ]
+  }
+}

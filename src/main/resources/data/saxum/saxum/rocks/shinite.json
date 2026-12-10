@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "saxum:shinite",
+    "saxum:shinite_cobble",
+    "saxum:mossy_shinite_cobble",
+    "saxum:polished_shinite",
+    "saxum:shinite_bricks",
+    "saxum:cracked_shinite_bricks",
+    "saxum:mossy_shinite_bricks",
+    "saxum:shinite_tiles",
+    "saxum:chiseled_shinite",
+    "saxum:shinite_pillar",
+    "saxum:shinite_stairs",
+    "saxum:shinite_slab",
+    "saxum:shinite_wall",
+    "saxum:shinite_cobble_stairs",
+    "saxum:shinite_cobble_slab",
+    "saxum:shinite_cobble_wall",
+    "saxum:mossy_shinite_cobble_stairs",
+    "saxum:mossy_shinite_cobble_slab",
+    "saxum:mossy_shinite_cobble_wall",
+    "saxum:polished_shinite_stairs",
+    "saxum:polished_shinite_slab",
+    "saxum:polished_shinite_wall",
+    "saxum:shinite_brick_stairs",
+    "saxum:shinite_brick_slab",
+    "saxum:shinite_brick_wall"
+  ],
+  "kind": "saxum.kind.metamorphic",
+  "traits": [
+    "saxum:glassy"
+  ],
+  "sample": "saxum:shinite_sample"
+}

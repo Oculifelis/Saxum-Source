@@ -1,0 +1,82 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/ashveil_slab"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_1"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_2"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_3"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_4"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_5"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_6"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_7"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/ashveil"
+      },
+      {
+        "model": "saxum:block/ashveil_1"
+      },
+      {
+        "model": "saxum:block/ashveil_2"
+      },
+      {
+        "model": "saxum:block/ashveil_3"
+      },
+      {
+        "model": "saxum:block/ashveil_4"
+      },
+      {
+        "model": "saxum:block/ashveil_5"
+      },
+      {
+        "model": "saxum:block/ashveil_6"
+      },
+      {
+        "model": "saxum:block/ashveil_7"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/ashveil_slab_top"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_top_1"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_top_2"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_top_3"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_top_4"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_top_5"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_top_6"
+      },
+      {
+        "model": "saxum:block/ashveil_slab_top_7"
+      }
+    ]
+  }
+}

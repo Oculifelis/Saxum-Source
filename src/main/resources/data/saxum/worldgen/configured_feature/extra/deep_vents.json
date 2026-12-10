@@ -1,0 +1,18 @@
+{
+  "type": "saxum:steam_vents",
+  "config": {
+    "vent": {
+      "Name": "saxum:steam_vent"
+    },
+    "rim": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:hearthrock"
+      }
+    },
+    "surface": false,
+    "tries": 24,
+    "min_y": -54,
+    "max_y": 0
+  }
+}

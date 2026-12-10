@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "province": "saxum:folded_belt",
+  "features": [
+    "saxum:compat/metallurgy/copper",
+    "saxum:compat/metallurgy/tin",
+    "saxum:compat/metallurgy/zinc"
+  ],
+  "metals": [
+    "saxum.metal.copper",
+    "saxum.metal.tin",
+    "saxum.metal.zinc"
+  ]
+}

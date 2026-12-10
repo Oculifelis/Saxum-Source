@@ -1,0 +1,12 @@
+{
+  "feature": "saxum:extra/hearth_column",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 8
+    },
+    {
+      "type": "minecraft:in_square"
+    }
+  ]
+}

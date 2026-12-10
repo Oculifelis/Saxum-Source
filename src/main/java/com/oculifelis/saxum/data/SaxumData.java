@@ -32,16 +32,20 @@ public final class SaxumData {
     public static final Identifier POROUS = Saxum.id("porous");
     public static final Identifier CLEAVING = Saxum.id("cleaving");
     public static final Identifier HEAT_HOLDING = Saxum.id("heat_holding");
+    public static final Identifier CRUMBLING = Saxum.id("crumbling");
+    public static final Identifier ACCRETING = Saxum.id("accreting");
+    public static final Identifier FLUXING = Saxum.id("fluxing");
 
     private static volatile Map<Identifier, RockDef> rocks = Map.of();
     private static volatile Map<Identifier, TraitDef> traits = Map.of();
     private static volatile Map<Identifier, ProvinceDef> provinces = Map.of();
     private static volatile Map<Identifier, FossilSetDef> fossilSets = Map.of();
+    private static volatile Map<Identifier, ProvinceOresDef> provinceOres = Map.of();
+    private static volatile Map<Identifier, FindsDef> finds = Map.of();
     private static volatile WorldSettings settings = WorldSettings.DEFAULT;
     private static volatile Derived derived;
-    private static volatile ProvinceMap cachedMap;
-    private static volatile long cachedSeed;
-    private static volatile Derived cachedFor;
+    private record CachedProvinceMap(long seed, Derived derived, ProvinceMap map) {}
+    private static volatile CachedProvinceMap cachedMap;
 
     /** Lookups built from the tables. Band rock indices point into {@code bandRocks}. */
     public record Derived(Map<Block, Identifier> rockOfBlock, Map<Block, Set<Identifier>> traitsOfBlock,
@@ -55,6 +59,9 @@ public final class SaxumData {
         event.addListener(Saxum.id("traits"), new Listener<>(TraitDef.CODEC, "saxum/traits", m -> traits = m));
         event.addListener(Saxum.id("provinces"), new Listener<>(ProvinceDef.CODEC, "saxum/provinces", m -> provinces = m));
         event.addListener(Saxum.id("fossil_sets"), new Listener<>(FossilSetDef.CODEC, "saxum/fossil_sets", m -> fossilSets = m));
+        event.addListener(Saxum.id("province_ores"), new Listener<>(ProvinceOresDef.CODEC, "saxum/province_ores",
+                m -> provinceOres = m));
+        event.addListener(Saxum.id("finds"), new Listener<>(FindsDef.CODEC, "saxum/finds", m -> finds = m));
         event.addListener(Saxum.id("world"), new Listener<>(WorldSettings.CODEC, "saxum/world",
                 m -> settings = m.getOrDefault(Saxum.id("settings"), WorldSettings.DEFAULT)));
     }
@@ -71,8 +78,10 @@ public final class SaxumData {
 
         @Override
         protected void apply(Map<Identifier, T> map, ResourceManager manager, ProfilerFiller profiler) {
-            sink.accept(Map.copyOf(new TreeMap<>(map)));
-            derived = null;
+            synchronized (SaxumData.class) {
+                sink.accept(Map.copyOf(new TreeMap<>(map)));
+                derived = null;
+            }
             Saxum.LOG.info("Loaded {} entries from {}", map.size(), folder);
         }
     }
@@ -93,6 +102,31 @@ public final class SaxumData {
         return fossilSets;
     }
 
+    public static Map<Identifier, ProvinceOresDef> provinceOres() {
+        return provinceOres;
+    }
+
+    /** Every province ore table for a province, in id order. */
+    public static List<ProvinceOresDef> oresFor(Identifier province) {
+        List<ProvinceOresDef> out = new ArrayList<>();
+        for (ProvinceOresDef o : new TreeMap<>(provinceOres).values()) {
+            if (o.province().equals(province)) out.add(o);
+        }
+        return out;
+    }
+
+    public static Map<Identifier, FindsDef> finds() {
+        return finds;
+    }
+
+    /** The finds table for a rock, if any; the first by id wins when several name the same rock. */
+    public static Optional<FindsDef> findsFor(Identifier rock) {
+        for (FindsDef f : new TreeMap<>(finds).values()) {
+            if (f.rock().equals(rock)) return Optional.of(f);
+        }
+        return Optional.empty();
+    }
+
     public static WorldSettings settings() {
         return settings;
     }
@@ -100,8 +134,13 @@ public final class SaxumData {
     public static Derived derived() {
         Derived d = derived;
         if (d == null) {
-            d = build();
-            derived = d;
+            synchronized (SaxumData.class) {
+                d = derived;
+                if (d == null) {
+                    d = build();
+                    derived = d;
+                }
+            }
         }
         return d;
     }
@@ -152,15 +191,13 @@ public final class SaxumData {
     public static ProvinceMap map(long seed) {
         Derived d = derived();
         if (d.weights().length == 0) return null;
-        ProvinceMap m = cachedMap;
-        if (m == null || cachedFor != d || cachedSeed != seed) {
+        CachedProvinceMap cached = cachedMap;
+        if (cached == null || cached.derived() != d || cached.seed() != seed) {
             WorldSettings s = settings;
-            m = new ProvinceMap(seed, s.cellSize(), s.border(), s.warp(), d.weights());
-            cachedSeed = seed;
-            cachedFor = d;
-            cachedMap = m;
+            cached = new CachedProvinceMap(seed, d, new ProvinceMap(seed, s.cellSize(), s.border(), s.warp(), d.weights()));
+            cachedMap = cached;
         }
-        return m;
+        return cached.map();
     }
 
     public static Optional<Identifier> rockOf(Block block) {

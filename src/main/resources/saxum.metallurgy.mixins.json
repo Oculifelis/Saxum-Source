@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.oculifelis.saxum.compat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["MetallurgyMachineMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

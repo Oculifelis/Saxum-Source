@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/scintillite_tiles"
+      },
+      {
+        "model": "saxum:block/scintillite_tiles_1"
+      },
+      {
+        "model": "saxum:block/scintillite_tiles_2"
+      },
+      {
+        "model": "saxum:block/scintillite_tiles_3"
+      }
+    ]
+  }
+}

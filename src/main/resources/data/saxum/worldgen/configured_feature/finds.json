@@ -1,0 +1,8 @@
+{
+  "type": "saxum:finds",
+  "config": {
+    "tries": 12,
+    "min_y": -50,
+    "max_y": 90
+  }
+}

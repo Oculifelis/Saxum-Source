@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "province": "saxum:old_seabed",
+  "features": [
+    "saxum:compat/metallurgy/phosphorite",
+    "saxum:compat/metallurgy/potash",
+    "saxum:compat/metallurgy/sulfur"
+  ],
+  "metals": [
+    "saxum.metal.phosphorite",
+    "saxum.metal.potash",
+    "saxum.metal.sulfur"
+  ]
+}

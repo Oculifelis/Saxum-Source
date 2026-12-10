@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "saxum:ashveil",
+    "saxum:ashveil_cobble",
+    "saxum:mossy_ashveil_cobble",
+    "saxum:polished_ashveil",
+    "saxum:ashveil_bricks",
+    "saxum:cracked_ashveil_bricks",
+    "saxum:mossy_ashveil_bricks",
+    "saxum:ashveil_tiles",
+    "saxum:chiseled_ashveil",
+    "saxum:ashveil_pillar",
+    "saxum:ashveil_stairs",
+    "saxum:ashveil_slab",
+    "saxum:ashveil_wall",
+    "saxum:ashveil_cobble_stairs",
+    "saxum:ashveil_cobble_slab",
+    "saxum:ashveil_cobble_wall",
+    "saxum:mossy_ashveil_cobble_stairs",
+    "saxum:mossy_ashveil_cobble_slab",
+    "saxum:mossy_ashveil_cobble_wall",
+    "saxum:polished_ashveil_stairs",
+    "saxum:polished_ashveil_slab",
+    "saxum:polished_ashveil_wall",
+    "saxum:ashveil_brick_stairs",
+    "saxum:ashveil_brick_slab",
+    "saxum:ashveil_brick_wall"
+  ],
+  "kind": "saxum.kind.igneous",
+  "traits": [
+    "saxum:geode_bearing"
+  ],
+  "sample": "saxum:ashveil_sample"
+}

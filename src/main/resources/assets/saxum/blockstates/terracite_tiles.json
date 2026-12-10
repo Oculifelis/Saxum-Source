@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/terracite_tiles"
+      },
+      {
+        "model": "saxum:block/terracite_tiles_1"
+      },
+      {
+        "model": "saxum:block/terracite_tiles_2"
+      },
+      {
+        "model": "saxum:block/terracite_tiles_3"
+      },
+      {
+        "model": "saxum:block/terracite_tiles_4"
+      },
+      {
+        "model": "saxum:block/terracite_tiles_5"
+      },
+      {
+        "model": "saxum:block/terracite_tiles_6"
+      },
+      {
+        "model": "saxum:block/terracite_tiles_7"
+      },
+      {
+        "model": "saxum:block/terracite_tiles_8"
+      },
+      {
+        "model": "saxum:block/terracite_tiles_9"
+      }
+    ]
+  }
+}

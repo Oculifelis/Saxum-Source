@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "saxum:block/froth_stone_pillar_top_4",
+    "side": "saxum:block/froth_stone_pillar_4"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "saxum.province.chalk_downs",
+  "ore_note": "saxum.province.chalk_downs.ores",
+  "main_rock": "saxum:cretite",
+  "weight": 1,
+  "bands": [
+    {
+      "block": "saxum:cretite",
+      "min_y": 30,
+      "max_y": 100,
+      "wave": 5.0,
+      "fold_amplitude": 3.0,
+      "fold_wavelength": 180.0
+    },
+    {
+      "block": "saxum:mirebed",
+      "min_y": 8,
+      "max_y": 36,
+      "wave": 3.0,
+      "fold_amplitude": 2.0,
+      "fold_wavelength": 160.0
+    },
+    {
+      "block": "saxum:guttalite",
+      "min_y": -24,
+      "max_y": 10,
+      "wave": 2.0,
+      "fold_amplitude": 0.0,
+      "fold_wavelength": 0.0
+    }
+  ],
+  "extra_features": [
+    "saxum:extra/coal",
+    "saxum:extra/pitch_pockets",
+    "saxum:extra/chalk_stack",
+    "saxum:extra/chalk_downs_geode"
+  ],
+  "boulder_chance": 0.1,
+  "boulder_block": "saxum:cretite",
+  "fossil_chance": 0.15,
+  "fossil_block": "saxum:guttalite_fossil",
+  "fossil_host": "saxum:guttalite"
+}

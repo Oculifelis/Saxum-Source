@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "saxum:block/polished_verdine_4",
+    "top": "saxum:block/polished_verdine_4",
+    "side": "saxum:block/polished_verdine_4"
+  }
+}

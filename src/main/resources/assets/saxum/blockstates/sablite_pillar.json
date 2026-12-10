@@ -1,0 +1,178 @@
+{
+  "variants": {
+    "axis=y": [
+      {
+        "model": "saxum:block/sablite_pillar"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_1"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_2"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_3"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_4"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_5"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_6"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_7"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_8"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_9"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_10"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_11"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_12"
+      },
+      {
+        "model": "saxum:block/sablite_pillar_13"
+      }
+    ],
+    "axis=z": [
+      {
+        "model": "saxum:block/sablite_pillar_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_1_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_2_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_3_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_4_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_5_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_6_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_7_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_8_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_9_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_10_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_11_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_12_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_13_horizontal",
+        "x": 90
+      }
+    ],
+    "axis=x": [
+      {
+        "model": "saxum:block/sablite_pillar_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_1_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_2_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_3_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_4_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_5_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_6_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_7_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_8_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_9_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_10_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_11_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_12_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/sablite_pillar_13_horizontal",
+        "x": 90,
+        "y": 90
+      }
+    ]
+  }
+}

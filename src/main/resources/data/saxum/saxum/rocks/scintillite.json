@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "saxum:scintillite",
+    "saxum:scintillite_cobble",
+    "saxum:mossy_scintillite_cobble",
+    "saxum:polished_scintillite",
+    "saxum:scintillite_bricks",
+    "saxum:cracked_scintillite_bricks",
+    "saxum:mossy_scintillite_bricks",
+    "saxum:scintillite_tiles",
+    "saxum:chiseled_scintillite",
+    "saxum:scintillite_pillar",
+    "saxum:scintillite_stairs",
+    "saxum:scintillite_slab",
+    "saxum:scintillite_wall",
+    "saxum:scintillite_cobble_stairs",
+    "saxum:scintillite_cobble_slab",
+    "saxum:scintillite_cobble_wall",
+    "saxum:mossy_scintillite_cobble_stairs",
+    "saxum:mossy_scintillite_cobble_slab",
+    "saxum:mossy_scintillite_cobble_wall",
+    "saxum:polished_scintillite_stairs",
+    "saxum:polished_scintillite_slab",
+    "saxum:polished_scintillite_wall",
+    "saxum:scintillite_brick_stairs",
+    "saxum:scintillite_brick_slab",
+    "saxum:scintillite_brick_wall"
+  ],
+  "kind": "saxum.kind.metamorphic",
+  "traits": [
+    "saxum:glinting"
+  ],
+  "sample": "saxum:scintillite_sample"
+}

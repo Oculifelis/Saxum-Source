@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "minecraft:sulfur"
+    }
+  ],
+  "values": [
+    "saxum:bitumite",
+    "saxum:steam_vent"
+  ]
+}

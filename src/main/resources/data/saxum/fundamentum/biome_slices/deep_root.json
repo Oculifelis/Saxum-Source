@@ -1,0 +1,10 @@
+{
+  "biome": "saxum:deep_root",
+  "dimension": "minecraft:overworld",
+  "share": {
+    "with": "minecraft:dark_forest",
+    "axis": "weirdness",
+    "side": "high"
+  },
+  "weight": 0.3
+}

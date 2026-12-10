@@ -1,0 +1,8 @@
+{
+  "name": "unlock.saxum.rock.lepidite_filled",
+  "icon": "saxum:chiseled_lepidite",
+  "hidden": false,
+  "parents": [
+    "saxum:rock/lepidite"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "saxum:block/mirebed_bricks",
+    "top": "saxum:block/mirebed_bricks",
+    "side": "saxum:block/mirebed_bricks"
+  }
+}

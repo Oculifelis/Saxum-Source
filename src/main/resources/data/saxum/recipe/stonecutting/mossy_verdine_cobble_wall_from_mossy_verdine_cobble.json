@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:mossy_verdine_cobble",
+  "result": {
+    "count": 1,
+    "id": "saxum:mossy_verdine_cobble_wall"
+  }
+}

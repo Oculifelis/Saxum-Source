@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "saxum:shearslate",
-  "result": {
-    "count": 1,
-    "id": "saxum:shearslate_brick_wall"
-  }
-}

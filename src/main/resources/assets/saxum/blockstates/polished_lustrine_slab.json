@@ -12,6 +12,54 @@
       },
       {
         "model": "saxum:block/polished_lustrine_slab_3"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_4"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_5"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_6"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_7"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_8"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_9"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_10"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_11"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_12"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_13"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_14"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_15"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_16"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_17"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_18"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_19"
       }
     ],
     "type=double": [
@@ -26,6 +74,54 @@
       },
       {
         "model": "saxum:block/polished_lustrine_3"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_4"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_5"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_6"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_7"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_8"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_9"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_10"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_11"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_12"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_13"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_14"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_15"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_16"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_17"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_18"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_19"
       }
     ],
     "type=top": [
@@ -40,6 +136,54 @@
       },
       {
         "model": "saxum:block/polished_lustrine_slab_top_3"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_4"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_5"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_6"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_7"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_8"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_9"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_10"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_11"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_12"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_13"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_14"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_15"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_16"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_17"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_18"
+      },
+      {
+        "model": "saxum:block/polished_lustrine_slab_top_19"
       }
     ]
   }

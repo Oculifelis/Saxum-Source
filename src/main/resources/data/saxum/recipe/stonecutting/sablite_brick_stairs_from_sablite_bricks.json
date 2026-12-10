@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:sablite_bricks",
+  "result": {
+    "count": 1,
+    "id": "saxum:sablite_brick_stairs"
+  }
+}

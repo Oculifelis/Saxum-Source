@@ -1,6 +1,9 @@
 package com.oculifelis.saxum.event;
 
 import com.fundamentum.unlock.Unlocks;
+import com.oculifelis.saxum.block.SaxumTags;
+import net.minecraft.core.BlockPos;
+import net.neoforged.neoforge.event.entity.living.MobSpawnEvent;
 import com.oculifelis.saxum.item.ProspectingHammerItem;
 import com.oculifelis.saxum.registry.SaxumItems;
 import java.util.Map;
@@ -10,7 +13,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.neoforge.event.entity.player.ItemEntityPickupEvent;
 
-/** Rock samples fill the Field Journal. Eight samples of a rock fill its page and unlock its chiseled form. */
+/** Rock samples fill the Field Journal (eight fill a page and unlock the chiseled form). Slick rock keeps slimes away. */
 public final class SaxumEvents {
     public static final int PAGE_SIZE = 8;
 
@@ -25,6 +28,13 @@ public final class SaxumEvents {
                 return;
             }
         }
+    }
+
+    /** Mobs tagged saxum:slick_rock_shy (slimes) never spawn on blocks tagged saxum:repels_slimes. */
+    public static void onSpawnCheck(MobSpawnEvent.PositionCheck event) {
+        if (!event.getEntity().getType().builtInRegistryHolder().is(SaxumTags.SLICK_ROCK_SHY)) return;
+        BlockPos below = BlockPos.containing(event.getX(), event.getY() - 0.5, event.getZ());
+        if (event.getLevel().getBlockState(below).is(SaxumTags.REPELS_SLIMES)) event.setResult(MobSpawnEvent.PositionCheck.Result.FAIL);
     }
 
     /** Raises the rock's journal level; returns true when this filled the page. */

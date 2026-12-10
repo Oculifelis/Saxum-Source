@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    "saxum:siphonite",
+    "saxum:siphonite_cobble",
+    "saxum:mossy_siphonite_cobble",
+    "saxum:polished_siphonite",
+    "saxum:siphonite_bricks",
+    "saxum:cracked_siphonite_bricks",
+    "saxum:mossy_siphonite_bricks",
+    "saxum:siphonite_tiles",
+    "saxum:chiseled_siphonite",
+    "saxum:siphonite_pillar",
+    "saxum:siphonite_stairs",
+    "saxum:siphonite_slab",
+    "saxum:siphonite_wall",
+    "saxum:siphonite_cobble_stairs",
+    "saxum:siphonite_cobble_slab",
+    "saxum:siphonite_cobble_wall",
+    "saxum:mossy_siphonite_cobble_stairs",
+    "saxum:mossy_siphonite_cobble_slab",
+    "saxum:mossy_siphonite_cobble_wall",
+    "saxum:polished_siphonite_stairs",
+    "saxum:polished_siphonite_slab",
+    "saxum:polished_siphonite_wall",
+    "saxum:siphonite_brick_stairs",
+    "saxum:siphonite_brick_slab",
+    "saxum:siphonite_brick_wall"
+  ],
+  "kind": "saxum.kind.igneous",
+  "traits": [],
+  "sample": "saxum:siphonite_sample"
+}

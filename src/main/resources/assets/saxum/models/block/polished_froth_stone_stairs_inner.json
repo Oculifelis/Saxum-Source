@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "saxum:block/polished_froth_stone",
+    "top": "saxum:block/polished_froth_stone",
+    "side": "saxum:block/polished_froth_stone"
+  }
+}

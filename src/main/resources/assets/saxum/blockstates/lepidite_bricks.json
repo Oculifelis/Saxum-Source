@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/lepidite_bricks"
+      },
+      {
+        "model": "saxum:block/lepidite_bricks_1"
+      },
+      {
+        "model": "saxum:block/lepidite_bricks_2"
+      },
+      {
+        "model": "saxum:block/lepidite_bricks_3"
+      },
+      {
+        "model": "saxum:block/lepidite_bricks_4"
+      },
+      {
+        "model": "saxum:block/lepidite_bricks_5"
+      },
+      {
+        "model": "saxum:block/lepidite_bricks_6"
+      },
+      {
+        "model": "saxum:block/lepidite_bricks_7"
+      },
+      {
+        "model": "saxum:block/lepidite_bricks_8"
+      },
+      {
+        "model": "saxum:block/lepidite_bricks_9"
+      },
+      {
+        "model": "saxum:block/lepidite_bricks_10"
+      },
+      {
+        "model": "saxum:block/lepidite_bricks_11"
+      }
+    ]
+  }
+}

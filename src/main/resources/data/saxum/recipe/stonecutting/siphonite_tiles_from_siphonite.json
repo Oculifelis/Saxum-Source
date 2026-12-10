@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:siphonite",
+  "result": {
+    "count": 1,
+    "id": "saxum:siphonite_tiles"
+  }
+}

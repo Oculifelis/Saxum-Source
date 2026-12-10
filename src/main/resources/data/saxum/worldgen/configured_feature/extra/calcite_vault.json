@@ -1,0 +1,15 @@
+{
+  "type": "saxum:cave_dressing",
+  "config": {
+    "block": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:calcite_cluster"
+      }
+    },
+    "tries": 32,
+    "ceiling": true,
+    "min_y": -50,
+    "max_y": 40
+  }
+}

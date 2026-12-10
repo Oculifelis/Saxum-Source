@@ -1,0 +1,13 @@
+{
+  "values": {
+    "saxum:bitumite": {
+      "burn_time": 2400
+    },
+    "saxum:bitumite_cobble": {
+      "burn_time": 800
+    },
+    "saxum:mirebed": {
+      "burn_time": 400
+    }
+  }
+}

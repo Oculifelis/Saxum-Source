@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    "saxum:natalite",
+    "saxum:natalite_cobble",
+    "saxum:mossy_natalite_cobble",
+    "saxum:polished_natalite",
+    "saxum:natalite_bricks",
+    "saxum:cracked_natalite_bricks",
+    "saxum:mossy_natalite_bricks",
+    "saxum:natalite_tiles",
+    "saxum:chiseled_natalite",
+    "saxum:natalite_pillar",
+    "saxum:natalite_stairs",
+    "saxum:natalite_slab",
+    "saxum:natalite_wall",
+    "saxum:natalite_cobble_stairs",
+    "saxum:natalite_cobble_slab",
+    "saxum:natalite_cobble_wall",
+    "saxum:mossy_natalite_cobble_stairs",
+    "saxum:mossy_natalite_cobble_slab",
+    "saxum:mossy_natalite_cobble_wall",
+    "saxum:polished_natalite_stairs",
+    "saxum:polished_natalite_slab",
+    "saxum:polished_natalite_wall",
+    "saxum:natalite_brick_stairs",
+    "saxum:natalite_brick_slab",
+    "saxum:natalite_brick_wall"
+  ],
+  "kind": "saxum.kind.igneous",
+  "traits": [],
+  "sample": "saxum:natalite_sample"
+}

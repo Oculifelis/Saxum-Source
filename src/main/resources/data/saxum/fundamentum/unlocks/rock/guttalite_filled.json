@@ -1,0 +1,8 @@
+{
+  "name": "unlock.saxum.rock.guttalite_filled",
+  "icon": "saxum:chiseled_guttalite",
+  "hidden": false,
+  "parents": [
+    "saxum:rock/guttalite"
+  ]
+}

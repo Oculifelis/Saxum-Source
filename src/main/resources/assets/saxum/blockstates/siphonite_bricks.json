@@ -1,0 +1,78 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/siphonite_bricks"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_1"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_2"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_3"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_4"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_5"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_6"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_7"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_8"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_9"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_10"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_11"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_12"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_13"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_14"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_15"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_16"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_17"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_18"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_19"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_20"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_21"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_22"
+      },
+      {
+        "model": "saxum:block/siphonite_bricks_23"
+      }
+    ]
+  }
+}

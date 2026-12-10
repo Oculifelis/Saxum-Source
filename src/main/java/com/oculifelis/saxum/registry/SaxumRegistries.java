@@ -4,6 +4,13 @@ import com.mojang.serialization.MapCodec;
 import com.oculifelis.saxum.Saxum;
 import com.oculifelis.saxum.loot.TraitChanceCondition;
 import com.oculifelis.saxum.world.BandFeature;
+import com.oculifelis.saxum.world.CaveDressingFeature;
+import com.oculifelis.saxum.world.HotSpringFeature;
+import com.oculifelis.saxum.world.FindsFeature;
+import com.oculifelis.saxum.world.UraniumGlassFeature;
+import com.oculifelis.saxum.world.PipeFeature;
+import com.oculifelis.saxum.world.SpireFeature;
+import com.oculifelis.saxum.world.SteamVentFeature;
 import com.oculifelis.saxum.world.BoulderFeature;
 import com.oculifelis.saxum.world.ProvinceExtrasFeature;
 import net.minecraft.core.registries.Registries;
@@ -26,6 +33,20 @@ public final class SaxumRegistries {
             FEATURES.register("province_extras", () -> new ProvinceExtrasFeature(NoneFeatureConfiguration.CODEC));
     public static final DeferredHolder<Feature<?>, BoulderFeature> BOULDERS =
             FEATURES.register("boulders", () -> new BoulderFeature(NoneFeatureConfiguration.CODEC));
+    public static final DeferredHolder<Feature<?>, SpireFeature> SPIRE =
+            FEATURES.register("spire", () -> new SpireFeature(SpireFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, HotSpringFeature> HOT_SPRING =
+            FEATURES.register("hot_spring", () -> new HotSpringFeature(HotSpringFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, CaveDressingFeature> CAVE_DRESSING =
+            FEATURES.register("cave_dressing", () -> new CaveDressingFeature(CaveDressingFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, SteamVentFeature> STEAM_VENTS =
+            FEATURES.register("steam_vents", () -> new SteamVentFeature(SteamVentFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, PipeFeature> PIPE =
+            FEATURES.register("pipe", () -> new PipeFeature(PipeFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, FindsFeature> FINDS =
+            FEATURES.register("finds", () -> new FindsFeature(FindsFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, UraniumGlassFeature> URANIUM_GLASS =
+            FEATURES.register("uranium_glass", () -> new UraniumGlassFeature(UraniumGlassFeature.Config.CODEC));
     public static final DeferredHolder<MapCodec<? extends LootItemCondition>, MapCodec<TraitChanceCondition>> TRAIT_CHANCE =
             LOOT_CONDITIONS.register("trait_chance", () -> TraitChanceCondition.MAP_CODEC);
 

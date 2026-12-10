@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "saxum:block/scintillite_pillar"
+    },
+    "axis=z": {
+      "model": "saxum:block/scintillite_pillar_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "saxum:block/scintillite_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

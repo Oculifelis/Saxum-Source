@@ -1,0 +1,8 @@
+{
+  "name": "unlock.saxum.rock.natalite_filled",
+  "icon": "saxum:chiseled_natalite",
+  "hidden": false,
+  "parents": [
+    "saxum:rock/natalite"
+  ]
+}

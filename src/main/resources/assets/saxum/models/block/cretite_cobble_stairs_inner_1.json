@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "saxum:block/cretite_cobble_1",
+    "top": "saxum:block/cretite_cobble_1",
+    "side": "saxum:block/cretite_cobble_1"
+  }
+}

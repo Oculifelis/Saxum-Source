@@ -1,0 +1,20 @@
+{
+  "type": "saxum:hot_spring",
+  "config": {
+    "rim": {
+      "Name": "saxum:terracite"
+    },
+    "heat": {
+      "Name": "minecraft:magma_block"
+    },
+    "vent": {
+      "Name": "saxum:steam_vent"
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 4
+    },
+    "vents": 2
+  }
+}

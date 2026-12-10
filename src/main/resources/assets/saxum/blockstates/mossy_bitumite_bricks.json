@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/mossy_bitumite_bricks"
+      },
+      {
+        "model": "saxum:block/mossy_bitumite_bricks_1"
+      },
+      {
+        "model": "saxum:block/mossy_bitumite_bricks_2"
+      },
+      {
+        "model": "saxum:block/mossy_bitumite_bricks_3"
+      }
+    ]
+  }
+}

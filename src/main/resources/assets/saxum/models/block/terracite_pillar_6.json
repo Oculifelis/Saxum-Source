@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "saxum:block/terracite_pillar_top_6",
+    "side": "saxum:block/terracite_pillar_6"
+  }
+}

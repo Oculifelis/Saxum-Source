@@ -19,6 +19,36 @@
         },
         {
           "model": "saxum:block/lustrine_wall_post_5"
+        },
+        {
+          "model": "saxum:block/lustrine_wall_post_6"
+        },
+        {
+          "model": "saxum:block/lustrine_wall_post_7"
+        },
+        {
+          "model": "saxum:block/lustrine_wall_post_8"
+        },
+        {
+          "model": "saxum:block/lustrine_wall_post_9"
+        },
+        {
+          "model": "saxum:block/lustrine_wall_post_10"
+        },
+        {
+          "model": "saxum:block/lustrine_wall_post_11"
+        },
+        {
+          "model": "saxum:block/lustrine_wall_post_12"
+        },
+        {
+          "model": "saxum:block/lustrine_wall_post_13"
+        },
+        {
+          "model": "saxum:block/lustrine_wall_post_14"
+        },
+        {
+          "model": "saxum:block/lustrine_wall_post_15"
         }
       ],
       "when": {
@@ -49,6 +79,46 @@
         },
         {
           "model": "saxum:block/lustrine_wall_side_5",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_6",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_7",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_8",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_9",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_10",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_11",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_12",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_13",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_14",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_15",
           "uvlock": true
         }
       ],
@@ -85,6 +155,56 @@
         },
         {
           "model": "saxum:block/lustrine_wall_side_5",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_6",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_7",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_8",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_9",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_10",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_11",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_12",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_13",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_14",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_15",
           "uvlock": true,
           "y": 90
         }
@@ -124,6 +244,56 @@
           "model": "saxum:block/lustrine_wall_side_5",
           "uvlock": true,
           "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_6",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_7",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_8",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_9",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_10",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_11",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_12",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_13",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_14",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_15",
+          "uvlock": true,
+          "y": 180
         }
       ],
       "when": {
@@ -161,6 +331,56 @@
           "model": "saxum:block/lustrine_wall_side_5",
           "uvlock": true,
           "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_6",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_7",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_8",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_9",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_10",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_11",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_12",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_13",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_14",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_15",
+          "uvlock": true,
+          "y": 270
         }
       ],
       "when": {
@@ -191,6 +411,46 @@
         },
         {
           "model": "saxum:block/lustrine_wall_side_tall_5",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_6",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_7",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_8",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_9",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_10",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_11",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_12",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_13",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_14",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_15",
           "uvlock": true
         }
       ],
@@ -227,6 +487,56 @@
         },
         {
           "model": "saxum:block/lustrine_wall_side_tall_5",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_6",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_7",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_8",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_9",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_10",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_11",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_12",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_13",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_14",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_15",
           "uvlock": true,
           "y": 90
         }
@@ -266,6 +576,56 @@
           "model": "saxum:block/lustrine_wall_side_tall_5",
           "uvlock": true,
           "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_6",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_7",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_8",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_9",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_10",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_11",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_12",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_13",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_14",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_15",
+          "uvlock": true,
+          "y": 180
         }
       ],
       "when": {
@@ -301,6 +661,56 @@
         },
         {
           "model": "saxum:block/lustrine_wall_side_tall_5",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_6",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_7",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_8",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_9",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_10",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_11",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_12",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_13",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_14",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/lustrine_wall_side_tall_15",
           "uvlock": true,
           "y": 270
         }

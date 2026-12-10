@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "saxum:block/mossy_shearslate_cobble_2",
-    "top": "saxum:block/mossy_shearslate_cobble_2",
-    "side": "saxum:block/mossy_shearslate_cobble_2"
-  }
-}

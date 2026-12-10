@@ -36,6 +36,42 @@
       },
       {
         "model": "saxum:block/hearthrock_11"
+      },
+      {
+        "model": "saxum:block/hearthrock_12"
+      },
+      {
+        "model": "saxum:block/hearthrock_13"
+      },
+      {
+        "model": "saxum:block/hearthrock_14"
+      },
+      {
+        "model": "saxum:block/hearthrock_15"
+      },
+      {
+        "model": "saxum:block/hearthrock_16"
+      },
+      {
+        "model": "saxum:block/hearthrock_17"
+      },
+      {
+        "model": "saxum:block/hearthrock_18"
+      },
+      {
+        "model": "saxum:block/hearthrock_19"
+      },
+      {
+        "model": "saxum:block/hearthrock_20"
+      },
+      {
+        "model": "saxum:block/hearthrock_21"
+      },
+      {
+        "model": "saxum:block/hearthrock_22"
+      },
+      {
+        "model": "saxum:block/hearthrock_23"
       }
     ]
   }

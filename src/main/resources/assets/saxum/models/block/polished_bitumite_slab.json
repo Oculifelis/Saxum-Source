@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "saxum:block/polished_bitumite",
+    "top": "saxum:block/polished_bitumite",
+    "side": "saxum:block/polished_bitumite"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": "saxum:froth_stone_cobble",
+  "result": {
+    "id": "saxum:froth_stone"
+  }
+}

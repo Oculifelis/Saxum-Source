@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/vittalite_tiles"
+      },
+      {
+        "model": "saxum:block/vittalite_tiles_1"
+      },
+      {
+        "model": "saxum:block/vittalite_tiles_2"
+      },
+      {
+        "model": "saxum:block/vittalite_tiles_3"
+      },
+      {
+        "model": "saxum:block/vittalite_tiles_4"
+      },
+      {
+        "model": "saxum:block/vittalite_tiles_5"
+      },
+      {
+        "model": "saxum:block/vittalite_tiles_6"
+      },
+      {
+        "model": "saxum:block/vittalite_tiles_7"
+      },
+      {
+        "model": "saxum:block/vittalite_tiles_8"
+      },
+      {
+        "model": "saxum:block/vittalite_tiles_9"
+      },
+      {
+        "model": "saxum:block/vittalite_tiles_10"
+      },
+      {
+        "model": "saxum:block/vittalite_tiles_11"
+      }
+    ]
+  }
+}

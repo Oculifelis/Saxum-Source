@@ -14,7 +14,7 @@ import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 
 /**
- * Fills a chunk's stone with the rock bands of its province. Runs once per chunk in raw generation, before ores,
+ * Fills a chunk's stone with the rock bands of its province (a province biome on the surface wins over the grid). Runs once per chunk in raw generation, before ores,
  * and edits only that chunk's sections. Sections with no replaceable stone are skipped.
  */
 public class BandFeature extends Feature<NoneFeatureConfiguration> {
@@ -45,7 +45,7 @@ public class BandFeature extends Feature<NoneFeatureConfiguration> {
             int x = x0 + (i & 15);
             int z = z0 + (i >> 4);
             ProvinceMap.Sample s = map.sample(x, z);
-            List<BandSampler.Band> b = bands.get(s.province());
+            List<BandSampler.Band> b = bands.get(SaxumWorld.provinceAt(chunk, x, z, s.province()));
             if (b.isEmpty()) continue;
             int[] col = new int[height];
             BandSampler.column(b, seed, x, z, s.foldAngle(), minY, col);

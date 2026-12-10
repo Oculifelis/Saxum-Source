@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "province": "saxum:ash_fields",
+  "features": [
+    "saxum:compat/metallurgy/rubracium",
+    "saxum:compat/metallurgy/sulfur",
+    "saxum:compat/metallurgy/manganese"
+  ],
+  "metals": [
+    "saxum.metal.rubracium",
+    "saxum.metal.sulfur",
+    "saxum.metal.manganese"
+  ]
+}

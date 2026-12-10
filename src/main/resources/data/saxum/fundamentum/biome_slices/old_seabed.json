@@ -1,0 +1,10 @@
+{
+  "biome": "saxum:old_seabed",
+  "dimension": "minecraft:overworld",
+  "share": {
+    "with": "minecraft:plains",
+    "axis": "weirdness",
+    "side": "low"
+  },
+  "weight": 0.3
+}

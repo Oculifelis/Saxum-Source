@@ -1,0 +1,54 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/natalite"
+      },
+      {
+        "model": "saxum:block/natalite_1"
+      },
+      {
+        "model": "saxum:block/natalite_2"
+      },
+      {
+        "model": "saxum:block/natalite_3"
+      },
+      {
+        "model": "saxum:block/natalite_4"
+      },
+      {
+        "model": "saxum:block/natalite_5"
+      },
+      {
+        "model": "saxum:block/natalite_6"
+      },
+      {
+        "model": "saxum:block/natalite_7"
+      },
+      {
+        "model": "saxum:block/natalite_8"
+      },
+      {
+        "model": "saxum:block/natalite_9"
+      },
+      {
+        "model": "saxum:block/natalite_10"
+      },
+      {
+        "model": "saxum:block/natalite_11"
+      },
+      {
+        "model": "saxum:block/natalite_12"
+      },
+      {
+        "model": "saxum:block/natalite_13"
+      },
+      {
+        "model": "saxum:block/natalite_14"
+      },
+      {
+        "model": "saxum:block/natalite_15"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "saxum:block/verdine_pillar_top_1",
+    "side": "saxum:block/verdine_pillar_5"
+  }
+}

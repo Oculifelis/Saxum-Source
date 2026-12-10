@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/ashveil_cobble"
+      },
+      {
+        "model": "saxum:block/ashveil_cobble_1"
+      },
+      {
+        "model": "saxum:block/ashveil_cobble_2"
+      },
+      {
+        "model": "saxum:block/ashveil_cobble_3"
+      }
+    ]
+  }
+}

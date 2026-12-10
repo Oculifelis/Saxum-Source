@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/uranium_glass"
+      },
+      {
+        "model": "saxum:block/uranium_glass_1"
+      },
+      {
+        "model": "saxum:block/uranium_glass_2"
+      },
+      {
+        "model": "saxum:block/uranium_glass_3"
+      },
+      {
+        "model": "saxum:block/uranium_glass_4"
+      },
+      {
+        "model": "saxum:block/uranium_glass_5"
+      }
+    ]
+  }
+}

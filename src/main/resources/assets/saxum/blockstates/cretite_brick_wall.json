@@ -1,0 +1,231 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "saxum:block/cretite_brick_wall_post"
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_post_1"
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_post_2"
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_post_3"
+        }
+      ],
+      "when": {
+        "up": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/cretite_brick_wall_side",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_1",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_2",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_3",
+          "uvlock": true
+        }
+      ],
+      "when": {
+        "north": "low"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/cretite_brick_wall_side",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_1",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_2",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_3",
+          "uvlock": true,
+          "y": 90
+        }
+      ],
+      "when": {
+        "east": "low"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/cretite_brick_wall_side",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_1",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_2",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_3",
+          "uvlock": true,
+          "y": 180
+        }
+      ],
+      "when": {
+        "south": "low"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/cretite_brick_wall_side",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_1",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_2",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_3",
+          "uvlock": true,
+          "y": 270
+        }
+      ],
+      "when": {
+        "west": "low"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall_1",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall_2",
+          "uvlock": true
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall_3",
+          "uvlock": true
+        }
+      ],
+      "when": {
+        "north": "tall"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall_1",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall_2",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall_3",
+          "uvlock": true,
+          "y": 90
+        }
+      ],
+      "when": {
+        "east": "tall"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall_1",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall_2",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall_3",
+          "uvlock": true,
+          "y": 180
+        }
+      ],
+      "when": {
+        "south": "tall"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall_1",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall_2",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "saxum:block/cretite_brick_wall_side_tall_3",
+          "uvlock": true,
+          "y": 270
+        }
+      ],
+      "when": {
+        "west": "tall"
+      }
+    }
+  ]
+}

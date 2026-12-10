@@ -1,0 +1,35 @@
+{
+  "name": "saxum.province.old_shield",
+  "ore_note": "saxum.province.old_shield.ores",
+  "main_rock": "saxum:vittalite",
+  "weight": 1,
+  "bands": [
+    {
+      "block": "saxum:vittalite",
+      "min_y": -40,
+      "max_y": 70,
+      "wave": 6.0,
+      "fold_amplitude": 22.0,
+      "fold_wavelength": 80.0
+    },
+    {
+      "block": "saxum:scintillite",
+      "min_y": -64,
+      "max_y": -16,
+      "wave": 4.0,
+      "fold_amplitude": 12.0,
+      "fold_wavelength": 90.0
+    }
+  ],
+  "extra_features": [
+    "saxum:extra/iron",
+    "saxum:extra/gold",
+    "saxum:extra/diamond_pipe",
+    "saxum:extra/natalite_pockets",
+    "saxum:extra/lepidite_pockets",
+    "saxum:extra/gneiss_tor",
+    "saxum:extra/old_shield_geode"
+  ],
+  "boulder_chance": 0.14,
+  "boulder_block": "saxum:vittalite"
+}

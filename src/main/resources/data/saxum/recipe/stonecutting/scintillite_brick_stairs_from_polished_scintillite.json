@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:polished_scintillite",
+  "result": {
+    "count": 1,
+    "id": "saxum:scintillite_brick_stairs"
+  }
+}

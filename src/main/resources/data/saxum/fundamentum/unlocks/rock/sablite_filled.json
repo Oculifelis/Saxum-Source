@@ -1,0 +1,8 @@
+{
+  "name": "unlock.saxum.rock.sablite_filled",
+  "icon": "saxum:chiseled_sablite",
+  "hidden": false,
+  "parents": [
+    "saxum:rock/sablite"
+  ]
+}

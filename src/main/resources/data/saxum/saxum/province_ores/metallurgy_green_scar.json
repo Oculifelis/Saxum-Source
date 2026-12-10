@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "province": "saxum:green_scar",
+  "features": [
+    "saxum:compat/metallurgy/platinum",
+    "saxum:compat/metallurgy/carmot",
+    "saxum:compat/metallurgy/orichalcum",
+    "saxum:compat/metallurgy/atlarus"
+  ],
+  "metals": [
+    "saxum.metal.platinum",
+    "saxum.metal.carmot",
+    "saxum.metal.orichalcum",
+    "saxum.metal.atlarus"
+  ]
+}

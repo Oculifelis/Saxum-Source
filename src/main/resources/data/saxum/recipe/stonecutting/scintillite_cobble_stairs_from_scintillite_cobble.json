@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:scintillite_cobble",
+  "result": {
+    "count": 1,
+    "id": "saxum:scintillite_cobble_stairs"
+  }
+}

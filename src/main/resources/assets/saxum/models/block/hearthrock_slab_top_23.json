@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "saxum:block/hearthrock_23",
+    "top": "saxum:block/hearthrock_23",
+    "side": "saxum:block/hearthrock_23"
+  }
+}

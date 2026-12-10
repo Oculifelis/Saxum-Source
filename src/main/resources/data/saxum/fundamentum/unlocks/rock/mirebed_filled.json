@@ -1,0 +1,8 @@
+{
+  "name": "unlock.saxum.rock.mirebed_filled",
+  "icon": "saxum:chiseled_mirebed",
+  "hidden": false,
+  "parents": [
+    "saxum:rock/mirebed"
+  ]
+}

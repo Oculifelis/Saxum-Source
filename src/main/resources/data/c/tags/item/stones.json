@@ -1,8 +1,17 @@
 {
   "values": [
-    "saxum:seepstone",
-    "saxum:shearslate",
+    "saxum:guttalite",
+    "saxum:schizolith",
     "saxum:lustrine",
-    "saxum:hearthrock"
+    "saxum:hearthrock",
+    "saxum:cretite",
+    "saxum:mirebed",
+    "saxum:scintillite",
+    "saxum:vittalite",
+    "saxum:shinite",
+    "saxum:verdine",
+    "saxum:ashveil",
+    "saxum:terracite",
+    "saxum:siphonite"
   ]
 }

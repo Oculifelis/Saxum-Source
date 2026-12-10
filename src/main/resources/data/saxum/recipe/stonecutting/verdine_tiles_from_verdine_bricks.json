@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:verdine_bricks",
+  "result": {
+    "count": 1,
+    "id": "saxum:verdine_tiles"
+  }
+}

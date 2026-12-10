@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "saxum:block/vittalite_9",
+    "top": "saxum:block/vittalite_9",
+    "side": "saxum:block/vittalite_9"
+  }
+}

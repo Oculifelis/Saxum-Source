@@ -1,0 +1,66 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_terracite"
+      },
+      {
+        "model": "saxum:block/polished_terracite_1"
+      },
+      {
+        "model": "saxum:block/polished_terracite_2"
+      },
+      {
+        "model": "saxum:block/polished_terracite_3"
+      },
+      {
+        "model": "saxum:block/polished_terracite_4"
+      },
+      {
+        "model": "saxum:block/polished_terracite_5"
+      },
+      {
+        "model": "saxum:block/polished_terracite_6"
+      },
+      {
+        "model": "saxum:block/polished_terracite_7"
+      },
+      {
+        "model": "saxum:block/polished_terracite_8"
+      },
+      {
+        "model": "saxum:block/polished_terracite_9"
+      },
+      {
+        "model": "saxum:block/polished_terracite_10"
+      },
+      {
+        "model": "saxum:block/polished_terracite_11"
+      },
+      {
+        "model": "saxum:block/polished_terracite_12"
+      },
+      {
+        "model": "saxum:block/polished_terracite_13"
+      },
+      {
+        "model": "saxum:block/polished_terracite_14"
+      },
+      {
+        "model": "saxum:block/polished_terracite_15"
+      },
+      {
+        "model": "saxum:block/polished_terracite_16"
+      },
+      {
+        "model": "saxum:block/polished_terracite_17"
+      },
+      {
+        "model": "saxum:block/polished_terracite_18"
+      },
+      {
+        "model": "saxum:block/polished_terracite_19"
+      }
+    ]
+  }
+}

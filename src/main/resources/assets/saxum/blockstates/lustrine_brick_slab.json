@@ -12,6 +12,36 @@
       },
       {
         "model": "saxum:block/lustrine_brick_slab_3"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_4"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_5"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_6"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_7"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_8"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_9"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_10"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_11"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_12"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_13"
       }
     ],
     "type=double": [
@@ -26,6 +56,36 @@
       },
       {
         "model": "saxum:block/lustrine_bricks_3"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_4"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_5"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_6"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_7"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_8"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_9"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_10"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_11"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_12"
+      },
+      {
+        "model": "saxum:block/lustrine_bricks_13"
       }
     ],
     "type=top": [
@@ -40,6 +100,36 @@
       },
       {
         "model": "saxum:block/lustrine_brick_slab_top_3"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_top_4"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_top_5"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_top_6"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_top_7"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_top_8"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_top_9"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_top_10"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_top_11"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_top_12"
+      },
+      {
+        "model": "saxum:block/lustrine_brick_slab_top_13"
       }
     ]
   }

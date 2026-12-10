@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "saxum:block/schizolith_5",
+    "top": "saxum:block/schizolith_5",
+    "side": "saxum:block/schizolith_5"
+  }
+}

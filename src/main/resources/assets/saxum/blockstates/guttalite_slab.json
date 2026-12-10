@@ -1,0 +1,118 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/guttalite_slab"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_1"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_2"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_3"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_4"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_5"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_6"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_7"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_8"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_9"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_10"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_11"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/guttalite"
+      },
+      {
+        "model": "saxum:block/guttalite_1"
+      },
+      {
+        "model": "saxum:block/guttalite_2"
+      },
+      {
+        "model": "saxum:block/guttalite_3"
+      },
+      {
+        "model": "saxum:block/guttalite_4"
+      },
+      {
+        "model": "saxum:block/guttalite_5"
+      },
+      {
+        "model": "saxum:block/guttalite_6"
+      },
+      {
+        "model": "saxum:block/guttalite_7"
+      },
+      {
+        "model": "saxum:block/guttalite_8"
+      },
+      {
+        "model": "saxum:block/guttalite_9"
+      },
+      {
+        "model": "saxum:block/guttalite_10"
+      },
+      {
+        "model": "saxum:block/guttalite_11"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/guttalite_slab_top"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_top_1"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_top_2"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_top_3"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_top_4"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_top_5"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_top_6"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_top_7"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_top_8"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_top_9"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_top_10"
+      },
+      {
+        "model": "saxum:block/guttalite_slab_top_11"
+      }
+    ]
+  }
+}

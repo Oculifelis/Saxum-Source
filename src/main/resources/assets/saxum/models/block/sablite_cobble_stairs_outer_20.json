@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "saxum:block/sablite_cobble_20",
+    "top": "saxum:block/sablite_cobble_20",
+    "side": "saxum:block/sablite_cobble_20"
+  }
+}

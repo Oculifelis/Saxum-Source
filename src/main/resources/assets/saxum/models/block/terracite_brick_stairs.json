@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "saxum:block/terracite_bricks",
+    "top": "saxum:block/terracite_bricks",
+    "side": "saxum:block/terracite_bricks"
+  }
+}

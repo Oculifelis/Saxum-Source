@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "province": "saxum:deep_root",
+  "features": [
+    "saxum:compat/metallurgy/adamantine",
+    "saxum:compat/metallurgy/osmium",
+    "saxum:compat/metallurgy/deep_iron"
+  ],
+  "metals": [
+    "saxum.metal.adamantine",
+    "saxum.metal.osmium",
+    "saxum.metal.deep_iron"
+  ]
+}

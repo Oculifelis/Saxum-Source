@@ -1,8 +1,22 @@
 {
   "values": [
-    "saxum:seepstone_cobble",
-    "saxum:shearslate_cobble",
+    "saxum:guttalite_cobble",
+    "saxum:schizolith_cobble",
     "saxum:lustrine_cobble",
-    "saxum:hearthrock_cobble"
+    "saxum:hearthrock_cobble",
+    "saxum:cretite_cobble",
+    "saxum:mirebed_cobble",
+    "saxum:scintillite_cobble",
+    "saxum:vittalite_cobble",
+    "saxum:shinite_cobble",
+    "saxum:verdine_cobble",
+    "saxum:ashveil_cobble",
+    "saxum:terracite_cobble",
+    "saxum:siphonite_cobble",
+    "saxum:froth_stone_cobble",
+    "saxum:natalite_cobble",
+    "saxum:bitumite_cobble",
+    "saxum:lepidite_cobble",
+    "saxum:sablite_cobble"
   ]
 }

@@ -13,7 +13,7 @@
       "fold_wavelength": 140.0
     },
     {
-      "block": "saxum:shearslate",
+      "block": "saxum:schizolith",
       "min_y": -40,
       "max_y": -12,
       "wave": 2.0,
@@ -23,7 +23,10 @@
   ],
   "extra_features": [
     "saxum:extra/lapis",
-    "saxum:extra/gold"
+    "saxum:extra/gold",
+    "saxum:extra/marble_outcrop",
+    "saxum:extra/calcite_geode",
+    "saxum:extra/calcite_vault"
   ],
   "boulder_chance": 0.1,
   "boulder_block": "saxum:lustrine"

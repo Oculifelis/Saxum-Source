@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_post",
+  "textures": {
+    "wall": "saxum:block/mossy_ashveil_cobble_1"
+  }
+}

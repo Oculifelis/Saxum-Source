@@ -1,0 +1,78 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/siphonite"
+      },
+      {
+        "model": "saxum:block/siphonite_1"
+      },
+      {
+        "model": "saxum:block/siphonite_2"
+      },
+      {
+        "model": "saxum:block/siphonite_3"
+      },
+      {
+        "model": "saxum:block/siphonite_4"
+      },
+      {
+        "model": "saxum:block/siphonite_5"
+      },
+      {
+        "model": "saxum:block/siphonite_6"
+      },
+      {
+        "model": "saxum:block/siphonite_7"
+      },
+      {
+        "model": "saxum:block/siphonite_8"
+      },
+      {
+        "model": "saxum:block/siphonite_9"
+      },
+      {
+        "model": "saxum:block/siphonite_10"
+      },
+      {
+        "model": "saxum:block/siphonite_11"
+      },
+      {
+        "model": "saxum:block/siphonite_12"
+      },
+      {
+        "model": "saxum:block/siphonite_13"
+      },
+      {
+        "model": "saxum:block/siphonite_14"
+      },
+      {
+        "model": "saxum:block/siphonite_15"
+      },
+      {
+        "model": "saxum:block/siphonite_16"
+      },
+      {
+        "model": "saxum:block/siphonite_17"
+      },
+      {
+        "model": "saxum:block/siphonite_18"
+      },
+      {
+        "model": "saxum:block/siphonite_19"
+      },
+      {
+        "model": "saxum:block/siphonite_20"
+      },
+      {
+        "model": "saxum:block/siphonite_21"
+      },
+      {
+        "model": "saxum:block/siphonite_22"
+      },
+      {
+        "model": "saxum:block/siphonite_23"
+      }
+    ]
+  }
+}

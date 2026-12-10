@@ -1,0 +1,6 @@
+{
+  "biomes": "#minecraft:is_nether",
+  "features": "saxum:extra/quartz_geode",
+  "step": "underground_structures",
+  "type": "neoforge:add_features"
+}

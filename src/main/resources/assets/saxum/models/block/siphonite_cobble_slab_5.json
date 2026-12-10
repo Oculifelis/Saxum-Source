@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "saxum:block/siphonite_cobble_5",
+    "top": "saxum:block/siphonite_cobble_5",
+    "side": "saxum:block/siphonite_cobble_5"
+  }
+}

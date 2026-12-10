@@ -1,0 +1,118 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/vittalite_slab"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_1"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_2"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_3"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_4"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_5"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_6"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_7"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_8"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_9"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_10"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_11"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/vittalite"
+      },
+      {
+        "model": "saxum:block/vittalite_1"
+      },
+      {
+        "model": "saxum:block/vittalite_2"
+      },
+      {
+        "model": "saxum:block/vittalite_3"
+      },
+      {
+        "model": "saxum:block/vittalite_4"
+      },
+      {
+        "model": "saxum:block/vittalite_5"
+      },
+      {
+        "model": "saxum:block/vittalite_6"
+      },
+      {
+        "model": "saxum:block/vittalite_7"
+      },
+      {
+        "model": "saxum:block/vittalite_8"
+      },
+      {
+        "model": "saxum:block/vittalite_9"
+      },
+      {
+        "model": "saxum:block/vittalite_10"
+      },
+      {
+        "model": "saxum:block/vittalite_11"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/vittalite_slab_top"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_top_1"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_top_2"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_top_3"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_top_4"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_top_5"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_top_6"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_top_7"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_top_8"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_top_9"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_top_10"
+      },
+      {
+        "model": "saxum:block/vittalite_slab_top_11"
+      }
+    ]
+  }
+}

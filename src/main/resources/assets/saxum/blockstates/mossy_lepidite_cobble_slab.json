@@ -1,0 +1,82 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_1"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_2"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_3"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_4"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_5"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_6"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_7"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/mossy_lepidite_cobble"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_1"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_2"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_3"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_4"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_5"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_6"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_7"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_top"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_top_1"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_top_2"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_top_3"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_top_4"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_top_5"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_top_6"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_slab_top_7"
+      }
+    ]
+  }
+}

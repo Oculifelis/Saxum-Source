@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:guttalite_bricks",
+  "result": {
+    "count": 1,
+    "id": "saxum:guttalite_brick_stairs"
+  }
+}

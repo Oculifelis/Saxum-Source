@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/terracite"
+      },
+      {
+        "model": "saxum:block/terracite_1"
+      },
+      {
+        "model": "saxum:block/terracite_2"
+      },
+      {
+        "model": "saxum:block/terracite_3"
+      },
+      {
+        "model": "saxum:block/terracite_4"
+      },
+      {
+        "model": "saxum:block/terracite_5"
+      },
+      {
+        "model": "saxum:block/terracite_6"
+      },
+      {
+        "model": "saxum:block/terracite_7"
+      },
+      {
+        "model": "saxum:block/terracite_8"
+      },
+      {
+        "model": "saxum:block/terracite_9"
+      },
+      {
+        "model": "saxum:block/terracite_10"
+      },
+      {
+        "model": "saxum:block/terracite_11"
+      }
+    ]
+  }
+}

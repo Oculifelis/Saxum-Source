@@ -1,0 +1,190 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/polished_verdine_slab"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_1"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_2"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_3"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_4"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_5"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_6"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_7"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_8"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_9"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_10"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_11"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_12"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_13"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_14"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_15"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_16"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_17"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_18"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_19"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/polished_verdine"
+      },
+      {
+        "model": "saxum:block/polished_verdine_1"
+      },
+      {
+        "model": "saxum:block/polished_verdine_2"
+      },
+      {
+        "model": "saxum:block/polished_verdine_3"
+      },
+      {
+        "model": "saxum:block/polished_verdine_4"
+      },
+      {
+        "model": "saxum:block/polished_verdine_5"
+      },
+      {
+        "model": "saxum:block/polished_verdine_6"
+      },
+      {
+        "model": "saxum:block/polished_verdine_7"
+      },
+      {
+        "model": "saxum:block/polished_verdine_8"
+      },
+      {
+        "model": "saxum:block/polished_verdine_9"
+      },
+      {
+        "model": "saxum:block/polished_verdine_10"
+      },
+      {
+        "model": "saxum:block/polished_verdine_11"
+      },
+      {
+        "model": "saxum:block/polished_verdine_12"
+      },
+      {
+        "model": "saxum:block/polished_verdine_13"
+      },
+      {
+        "model": "saxum:block/polished_verdine_14"
+      },
+      {
+        "model": "saxum:block/polished_verdine_15"
+      },
+      {
+        "model": "saxum:block/polished_verdine_16"
+      },
+      {
+        "model": "saxum:block/polished_verdine_17"
+      },
+      {
+        "model": "saxum:block/polished_verdine_18"
+      },
+      {
+        "model": "saxum:block/polished_verdine_19"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/polished_verdine_slab_top"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_1"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_2"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_3"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_4"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_5"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_6"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_7"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_8"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_9"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_10"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_11"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_12"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_13"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_14"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_15"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_16"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_17"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_18"
+      },
+      {
+        "model": "saxum:block/polished_verdine_slab_top_19"
+      }
+    ]
+  }
+}

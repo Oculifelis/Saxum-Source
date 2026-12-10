@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/pitchblende"
+      },
+      {
+        "model": "saxum:block/pitchblende_1"
+      },
+      {
+        "model": "saxum:block/pitchblende_2"
+      },
+      {
+        "model": "saxum:block/pitchblende_3"
+      },
+      {
+        "model": "saxum:block/pitchblende_4"
+      },
+      {
+        "model": "saxum:block/pitchblende_5"
+      },
+      {
+        "model": "saxum:block/pitchblende_6"
+      },
+      {
+        "model": "saxum:block/pitchblende_7"
+      }
+    ]
+  }
+}

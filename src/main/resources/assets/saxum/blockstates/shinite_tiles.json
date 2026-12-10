@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/shinite_tiles"
+      },
+      {
+        "model": "saxum:block/shinite_tiles_1"
+      },
+      {
+        "model": "saxum:block/shinite_tiles_2"
+      },
+      {
+        "model": "saxum:block/shinite_tiles_3"
+      },
+      {
+        "model": "saxum:block/shinite_tiles_4"
+      },
+      {
+        "model": "saxum:block/shinite_tiles_5"
+      },
+      {
+        "model": "saxum:block/shinite_tiles_6"
+      },
+      {
+        "model": "saxum:block/shinite_tiles_7"
+      },
+      {
+        "model": "saxum:block/shinite_tiles_8"
+      },
+      {
+        "model": "saxum:block/shinite_tiles_9"
+      },
+      {
+        "model": "saxum:block/shinite_tiles_10"
+      },
+      {
+        "model": "saxum:block/shinite_tiles_11"
+      }
+    ]
+  }
+}

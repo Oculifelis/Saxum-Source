@@ -1,0 +1,66 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_scintillite"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_1"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_2"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_3"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_4"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_5"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_6"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_7"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_8"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_9"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_10"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_11"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_12"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_13"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_14"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_15"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_16"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_17"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_18"
+      },
+      {
+        "model": "saxum:block/polished_scintillite_19"
+      }
+    ]
+  }
+}

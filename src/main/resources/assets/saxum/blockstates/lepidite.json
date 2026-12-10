@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/lepidite"
+      },
+      {
+        "model": "saxum:block/lepidite_1"
+      },
+      {
+        "model": "saxum:block/lepidite_2"
+      },
+      {
+        "model": "saxum:block/lepidite_3"
+      },
+      {
+        "model": "saxum:block/lepidite_4"
+      },
+      {
+        "model": "saxum:block/lepidite_5"
+      },
+      {
+        "model": "saxum:block/lepidite_6"
+      },
+      {
+        "model": "saxum:block/lepidite_7"
+      },
+      {
+        "model": "saxum:block/lepidite_8"
+      },
+      {
+        "model": "saxum:block/lepidite_9"
+      },
+      {
+        "model": "saxum:block/lepidite_10"
+      },
+      {
+        "model": "saxum:block/lepidite_11"
+      }
+    ]
+  }
+}

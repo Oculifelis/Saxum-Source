@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "saxum:block/scintillite_pillar_top",
+    "side": "saxum:block/scintillite_pillar"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "type": "saxum:cave_dressing",
+  "config": {
+    "block": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "saxum:ammonite_fossil"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:trilobite_fossil"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:fern_fossil"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:fish_fossil"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:crinoid_fossil"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:sea_urchin_fossil"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:shark_tooth"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:amber_insect"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:raptor_claw"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:mammoth_tusk"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:nautilus_fossil"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:belemnite_fossil"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:coral_fossil"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:ginkgo_fossil"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:sand_dollar_fossil"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:dinosaur_egg_fossil"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "tries": 6,
+    "ceiling": false,
+    "min_y": -20,
+    "max_y": 60
+  }
+}

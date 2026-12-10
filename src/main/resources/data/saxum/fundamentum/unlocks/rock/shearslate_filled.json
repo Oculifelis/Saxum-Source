@@ -1,8 +1,0 @@
-{
-  "name": "unlock.saxum.rock.shearslate_filled",
-  "icon": "saxum:chiseled_shearslate",
-  "hidden": false,
-  "parents": [
-    "saxum:rock/shearslate"
-  ]
-}

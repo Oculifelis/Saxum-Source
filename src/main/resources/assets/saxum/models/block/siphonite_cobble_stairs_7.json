@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "saxum:block/siphonite_cobble_7",
+    "top": "saxum:block/siphonite_cobble_7",
+    "side": "saxum:block/siphonite_cobble_7"
+  }
+}

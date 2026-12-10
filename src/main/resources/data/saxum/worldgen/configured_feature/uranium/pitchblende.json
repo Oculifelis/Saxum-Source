@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "discard_chance_on_air_exposure": 0.0,
+    "size": 3,
+    "targets": [
+      {
+        "state": {
+          "Name": "saxum:pitchblende"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:stone"
+        }
+      },
+      {
+        "state": {
+          "Name": "saxum:pitchblende"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:deepslate"
+        }
+      },
+      {
+        "state": {
+          "Name": "saxum:pitchblende"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "saxum:schizolith"
+        }
+      },
+      {
+        "state": {
+          "Name": "saxum:pitchblende"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "saxum:vittalite"
+        }
+      },
+      {
+        "state": {
+          "Name": "saxum:pitchblende"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "saxum:scintillite"
+        }
+      },
+      {
+        "state": {
+          "Name": "saxum:pitchblende"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "saxum:ashveil"
+        }
+      }
+    ]
+  }
+}

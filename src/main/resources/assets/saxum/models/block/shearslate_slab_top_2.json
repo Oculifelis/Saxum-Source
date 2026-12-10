@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "saxum:block/shearslate_2",
-    "top": "saxum:block/shearslate_2",
-    "side": "saxum:block/shearslate_2"
-  }
-}

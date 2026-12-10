@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/mossy_froth_stone_cobble"
+      },
+      {
+        "model": "saxum:block/mossy_froth_stone_cobble_1"
+      },
+      {
+        "model": "saxum:block/mossy_froth_stone_cobble_2"
+      },
+      {
+        "model": "saxum:block/mossy_froth_stone_cobble_3"
+      }
+    ]
+  }
+}

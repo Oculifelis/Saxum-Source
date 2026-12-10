@@ -1,0 +1,54 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/natalite_bricks"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_1"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_2"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_3"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_4"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_5"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_6"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_7"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_8"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_9"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_10"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_11"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_12"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_13"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_14"
+      },
+      {
+        "model": "saxum:block/natalite_bricks_15"
+      }
+    ]
+  }
+}

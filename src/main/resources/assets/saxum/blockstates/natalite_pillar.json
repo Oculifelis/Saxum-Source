@@ -1,0 +1,202 @@
+{
+  "variants": {
+    "axis=y": [
+      {
+        "model": "saxum:block/natalite_pillar"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_1"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_2"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_3"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_4"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_5"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_6"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_7"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_8"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_9"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_10"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_11"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_12"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_13"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_14"
+      },
+      {
+        "model": "saxum:block/natalite_pillar_15"
+      }
+    ],
+    "axis=z": [
+      {
+        "model": "saxum:block/natalite_pillar_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_1_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_2_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_3_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_4_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_5_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_6_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_7_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_8_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_9_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_10_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_11_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_12_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_13_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_14_horizontal",
+        "x": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_15_horizontal",
+        "x": 90
+      }
+    ],
+    "axis=x": [
+      {
+        "model": "saxum:block/natalite_pillar_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_1_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_2_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_3_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_4_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_5_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_6_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_7_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_8_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_9_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_10_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_11_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_12_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_13_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_14_horizontal",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "saxum:block/natalite_pillar_15_horizontal",
+        "x": 90,
+        "y": 90
+      }
+    ]
+  }
+}

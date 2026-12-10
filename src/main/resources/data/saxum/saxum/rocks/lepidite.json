@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "saxum:lepidite",
+    "saxum:lepidite_cobble",
+    "saxum:mossy_lepidite_cobble",
+    "saxum:polished_lepidite",
+    "saxum:lepidite_bricks",
+    "saxum:cracked_lepidite_bricks",
+    "saxum:mossy_lepidite_bricks",
+    "saxum:lepidite_tiles",
+    "saxum:chiseled_lepidite",
+    "saxum:lepidite_pillar",
+    "saxum:lepidite_stairs",
+    "saxum:lepidite_slab",
+    "saxum:lepidite_wall",
+    "saxum:lepidite_cobble_stairs",
+    "saxum:lepidite_cobble_slab",
+    "saxum:lepidite_cobble_wall",
+    "saxum:mossy_lepidite_cobble_stairs",
+    "saxum:mossy_lepidite_cobble_slab",
+    "saxum:mossy_lepidite_cobble_wall",
+    "saxum:polished_lepidite_stairs",
+    "saxum:polished_lepidite_slab",
+    "saxum:polished_lepidite_wall",
+    "saxum:lepidite_brick_stairs",
+    "saxum:lepidite_brick_slab",
+    "saxum:lepidite_brick_wall"
+  ],
+  "kind": "saxum.kind.igneous",
+  "traits": [
+    "saxum:glinting"
+  ],
+  "sample": "saxum:lepidite_sample"
+}

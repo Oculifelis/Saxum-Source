@@ -10,8 +10,16 @@ import com.oculifelis.saxum.world.SaxumWorld;
 import java.util.Optional;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.Holder;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.level.biome.Biome;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.ComponentUtils;
+import com.oculifelis.saxum.data.ProvinceOresDef;
+import java.util.ArrayList;
+import java.util.List;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
@@ -28,6 +36,8 @@ import net.minecraft.world.level.block.state.BlockState;
 /** Names the rock, its province and the province's ore bias. Better hammers also look ahead. */
 public class ProspectingHammerItem extends Item {
     public static final int RANGE = 1200;
+    /** Biomes the hammer names when struck inside them, such as the underground biomes. */
+    public static final TagKey<Biome> HAMMER_NAMED = TagKey.create(Registries.BIOME, Saxum.id("hammer_named"));
     private final int readout;
 
     public ProspectingHammerItem(int readout, Properties properties) {
@@ -98,9 +108,21 @@ public class ProspectingHammerItem extends Item {
         } else {
             out.append(state.getBlock().getName()).append(". ");
         }
+        Holder<Biome> biome = level.getBiome(pos);
+        if (biome.is(HAMMER_NAMED)) {
+            biome.unwrapKey().ifPresent(k -> out.append(Component.translatable("saxum.hammer.biome",
+                    Component.translatable(k.identifier().toLanguageKey("biome")))).append(" "));
+        }
         if (here >= 0) {
             String note = d.provinceList().get(here).oreNote();
             if (!note.isEmpty()) out.append(Component.translatable(note));
+            List<Component> metals = new ArrayList<>();
+            for (ProvinceOresDef o : SaxumData.oresFor(d.provinceIds().get(here))) {
+                for (String m : o.metals()) metals.add(Component.translatable(m));
+            }
+            if (!metals.isEmpty()) {
+                out.append(" ").append(Component.translatable("saxum.hammer.metals", ComponentUtils.formatList(metals, Component.literal(", "))));
+            }
             if (readout >= 2) {
                 int[] next = nextProvince(level, pos, facing, here);
                 if (next != null) {

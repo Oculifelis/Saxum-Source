@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "minecraft:sulfur"
+    }
+  ],
+  "values": [
+    "saxum:verdine",
+    "saxum:verdine_cobble",
+    "saxum:mossy_verdine_cobble",
+    "saxum:polished_verdine",
+    "saxum:verdine_bricks",
+    "saxum:cracked_verdine_bricks",
+    "saxum:mossy_verdine_bricks",
+    "saxum:verdine_tiles",
+    "saxum:chiseled_verdine",
+    "saxum:verdine_pillar"
+  ]
+}

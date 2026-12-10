@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:cretite_bricks",
+  "result": {
+    "count": 1,
+    "id": "saxum:cretite_brick_wall"
+  }
+}

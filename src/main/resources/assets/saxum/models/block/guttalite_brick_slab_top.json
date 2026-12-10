@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "saxum:block/guttalite_bricks",
+    "top": "saxum:block/guttalite_bricks",
+    "side": "saxum:block/guttalite_bricks"
+  }
+}

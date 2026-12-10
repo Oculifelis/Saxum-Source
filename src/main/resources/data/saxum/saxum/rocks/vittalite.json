@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "saxum:vittalite",
+    "saxum:vittalite_cobble",
+    "saxum:mossy_vittalite_cobble",
+    "saxum:polished_vittalite",
+    "saxum:vittalite_bricks",
+    "saxum:cracked_vittalite_bricks",
+    "saxum:mossy_vittalite_bricks",
+    "saxum:vittalite_tiles",
+    "saxum:chiseled_vittalite",
+    "saxum:vittalite_pillar",
+    "saxum:vittalite_stairs",
+    "saxum:vittalite_slab",
+    "saxum:vittalite_wall",
+    "saxum:vittalite_cobble_stairs",
+    "saxum:vittalite_cobble_slab",
+    "saxum:vittalite_cobble_wall",
+    "saxum:mossy_vittalite_cobble_stairs",
+    "saxum:mossy_vittalite_cobble_slab",
+    "saxum:mossy_vittalite_cobble_wall",
+    "saxum:polished_vittalite_stairs",
+    "saxum:polished_vittalite_slab",
+    "saxum:polished_vittalite_wall",
+    "saxum:vittalite_brick_stairs",
+    "saxum:vittalite_brick_slab",
+    "saxum:vittalite_brick_wall"
+  ],
+  "kind": "saxum.kind.metamorphic",
+  "traits": [
+    "saxum:blast_proof"
+  ],
+  "sample": "saxum:vittalite_sample"
+}

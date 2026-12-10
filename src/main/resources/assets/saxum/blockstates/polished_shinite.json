@@ -1,0 +1,78 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_shinite"
+      },
+      {
+        "model": "saxum:block/polished_shinite_1"
+      },
+      {
+        "model": "saxum:block/polished_shinite_2"
+      },
+      {
+        "model": "saxum:block/polished_shinite_3"
+      },
+      {
+        "model": "saxum:block/polished_shinite_4"
+      },
+      {
+        "model": "saxum:block/polished_shinite_5"
+      },
+      {
+        "model": "saxum:block/polished_shinite_6"
+      },
+      {
+        "model": "saxum:block/polished_shinite_7"
+      },
+      {
+        "model": "saxum:block/polished_shinite_8"
+      },
+      {
+        "model": "saxum:block/polished_shinite_9"
+      },
+      {
+        "model": "saxum:block/polished_shinite_10"
+      },
+      {
+        "model": "saxum:block/polished_shinite_11"
+      },
+      {
+        "model": "saxum:block/polished_shinite_12"
+      },
+      {
+        "model": "saxum:block/polished_shinite_13"
+      },
+      {
+        "model": "saxum:block/polished_shinite_14"
+      },
+      {
+        "model": "saxum:block/polished_shinite_15"
+      },
+      {
+        "model": "saxum:block/polished_shinite_16"
+      },
+      {
+        "model": "saxum:block/polished_shinite_17"
+      },
+      {
+        "model": "saxum:block/polished_shinite_18"
+      },
+      {
+        "model": "saxum:block/polished_shinite_19"
+      },
+      {
+        "model": "saxum:block/polished_shinite_20"
+      },
+      {
+        "model": "saxum:block/polished_shinite_21"
+      },
+      {
+        "model": "saxum:block/polished_shinite_22"
+      },
+      {
+        "model": "saxum:block/polished_shinite_23"
+      }
+    ]
+  }
+}

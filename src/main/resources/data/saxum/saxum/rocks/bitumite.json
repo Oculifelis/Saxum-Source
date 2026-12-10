@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "saxum:bitumite",
+    "saxum:bitumite_cobble",
+    "saxum:mossy_bitumite_cobble",
+    "saxum:polished_bitumite",
+    "saxum:bitumite_bricks",
+    "saxum:cracked_bitumite_bricks",
+    "saxum:mossy_bitumite_bricks",
+    "saxum:bitumite_tiles",
+    "saxum:chiseled_bitumite",
+    "saxum:bitumite_pillar",
+    "saxum:bitumite_stairs",
+    "saxum:bitumite_slab",
+    "saxum:bitumite_wall",
+    "saxum:bitumite_cobble_stairs",
+    "saxum:bitumite_cobble_slab",
+    "saxum:bitumite_cobble_wall",
+    "saxum:mossy_bitumite_cobble_stairs",
+    "saxum:mossy_bitumite_cobble_slab",
+    "saxum:mossy_bitumite_cobble_wall",
+    "saxum:polished_bitumite_stairs",
+    "saxum:polished_bitumite_slab",
+    "saxum:polished_bitumite_wall",
+    "saxum:bitumite_brick_stairs",
+    "saxum:bitumite_brick_slab",
+    "saxum:bitumite_brick_wall"
+  ],
+  "kind": "saxum.kind.sedimentary",
+  "traits": [
+    "saxum:fuel"
+  ],
+  "sample": "saxum:bitumite_sample"
+}

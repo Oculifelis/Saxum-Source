@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "saxum:block/mossy_froth_stone_cobble"
+  }
+}

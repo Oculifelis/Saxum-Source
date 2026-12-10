@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/verdine_tiles"
+      },
+      {
+        "model": "saxum:block/verdine_tiles_1"
+      },
+      {
+        "model": "saxum:block/verdine_tiles_2"
+      },
+      {
+        "model": "saxum:block/verdine_tiles_3"
+      },
+      {
+        "model": "saxum:block/verdine_tiles_4"
+      },
+      {
+        "model": "saxum:block/verdine_tiles_5"
+      },
+      {
+        "model": "saxum:block/verdine_tiles_6"
+      },
+      {
+        "model": "saxum:block/verdine_tiles_7"
+      }
+    ]
+  }
+}

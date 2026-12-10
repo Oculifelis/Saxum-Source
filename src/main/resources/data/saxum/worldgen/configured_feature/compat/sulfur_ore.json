@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:block",
+      "value": "minecraft:sulfur"
+    }
+  ],
+  "type": "minecraft:ore",
+  "config": {
+    "discard_chance_on_air_exposure": 0.0,
+    "size": 12,
+    "targets": [
+      {
+        "state": {
+          "Name": "minecraft:sulfur"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "saxum:ashveil"
+        }
+      },
+      {
+        "state": {
+          "Name": "minecraft:sulfur"
+        },
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "saxum:hearthrock"
+        }
+      }
+    ]
+  }
+}

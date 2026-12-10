@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_ashveil"
+      },
+      {
+        "model": "saxum:block/polished_ashveil_1"
+      },
+      {
+        "model": "saxum:block/polished_ashveil_2"
+      },
+      {
+        "model": "saxum:block/polished_ashveil_3"
+      }
+    ]
+  }
+}

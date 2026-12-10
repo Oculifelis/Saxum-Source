@@ -1,0 +1,31 @@
+{
+  "name": "saxum.province.green_scar",
+  "ore_note": "saxum.province.green_scar.ores",
+  "main_rock": "saxum:verdine",
+  "weight": 1,
+  "bands": [
+    {
+      "block": "saxum:verdine",
+      "min_y": -10,
+      "max_y": 80,
+      "wave": 5.0,
+      "fold_amplitude": 10.0,
+      "fold_wavelength": 110.0
+    },
+    {
+      "block": "saxum:shinite",
+      "min_y": -50,
+      "max_y": -8,
+      "wave": 3.0,
+      "fold_amplitude": 4.0,
+      "fold_wavelength": 120.0
+    }
+  ],
+  "extra_features": [
+    "saxum:extra/emerald",
+    "saxum:extra/copper",
+    "saxum:extra/green_scar_geode"
+  ],
+  "boulder_chance": 0.1,
+  "boulder_block": "saxum:verdine"
+}

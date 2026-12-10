@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:mossy_mirebed_cobble",
+  "result": {
+    "count": 1,
+    "id": "saxum:mossy_mirebed_cobble_wall"
+  }
+}

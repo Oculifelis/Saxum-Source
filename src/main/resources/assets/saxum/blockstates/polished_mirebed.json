@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_mirebed"
+      },
+      {
+        "model": "saxum:block/polished_mirebed_1"
+      },
+      {
+        "model": "saxum:block/polished_mirebed_2"
+      },
+      {
+        "model": "saxum:block/polished_mirebed_3"
+      }
+    ]
+  }
+}

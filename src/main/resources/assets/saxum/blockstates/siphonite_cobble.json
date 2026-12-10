@@ -1,0 +1,78 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/siphonite_cobble"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_1"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_2"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_3"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_4"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_5"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_6"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_7"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_8"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_9"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_10"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_11"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_12"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_13"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_14"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_15"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_16"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_17"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_18"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_19"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_20"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_21"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_22"
+      },
+      {
+        "model": "saxum:block/siphonite_cobble_23"
+      }
+    ]
+  }
+}

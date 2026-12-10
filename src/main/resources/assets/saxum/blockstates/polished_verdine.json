@@ -1,0 +1,66 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_verdine"
+      },
+      {
+        "model": "saxum:block/polished_verdine_1"
+      },
+      {
+        "model": "saxum:block/polished_verdine_2"
+      },
+      {
+        "model": "saxum:block/polished_verdine_3"
+      },
+      {
+        "model": "saxum:block/polished_verdine_4"
+      },
+      {
+        "model": "saxum:block/polished_verdine_5"
+      },
+      {
+        "model": "saxum:block/polished_verdine_6"
+      },
+      {
+        "model": "saxum:block/polished_verdine_7"
+      },
+      {
+        "model": "saxum:block/polished_verdine_8"
+      },
+      {
+        "model": "saxum:block/polished_verdine_9"
+      },
+      {
+        "model": "saxum:block/polished_verdine_10"
+      },
+      {
+        "model": "saxum:block/polished_verdine_11"
+      },
+      {
+        "model": "saxum:block/polished_verdine_12"
+      },
+      {
+        "model": "saxum:block/polished_verdine_13"
+      },
+      {
+        "model": "saxum:block/polished_verdine_14"
+      },
+      {
+        "model": "saxum:block/polished_verdine_15"
+      },
+      {
+        "model": "saxum:block/polished_verdine_16"
+      },
+      {
+        "model": "saxum:block/polished_verdine_17"
+      },
+      {
+        "model": "saxum:block/polished_verdine_18"
+      },
+      {
+        "model": "saxum:block/polished_verdine_19"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "saxum:uranium_glass",
+  "config": {
+    "ore": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:pitchblende"
+      }
+    },
+    "glass": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:uranium_glass"
+      }
+    },
+    "hosts": "saxum:uranium_glass_hosts",
+    "tube_length": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 5
+    },
+    "ore_depth": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 4
+    },
+    "nodules": 2
+  }
+}

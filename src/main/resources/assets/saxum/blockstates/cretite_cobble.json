@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/cretite_cobble"
+      },
+      {
+        "model": "saxum:block/cretite_cobble_1"
+      },
+      {
+        "model": "saxum:block/cretite_cobble_2"
+      },
+      {
+        "model": "saxum:block/cretite_cobble_3"
+      }
+    ]
+  }
+}

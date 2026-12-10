@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "saxum:terracite",
+    "saxum:terracite_cobble",
+    "saxum:mossy_terracite_cobble",
+    "saxum:polished_terracite",
+    "saxum:terracite_bricks",
+    "saxum:cracked_terracite_bricks",
+    "saxum:mossy_terracite_bricks",
+    "saxum:terracite_tiles",
+    "saxum:chiseled_terracite",
+    "saxum:terracite_pillar",
+    "saxum:terracite_stairs",
+    "saxum:terracite_slab",
+    "saxum:terracite_wall",
+    "saxum:terracite_cobble_stairs",
+    "saxum:terracite_cobble_slab",
+    "saxum:terracite_cobble_wall",
+    "saxum:mossy_terracite_cobble_stairs",
+    "saxum:mossy_terracite_cobble_slab",
+    "saxum:mossy_terracite_cobble_wall",
+    "saxum:polished_terracite_stairs",
+    "saxum:polished_terracite_slab",
+    "saxum:polished_terracite_wall",
+    "saxum:terracite_brick_stairs",
+    "saxum:terracite_brick_slab",
+    "saxum:terracite_brick_wall"
+  ],
+  "kind": "saxum.kind.sedimentary",
+  "traits": [
+    "saxum:accreting"
+  ],
+  "sample": "saxum:terracite_sample"
+}

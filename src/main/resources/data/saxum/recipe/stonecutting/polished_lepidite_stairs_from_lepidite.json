@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:lepidite",
+  "result": {
+    "count": 1,
+    "id": "saxum:polished_lepidite_stairs"
+  }
+}

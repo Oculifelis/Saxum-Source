@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/stairs",
-  "textures": {
-    "bottom": "saxum:block/shearslate_1",
-    "top": "saxum:block/shearslate_1",
-    "side": "saxum:block/shearslate_1"
-  }
-}

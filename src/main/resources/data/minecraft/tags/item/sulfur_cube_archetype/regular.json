@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "minecraft:sulfur"
+    }
+  ],
+  "values": [
+    "saxum:cretite",
+    "saxum:cretite_cobble",
+    "saxum:mossy_cretite_cobble",
+    "saxum:polished_cretite",
+    "saxum:cretite_bricks",
+    "saxum:cracked_cretite_bricks",
+    "saxum:mossy_cretite_bricks",
+    "saxum:cretite_tiles",
+    "saxum:chiseled_cretite",
+    "saxum:cretite_pillar",
+    "saxum:mirebed",
+    "saxum:mirebed_cobble",
+    "saxum:mossy_mirebed_cobble",
+    "saxum:polished_mirebed",
+    "saxum:mirebed_bricks",
+    "saxum:cracked_mirebed_bricks",
+    "saxum:mossy_mirebed_bricks",
+    "saxum:mirebed_tiles",
+    "saxum:chiseled_mirebed",
+    "saxum:mirebed_pillar"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:polished_schizolith",
+  "result": {
+    "count": 1,
+    "id": "saxum:schizolith_pillar"
+  }
+}

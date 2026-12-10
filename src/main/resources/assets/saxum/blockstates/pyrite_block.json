@@ -1,0 +1,186 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/pyrite_block"
+      },
+      {
+        "model": "saxum:block/pyrite_block",
+        "y": 90
+      },
+      {
+        "model": "saxum:block/pyrite_block",
+        "y": 180
+      },
+      {
+        "model": "saxum:block/pyrite_block",
+        "y": 270
+      },
+      {
+        "model": "saxum:block/pyrite_block_1"
+      },
+      {
+        "model": "saxum:block/pyrite_block_1",
+        "y": 90
+      },
+      {
+        "model": "saxum:block/pyrite_block_1",
+        "y": 180
+      },
+      {
+        "model": "saxum:block/pyrite_block_1",
+        "y": 270
+      },
+      {
+        "model": "saxum:block/pyrite_block_2"
+      },
+      {
+        "model": "saxum:block/pyrite_block_2",
+        "y": 90
+      },
+      {
+        "model": "saxum:block/pyrite_block_2",
+        "y": 180
+      },
+      {
+        "model": "saxum:block/pyrite_block_2",
+        "y": 270
+      },
+      {
+        "model": "saxum:block/pyrite_block_3"
+      },
+      {
+        "model": "saxum:block/pyrite_block_3",
+        "y": 90
+      },
+      {
+        "model": "saxum:block/pyrite_block_3",
+        "y": 180
+      },
+      {
+        "model": "saxum:block/pyrite_block_3",
+        "y": 270
+      },
+      {
+        "model": "saxum:block/pyrite_block_4"
+      },
+      {
+        "model": "saxum:block/pyrite_block_4",
+        "y": 90
+      },
+      {
+        "model": "saxum:block/pyrite_block_4",
+        "y": 180
+      },
+      {
+        "model": "saxum:block/pyrite_block_4",
+        "y": 270
+      },
+      {
+        "model": "saxum:block/pyrite_block_5"
+      },
+      {
+        "model": "saxum:block/pyrite_block_5",
+        "y": 90
+      },
+      {
+        "model": "saxum:block/pyrite_block_5",
+        "y": 180
+      },
+      {
+        "model": "saxum:block/pyrite_block_5",
+        "y": 270
+      },
+      {
+        "model": "saxum:block/pyrite_block_6"
+      },
+      {
+        "model": "saxum:block/pyrite_block_6",
+        "y": 90
+      },
+      {
+        "model": "saxum:block/pyrite_block_6",
+        "y": 180
+      },
+      {
+        "model": "saxum:block/pyrite_block_6",
+        "y": 270
+      },
+      {
+        "model": "saxum:block/pyrite_block_7"
+      },
+      {
+        "model": "saxum:block/pyrite_block_7",
+        "y": 90
+      },
+      {
+        "model": "saxum:block/pyrite_block_7",
+        "y": 180
+      },
+      {
+        "model": "saxum:block/pyrite_block_7",
+        "y": 270
+      },
+      {
+        "model": "saxum:block/pyrite_block_8"
+      },
+      {
+        "model": "saxum:block/pyrite_block_8",
+        "y": 90
+      },
+      {
+        "model": "saxum:block/pyrite_block_8",
+        "y": 180
+      },
+      {
+        "model": "saxum:block/pyrite_block_8",
+        "y": 270
+      },
+      {
+        "model": "saxum:block/pyrite_block_9"
+      },
+      {
+        "model": "saxum:block/pyrite_block_9",
+        "y": 90
+      },
+      {
+        "model": "saxum:block/pyrite_block_9",
+        "y": 180
+      },
+      {
+        "model": "saxum:block/pyrite_block_9",
+        "y": 270
+      },
+      {
+        "model": "saxum:block/pyrite_block_10"
+      },
+      {
+        "model": "saxum:block/pyrite_block_10",
+        "y": 90
+      },
+      {
+        "model": "saxum:block/pyrite_block_10",
+        "y": 180
+      },
+      {
+        "model": "saxum:block/pyrite_block_10",
+        "y": 270
+      },
+      {
+        "model": "saxum:block/pyrite_block_11"
+      },
+      {
+        "model": "saxum:block/pyrite_block_11",
+        "y": 90
+      },
+      {
+        "model": "saxum:block/pyrite_block_11",
+        "y": 180
+      },
+      {
+        "model": "saxum:block/pyrite_block_11",
+        "y": 270
+      }
+    ]
+  }
+}

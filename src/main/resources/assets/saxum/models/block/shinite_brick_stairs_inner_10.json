@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "saxum:block/shinite_bricks_10",
+    "top": "saxum:block/shinite_bricks_10",
+    "side": "saxum:block/shinite_bricks_10"
+  }
+}

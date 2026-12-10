@@ -1,0 +1,12 @@
+{
+  "feature": "saxum:extra/marble_outcrop",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 7
+    },
+    {
+      "type": "minecraft:in_square"
+    }
+  ]
+}

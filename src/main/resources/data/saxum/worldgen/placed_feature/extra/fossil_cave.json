@@ -1,0 +1,9 @@
+{
+  "feature": "saxum:extra/fossil_cave",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 3
+    }
+  ]
+}

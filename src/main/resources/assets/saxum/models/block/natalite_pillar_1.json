@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "saxum:block/natalite_pillar_top_1",
+    "side": "saxum:block/natalite_pillar_1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "minecraft:sulfur"
+    }
+  ],
+  "values": [
+    "saxum:vittalite",
+    "saxum:vittalite_cobble",
+    "saxum:mossy_vittalite_cobble",
+    "saxum:polished_vittalite",
+    "saxum:vittalite_bricks",
+    "saxum:cracked_vittalite_bricks",
+    "saxum:mossy_vittalite_bricks",
+    "saxum:vittalite_tiles",
+    "saxum:chiseled_vittalite",
+    "saxum:vittalite_pillar"
+  ]
+}

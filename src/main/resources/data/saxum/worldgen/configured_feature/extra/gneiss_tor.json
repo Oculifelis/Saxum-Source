@@ -1,0 +1,33 @@
+{
+  "type": "saxum:spire",
+  "config": {
+    "block": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "saxum:vittalite"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "saxum:scintillite"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 7
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 3
+    },
+    "taper": 0.5
+  }
+}

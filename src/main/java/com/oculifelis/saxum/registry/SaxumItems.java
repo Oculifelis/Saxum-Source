@@ -75,7 +75,7 @@ public final class SaxumItems {
         }
         SaxumBlocks.ROCK_BLOCKS.forEach((id, b) -> BLOCK_ITEMS.put(id, ITEMS.registerSimpleBlockItem(id, b)));
         SaxumBlocks.DISPLAYS.forEach((id, b) -> BLOCK_ITEMS.put(id, ITEMS.registerSimpleBlockItem(id, b)));
-        for (SaxumBlocks.Rock r : SaxumBlocks.ROCKS) {
+        for (SaxumBlocks.Rock r : java.util.stream.Stream.concat(SaxumBlocks.ROCKS.stream(), SaxumBlocks.SPECIALS.stream()).toList()) {
             SAMPLES.put(r.name(), ITEMS.registerSimpleItem(r.name() + "_sample"));
         }
         for (String f : List.of("shell", "pyrite_cube", "calcite_crystal", "olivine")) {
@@ -83,8 +83,8 @@ public final class SaxumItems {
         }
     }
 
-    public static final DeferredItem<BlockItem> SEEPSTONE_FOSSIL = ITEMS.registerSimpleBlockItem(SaxumBlocks.SEEPSTONE_FOSSIL);
-    public static final DeferredItem<Item> SHEARSLATE_TILE = ITEMS.registerSimpleItem("shearslate_tile");
+    public static final DeferredItem<BlockItem> GUTTALITE_FOSSIL = ITEMS.registerSimpleBlockItem(SaxumBlocks.GUTTALITE_FOSSIL);
+    public static final DeferredItem<Item> SCHIZOLITH_TILE = ITEMS.registerSimpleItem("schizolith_tile");
     public static final DeferredItem<FieldJournalItem> FIELD_JOURNAL = ITEMS.registerItem("field_journal",
             FieldJournalItem::new, () -> new Item.Properties().stacksTo(1));
 
@@ -102,8 +102,8 @@ public final class SaxumItems {
                 }
                 SAMPLES.values().forEach(s -> out.accept(s.get()));
                 SaxumBlocks.ROCK_BLOCKS.keySet().forEach(id -> out.accept(BLOCK_ITEMS.get(id).get()));
-                out.accept(SEEPSTONE_FOSSIL.get());
-                out.accept(SHEARSLATE_TILE.get());
+                out.accept(GUTTALITE_FOSSIL.get());
+                out.accept(SCHIZOLITH_TILE.get());
                 FINDS.forEach(f -> out.accept(f.get()));
                 SaxumBlocks.DISPLAYS.keySet().forEach(id -> out.accept(BLOCK_ITEMS.get(id).get()));
             }).build());

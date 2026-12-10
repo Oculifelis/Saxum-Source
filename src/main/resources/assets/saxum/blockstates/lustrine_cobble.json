@@ -12,6 +12,36 @@
       },
       {
         "model": "saxum:block/lustrine_cobble_3"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_4"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_5"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_6"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_7"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_8"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_9"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_10"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_11"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_12"
+      },
+      {
+        "model": "saxum:block/lustrine_cobble_13"
       }
     ]
   }

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "saxum:block/lustrine_cobble_10",
+    "top": "saxum:block/lustrine_cobble_10",
+    "side": "saxum:block/lustrine_cobble_10"
+  }
+}

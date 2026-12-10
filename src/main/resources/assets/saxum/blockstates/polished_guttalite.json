@@ -1,0 +1,66 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_guttalite"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_1"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_2"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_3"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_4"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_5"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_6"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_7"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_8"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_9"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_10"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_11"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_12"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_13"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_14"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_15"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_16"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_17"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_18"
+      },
+      {
+        "model": "saxum:block/polished_guttalite_19"
+      }
+    ]
+  }
+}

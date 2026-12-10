@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:block",
+      "value": "minecraft:sulfur"
+    }
+  ],
+  "values": [
+    "saxum:ashveil",
+    "saxum:hearthrock",
+    "saxum:terracite"
+  ]
+}

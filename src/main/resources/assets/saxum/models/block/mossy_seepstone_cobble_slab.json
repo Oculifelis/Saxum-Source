@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "saxum:block/mossy_seepstone_cobble",
-    "top": "saxum:block/mossy_seepstone_cobble",
-    "side": "saxum:block/mossy_seepstone_cobble"
-  }
-}

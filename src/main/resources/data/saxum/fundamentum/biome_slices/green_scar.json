@@ -1,0 +1,10 @@
+{
+  "biome": "saxum:green_scar",
+  "dimension": "minecraft:overworld",
+  "share": {
+    "with": "minecraft:forest",
+    "axis": "weirdness",
+    "side": "high"
+  },
+  "weight": 0.25
+}

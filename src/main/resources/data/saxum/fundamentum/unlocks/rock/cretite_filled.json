@@ -1,0 +1,8 @@
+{
+  "name": "unlock.saxum.rock.cretite_filled",
+  "icon": "saxum:chiseled_cretite",
+  "hidden": false,
+  "parents": [
+    "saxum:rock/cretite"
+  ]
+}

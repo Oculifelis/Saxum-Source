@@ -1,19 +1,28 @@
 package com.oculifelis.saxum.registry;
 
 import com.oculifelis.saxum.Saxum;
+import com.oculifelis.saxum.block.AccretingRockBlock;
+import com.oculifelis.saxum.block.FrothStoneBlock;
 import com.oculifelis.saxum.block.FossilBlock;
 import com.oculifelis.saxum.block.FossilDisplayBlock;
+import com.oculifelis.saxum.block.GlintRockBlock;
+import com.oculifelis.saxum.block.NataliteBlock;
+import com.oculifelis.saxum.block.BitumiteBlock;
+import com.oculifelis.saxum.block.SteamVentBlock;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
 import net.minecraft.sounds.SoundEvents;
+import com.oculifelis.saxum.block.BuddingCrystalBlock;
+import net.minecraft.world.level.block.AmethystClusterBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.StairBlock;
+import net.minecraft.world.level.block.TransparentBlock;
 import net.minecraft.world.level.block.WallBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
@@ -25,14 +34,42 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public final class SaxumBlocks {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(Saxum.MODID);
 
-    /** A rock. {@code polishedLight} is the light level of its polished shapes. */
-    public record Rock(String name, float hardness, float blast, MapColor color, int polishedLight) {}
+    /**
+     * A rock. {@code polishedLight} is the light level of its polished shapes, {@code friction} the slipperiness of
+     * every form (0.6 is plain stone) and {@code behaviour} picks the block class of its raw form.
+     */
+    public record Rock(String name, float hardness, float blast, MapColor color, int polishedLight, SoundType sound,
+                       float friction, String behaviour) {
+        Rock(String name, float hardness, float blast, MapColor color, int polishedLight, SoundType sound) {
+            this(name, hardness, blast, color, polishedLight, sound, 0.6F, "plain");
+        }
+    }
 
     public static final List<Rock> ROCKS = List.of(
-            new Rock("seepstone", 1.0F, 4.0F, MapColor.SAND, 0),
-            new Rock("shearslate", 1.8F, 6.0F, MapColor.COLOR_GRAY, 0),
-            new Rock("lustrine", 2.2F, 6.0F, MapColor.QUARTZ, 1),
-            new Rock("hearthrock", 3.5F, 9.0F, MapColor.COLOR_BLACK, 0));
+            new Rock("guttalite", 1.0F, 4.0F, MapColor.SAND, 0, SoundType.STONE),
+            new Rock("schizolith", 1.8F, 6.0F, MapColor.COLOR_GRAY, 0, SoundType.DEEPSLATE_TILES),
+            new Rock("lustrine", 2.2F, 6.0F, MapColor.QUARTZ, 1, SoundType.STONE),
+            new Rock("hearthrock", 3.5F, 9.0F, MapColor.COLOR_BLACK, 0, SoundType.DEEPSLATE),
+            new Rock("cretite", 0.8F, 3.0F, MapColor.SNOW, 0, SoundType.CALCITE),
+            new Rock("mirebed", 1.2F, 4.0F, MapColor.TERRACOTTA_GRAY, 0, SoundType.TUFF),
+            new Rock("scintillite", 2.0F, 6.0F, MapColor.COLOR_LIGHT_GRAY, 0, SoundType.STONE, 0.6F, "glint"),
+            new Rock("vittalite", 2.8F, 12.0F, MapColor.TERRACOTTA_PINK, 0, SoundType.STONE),
+            new Rock("shinite", 2.4F, 6.0F, MapColor.TERRACOTTA_WHITE, 0, SoundType.STONE),
+            new Rock("verdine", 1.8F, 6.0F, MapColor.COLOR_GREEN, 0, SoundType.STONE, 0.8F, "plain"),
+            new Rock("ashveil", 1.4F, 5.0F, MapColor.TERRACOTTA_LIGHT_GRAY, 0, SoundType.TUFF),
+            new Rock("terracite", 1.2F, 5.0F, MapColor.TERRACOTTA_YELLOW, 0, SoundType.DRIPSTONE_BLOCK, 0.6F, "accreting"));
+
+    /** Special rocks: the full form set like the other rocks; only the raw block has the special behaviour. */
+    public static final List<Rock> SPECIALS = List.of(
+            new Rock("siphonite", 3.0F, 9.0F, MapColor.TERRACOTTA_BLUE, 0, SoundType.DEEPSLATE),
+            new Rock("froth_stone", 0.6F, 2.0F, MapColor.TERRACOTTA_WHITE, 0, SoundType.TUFF, 0.6F, "float"),
+            new Rock("natalite", 3.0F, 9.0F, MapColor.COLOR_BLACK, 0, SoundType.DEEPSLATE, 0.6F, "north"),
+            new Rock("bitumite", 1.0F, 3.0F, MapColor.COLOR_BLACK, 0, SoundType.TUFF, 0.6F, "pitch"),
+            new Rock("lepidite", 1.6F, 5.0F, MapColor.COLOR_PINK, 0, SoundType.STONE, 0.6F, "glint"),
+            new Rock("sablite", 1.8F, 6.0F, MapColor.COLOR_BLACK, 0, SoundType.BASALT, 0.6F, "glint"));
+
+    /** Specials that ores show through, like the regular rocks. */
+    public static final List<String> ORE_HOST_SPECIALS = List.of("siphonite");
 
     /** Full block forms of each rock, in creative tab order. */
     public static final List<String> FORMS = List.of("raw", "cobble", "mossy_cobble", "polished", "bricks",
@@ -80,9 +117,8 @@ public final class SaxumBlocks {
         BlockBehaviour.Properties p = BlockBehaviour.Properties.of().mapColor(r.color())
                 .instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
                 .strength(r.hardness(), r.blast());
-        if (r.name().equals("shearslate")) p = p.sound(SoundType.DEEPSLATE_TILES);
-        else if (r.name().equals("hearthrock")) p = p.sound(SoundType.DEEPSLATE);
-        else p = p.sound(SoundType.STONE);
+        p = p.sound(r.sound());
+        if (r.friction() != 0.6F) p = p.friction(r.friction());
         if (polished && r.polishedLight() > 0) {
             int light = r.polishedLight();
             p = p.lightLevel(s -> light);
@@ -90,16 +126,36 @@ public final class SaxumBlocks {
         return p;
     }
 
+    /** Raw forms tick when their behaviour needs it. */
+    private static BlockBehaviour.Properties rawProps(Rock r) {
+        BlockBehaviour.Properties p = props(r, false);
+        if (r.behaviour().equals("accreting") || r.behaviour().equals("north")) p = p.randomTicks();
+        return p;
+    }
+
+    private static Function<BlockBehaviour.Properties, ? extends Block> factory(Rock r) {
+        return switch (r.behaviour()) {
+            case "glint" -> GlintRockBlock::new;
+            case "accreting" -> AccretingRockBlock::new;
+            case "float" -> FrothStoneBlock::new;
+            case "north" -> NataliteBlock::new;
+            case "pitch" -> BitumiteBlock::new;
+            default -> Block::new;
+        };
+    }
+
     static {
-        for (Rock r : ROCKS) {
+        for (Rock r : java.util.stream.Stream.concat(ROCKS.stream(), SPECIALS.stream()).toList()) {
+            boolean host = ROCKS.contains(r) || ORE_HOST_SPECIALS.contains(r.name());
             for (String form : FORMS) {
                 String id = formId(form, r.name());
                 boolean polished = form.equals("polished");
                 Function<BlockBehaviour.Properties, ? extends Block> f =
-                        form.equals("pillar") ? RotatedPillarBlock::new : Block::new;
-                DeferredBlock<? extends Block> base = BLOCKS.registerBlock(id, f, () -> props(r, polished));
+                        form.equals("pillar") ? RotatedPillarBlock::new : form.equals("raw") ? factory(r) : Block::new;
+                boolean raw = form.equals("raw");
+                DeferredBlock<? extends Block> base = BLOCKS.registerBlock(id, f, () -> raw ? rawProps(r) : props(r, polished));
                 ROCK_BLOCKS.put(id, base);
-                if (form.equals("raw")) RAW_ROCK_IDS.add(id);
+                if (form.equals("raw") && host) RAW_ROCK_IDS.add(id);
                 if (SHAPED_FORMS.contains(form)) {
                     String sb = shapeBase(form, r.name());
                     ROCK_BLOCKS.put(sb + "_stairs", BLOCKS.registerBlock(sb + "_stairs",
@@ -110,6 +166,46 @@ public final class SaxumBlocks {
                 }
             }
         }
+        ROCK_BLOCKS.put("steam_vent", BLOCKS.registerBlock("steam_vent", SteamVentBlock::new, () -> BlockBehaviour.Properties.of()
+                .mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
+                .strength(2.5F, 6.0F).sound(SoundType.BASALT)));
+        ROCK_BLOCKS.put("quartz_cluster", BLOCKS.registerBlock("quartz_cluster", p -> new AmethystClusterBlock(7.0F, 3.0F, p),
+                () -> clusterProps(MapColor.QUARTZ)));
+        ROCK_BLOCKS.put("calcite_cluster", BLOCKS.registerBlock("calcite_cluster", p -> new AmethystClusterBlock(5.0F, 3.0F, p),
+                () -> clusterProps(MapColor.TERRACOTTA_WHITE)));
+        ROCK_BLOCKS.put("pyrite_cluster", BLOCKS.registerBlock("pyrite_cluster", p -> new AmethystClusterBlock(8.0F, 1.0F, p),
+                () -> clusterProps(MapColor.GOLD)));
+        ROCK_BLOCKS.put("olivine_cluster", BLOCKS.registerBlock("olivine_cluster", p -> new AmethystClusterBlock(5.0F, 3.0F, p),
+                () -> clusterProps(MapColor.COLOR_LIGHT_GREEN)));
+        // Budding crystals: the bud stages and the budding block, grown like amethyst (the cluster is registered above).
+        // Each row: crystal, map colour, then height and side inset of the small, medium and large bud shapes.
+        // Amethyst-shaped buds use the vanilla sizes; pyrite buds are low cubes.
+        for (Object[] c : new Object[][] {
+                {"olivine", MapColor.COLOR_LIGHT_GREEN, 3F, 4F, 4F, 3F, 5F, 3F},
+                {"calcite", MapColor.TERRACOTTA_WHITE, 3F, 4F, 4F, 3F, 5F, 3F},
+                {"quartz", MapColor.QUARTZ, 3F, 4F, 4F, 3F, 5F, 3F},
+                {"pyrite", MapColor.GOLD, 3F, 5F, 5F, 4F, 8F, 1F}}) {
+            String crystal = (String) c[0];
+            MapColor color = (MapColor) c[1];
+            float sh = (Float) c[2], so = (Float) c[3], mh = (Float) c[4], mo = (Float) c[5], lh = (Float) c[6], lo = (Float) c[7];
+            ROCK_BLOCKS.put("small_" + crystal + "_bud", BLOCKS.registerBlock("small_" + crystal + "_bud",
+                    p -> new AmethystClusterBlock(sh, so, p), () -> budProps(color, SoundType.SMALL_AMETHYST_BUD, 1)));
+            ROCK_BLOCKS.put("medium_" + crystal + "_bud", BLOCKS.registerBlock("medium_" + crystal + "_bud",
+                    p -> new AmethystClusterBlock(mh, mo, p), () -> budProps(color, SoundType.MEDIUM_AMETHYST_BUD, 1)));
+            ROCK_BLOCKS.put("large_" + crystal + "_bud", BLOCKS.registerBlock("large_" + crystal + "_bud",
+                    p -> new AmethystClusterBlock(lh, lo, p), () -> budProps(color, SoundType.LARGE_AMETHYST_BUD, 2)));
+            ROCK_BLOCKS.put("budding_" + crystal, BLOCKS.registerBlock("budding_" + crystal,
+                    p -> new BuddingCrystalBlock(crystal, p), () -> crystalProps(color).randomTicks().pushReaction(PushReaction.DESTROY)));
+        }
+        ROCK_BLOCKS.put("pyrite_block", BLOCKS.registerBlock("pyrite_block", Block::new, () -> crystalProps(MapColor.GOLD)));
+        ROCK_BLOCKS.put("olivine_block", BLOCKS.registerBlock("olivine_block", Block::new, () -> crystalProps(MapColor.COLOR_LIGHT_GREEN)));
+        ROCK_BLOCKS.put("pitchblende", BLOCKS.registerBlock("pitchblende", Block::new, () -> BlockBehaviour.Properties.of()
+                .mapColor(MapColor.COLOR_BLACK).requiresCorrectToolForDrops().strength(4.0F, 6.0F).sound(SoundType.DEEPSLATE)
+                .instrument(NoteBlockInstrument.BASEDRUM)));
+        ROCK_BLOCKS.put("uranium_glass", BLOCKS.registerBlock("uranium_glass", TransparentBlock::new, () -> BlockBehaviour.Properties.of()
+                .mapColor(MapColor.COLOR_LIGHT_GREEN).requiresCorrectToolForDrops().strength(1.0F, 3.0F).sound(SoundType.GLASS)
+                .noOcclusion().isValidSpawn((st, l, ps, t) -> false).isRedstoneConductor((st, l, ps) -> false)
+                .isSuffocating((st, l, ps) -> false).isViewBlocking((st, l, ps) -> false)));
         for (String f : FOSSILS) {
             DISPLAYS.put(f, BLOCKS.registerBlock(f, FossilDisplayBlock::new, () -> BlockBehaviour.Properties.of()
                     .mapColor(MapColor.TERRACOTTA_WHITE).strength(0.3F).noOcclusion().sound(SoundType.BONE_BLOCK)
@@ -117,10 +213,25 @@ public final class SaxumBlocks {
         }
     }
 
-    public static final DeferredBlock<FossilBlock> SEEPSTONE_FOSSIL = BLOCKS.registerBlock("seepstone_fossil",
-            p -> new FossilBlock(ROCK_BLOCKS.get("seepstone").get(), SoundEvents.BRUSH_GRAVEL, SoundEvents.BRUSH_GRAVEL_COMPLETED, p),
+    public static final DeferredBlock<FossilBlock> GUTTALITE_FOSSIL = BLOCKS.registerBlock("guttalite_fossil",
+            p -> new FossilBlock(ROCK_BLOCKS.get("guttalite").get(), SoundEvents.BRUSH_GRAVEL, SoundEvents.BRUSH_GRAVEL_COMPLETED, p),
             () -> BlockBehaviour.Properties.of().mapColor(MapColor.SAND).instrument(NoteBlockInstrument.BASEDRUM)
                     .strength(0.8F, 4.0F).sound(SoundType.STONE).pushReaction(PushReaction.DESTROY));
+
+    private static BlockBehaviour.Properties clusterProps(MapColor color) {
+        return BlockBehaviour.Properties.of().mapColor(color).forceSolidOn().noOcclusion().strength(1.5F)
+                .sound(SoundType.AMETHYST_CLUSTER).lightLevel(s -> 3).pushReaction(PushReaction.DESTROY);
+    }
+
+    private static BlockBehaviour.Properties budProps(MapColor color, SoundType sound, int light) {
+        return BlockBehaviour.Properties.of().mapColor(color).forceSolidOn().noOcclusion().strength(1.5F)
+                .sound(sound).lightLevel(s -> light).pushReaction(PushReaction.DESTROY);
+    }
+
+    private static BlockBehaviour.Properties crystalProps(MapColor color) {
+        return BlockBehaviour.Properties.of().mapColor(color).requiresCorrectToolForDrops().strength(1.5F, 6.0F)
+                .sound(SoundType.AMETHYST);
+    }
 
     public static Block get(String id) {
         return ROCK_BLOCKS.get(id).get();

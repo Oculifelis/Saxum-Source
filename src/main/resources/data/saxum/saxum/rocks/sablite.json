@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "saxum:sablite",
+    "saxum:sablite_cobble",
+    "saxum:mossy_sablite_cobble",
+    "saxum:polished_sablite",
+    "saxum:sablite_bricks",
+    "saxum:cracked_sablite_bricks",
+    "saxum:mossy_sablite_bricks",
+    "saxum:sablite_tiles",
+    "saxum:chiseled_sablite",
+    "saxum:sablite_pillar",
+    "saxum:sablite_stairs",
+    "saxum:sablite_slab",
+    "saxum:sablite_wall",
+    "saxum:sablite_cobble_stairs",
+    "saxum:sablite_cobble_slab",
+    "saxum:sablite_cobble_wall",
+    "saxum:mossy_sablite_cobble_stairs",
+    "saxum:mossy_sablite_cobble_slab",
+    "saxum:mossy_sablite_cobble_wall",
+    "saxum:polished_sablite_stairs",
+    "saxum:polished_sablite_slab",
+    "saxum:polished_sablite_wall",
+    "saxum:sablite_brick_stairs",
+    "saxum:sablite_brick_slab",
+    "saxum:sablite_brick_wall"
+  ],
+  "kind": "saxum.kind.metamorphic",
+  "traits": [
+    "saxum:glinting"
+  ],
+  "sample": "saxum:sablite_sample"
+}

@@ -1,0 +1,54 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/natalite_tiles"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_1"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_2"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_3"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_4"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_5"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_6"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_7"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_8"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_9"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_10"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_11"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_12"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_13"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_14"
+      },
+      {
+        "model": "saxum:block/natalite_tiles_15"
+      }
+    ]
+  }
+}

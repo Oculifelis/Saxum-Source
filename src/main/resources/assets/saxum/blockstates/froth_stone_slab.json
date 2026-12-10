@@ -1,0 +1,154 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/froth_stone_slab"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_1"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_2"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_3"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_4"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_5"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_6"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_7"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_8"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_9"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_10"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_11"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_12"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_13"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_14"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_15"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/froth_stone"
+      },
+      {
+        "model": "saxum:block/froth_stone_1"
+      },
+      {
+        "model": "saxum:block/froth_stone_2"
+      },
+      {
+        "model": "saxum:block/froth_stone_3"
+      },
+      {
+        "model": "saxum:block/froth_stone_4"
+      },
+      {
+        "model": "saxum:block/froth_stone_5"
+      },
+      {
+        "model": "saxum:block/froth_stone_6"
+      },
+      {
+        "model": "saxum:block/froth_stone_7"
+      },
+      {
+        "model": "saxum:block/froth_stone_8"
+      },
+      {
+        "model": "saxum:block/froth_stone_9"
+      },
+      {
+        "model": "saxum:block/froth_stone_10"
+      },
+      {
+        "model": "saxum:block/froth_stone_11"
+      },
+      {
+        "model": "saxum:block/froth_stone_12"
+      },
+      {
+        "model": "saxum:block/froth_stone_13"
+      },
+      {
+        "model": "saxum:block/froth_stone_14"
+      },
+      {
+        "model": "saxum:block/froth_stone_15"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/froth_stone_slab_top"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_1"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_2"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_3"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_4"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_5"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_6"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_7"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_8"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_9"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_10"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_11"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_12"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_13"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_14"
+      },
+      {
+        "model": "saxum:block/froth_stone_slab_top_15"
+      }
+    ]
+  }
+}

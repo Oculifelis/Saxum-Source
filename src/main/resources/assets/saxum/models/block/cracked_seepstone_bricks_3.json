@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "saxum:block/cracked_seepstone_bricks_3"
-  }
-}

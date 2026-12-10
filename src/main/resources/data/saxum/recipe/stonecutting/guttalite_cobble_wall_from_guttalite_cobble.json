@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:guttalite_cobble",
+  "result": {
+    "count": 1,
+    "id": "saxum:guttalite_cobble_wall"
+  }
+}

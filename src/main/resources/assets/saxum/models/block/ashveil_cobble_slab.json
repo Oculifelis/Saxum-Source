@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "saxum:block/ashveil_cobble",
+    "top": "saxum:block/ashveil_cobble",
+    "side": "saxum:block/ashveil_cobble"
+  }
+}

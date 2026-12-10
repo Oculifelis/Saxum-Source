@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:sablite",
+  "result": {
+    "count": 1,
+    "id": "saxum:polished_sablite"
+  }
+}

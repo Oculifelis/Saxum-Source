@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:ashveil_bricks",
+  "result": {
+    "count": 1,
+    "id": "saxum:ashveil_tiles"
+  }
+}

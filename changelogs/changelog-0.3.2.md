@@ -1,0 +1,15 @@
+- Added 18 rocks, each with polished, bricks, tiles, chiseled and pillar blocks, stairs, slabs and walls
+- Added eight rock provinces with their own surface biomes, layered bands, ores and boulders
+- Added Fossil Caves and Crystal Vaults underground biomes
+- Added prospecting hammers, rock samples and the Field Journal
+- Added fossil blocks, 16 fossil pieces, five fossil sets and brushing finds
+- Added geodes lined with calcite, amethyst, pyrite and olivine
+- Added budding quartz, calcite, pyrite and olivine that grow buds in their geodes
+- Added quartz geodes in the Nether
+- Added Sablite, a Nether rock found in netherrack, basalt and blackstone
+- Added steam vents, hot springs, spires and rock traits such as faster furnaces on Hearthrock
+- Added Pitchblende and rare uranium glass
+- Added Lepidite, a lilac mica rock that is a source of lithium
+- Added a Natalite compass that points to the block it is used on
+- Added sifting finds in suspicious gravel in cave floors
+- Added Thaumaturge aspects for every block and item

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:terracite",
+  "result": {
+    "count": 1,
+    "id": "saxum:polished_terracite_stairs"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "biome": "saxum:ash_fields",
+  "dimension": "minecraft:overworld",
+  "share": {
+    "with": "minecraft:savanna",
+    "axis": "weirdness",
+    "side": "high"
+  },
+  "weight": 0.35
+}

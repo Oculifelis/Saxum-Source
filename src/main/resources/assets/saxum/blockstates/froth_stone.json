@@ -1,0 +1,54 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/froth_stone"
+      },
+      {
+        "model": "saxum:block/froth_stone_1"
+      },
+      {
+        "model": "saxum:block/froth_stone_2"
+      },
+      {
+        "model": "saxum:block/froth_stone_3"
+      },
+      {
+        "model": "saxum:block/froth_stone_4"
+      },
+      {
+        "model": "saxum:block/froth_stone_5"
+      },
+      {
+        "model": "saxum:block/froth_stone_6"
+      },
+      {
+        "model": "saxum:block/froth_stone_7"
+      },
+      {
+        "model": "saxum:block/froth_stone_8"
+      },
+      {
+        "model": "saxum:block/froth_stone_9"
+      },
+      {
+        "model": "saxum:block/froth_stone_10"
+      },
+      {
+        "model": "saxum:block/froth_stone_11"
+      },
+      {
+        "model": "saxum:block/froth_stone_12"
+      },
+      {
+        "model": "saxum:block/froth_stone_13"
+      },
+      {
+        "model": "saxum:block/froth_stone_14"
+      },
+      {
+        "model": "saxum:block/froth_stone_15"
+      }
+    ]
+  }
+}

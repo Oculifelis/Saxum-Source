@@ -1,0 +1,66 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_vittalite"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_1"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_2"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_3"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_4"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_5"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_6"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_7"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_8"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_9"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_10"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_11"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_12"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_13"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_14"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_15"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_16"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_17"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_18"
+      },
+      {
+        "model": "saxum:block/polished_vittalite_19"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/sablite_tiles"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_1"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_2"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_3"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_4"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_5"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_6"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_7"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_8"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_9"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_10"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_11"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_12"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_13"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_14"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_15"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_16"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_17"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_18"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_19"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_20"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_21"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_22"
+      },
+      {
+        "model": "saxum:block/sablite_tiles_23"
+      }
+    ]
+  }
+}

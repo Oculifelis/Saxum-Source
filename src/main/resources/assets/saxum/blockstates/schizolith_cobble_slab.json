@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "saxum:block/schizolith_cobble_slab"
+    },
+    "type=double": {
+      "model": "saxum:block/schizolith_cobble"
+    },
+    "type=top": {
+      "model": "saxum:block/schizolith_cobble_slab_top"
+    }
+  }
+}

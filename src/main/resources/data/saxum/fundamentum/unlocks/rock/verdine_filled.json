@@ -1,0 +1,8 @@
+{
+  "name": "unlock.saxum.rock.verdine_filled",
+  "icon": "saxum:chiseled_verdine",
+  "hidden": false,
+  "parents": [
+    "saxum:rock/verdine"
+  ]
+}

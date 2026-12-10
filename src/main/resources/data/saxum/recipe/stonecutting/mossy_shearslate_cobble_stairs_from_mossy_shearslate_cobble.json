@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "saxum:mossy_shearslate_cobble",
-  "result": {
-    "count": 1,
-    "id": "saxum:mossy_shearslate_cobble_stairs"
-  }
-}

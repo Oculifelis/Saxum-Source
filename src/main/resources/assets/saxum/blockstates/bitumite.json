@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/bitumite"
+      },
+      {
+        "model": "saxum:block/bitumite_1"
+      },
+      {
+        "model": "saxum:block/bitumite_2"
+      },
+      {
+        "model": "saxum:block/bitumite_3"
+      }
+    ]
+  }
+}

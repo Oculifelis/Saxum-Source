@@ -1,0 +1,8 @@
+{
+  "name": "unlock.saxum.rock.schizolith_filled",
+  "icon": "saxum:chiseled_schizolith",
+  "hidden": false,
+  "parents": [
+    "saxum:rock/schizolith"
+  ]
+}

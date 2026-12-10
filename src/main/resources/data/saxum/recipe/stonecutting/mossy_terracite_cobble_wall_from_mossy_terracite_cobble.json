@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:mossy_terracite_cobble",
+  "result": {
+    "count": 1,
+    "id": "saxum:mossy_terracite_cobble_wall"
+  }
+}

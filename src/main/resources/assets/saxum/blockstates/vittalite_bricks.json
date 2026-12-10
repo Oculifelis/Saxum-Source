@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/vittalite_bricks"
+      },
+      {
+        "model": "saxum:block/vittalite_bricks_1"
+      },
+      {
+        "model": "saxum:block/vittalite_bricks_2"
+      },
+      {
+        "model": "saxum:block/vittalite_bricks_3"
+      },
+      {
+        "model": "saxum:block/vittalite_bricks_4"
+      },
+      {
+        "model": "saxum:block/vittalite_bricks_5"
+      },
+      {
+        "model": "saxum:block/vittalite_bricks_6"
+      },
+      {
+        "model": "saxum:block/vittalite_bricks_7"
+      },
+      {
+        "model": "saxum:block/vittalite_bricks_8"
+      },
+      {
+        "model": "saxum:block/vittalite_bricks_9"
+      },
+      {
+        "model": "saxum:block/vittalite_bricks_10"
+      },
+      {
+        "model": "saxum:block/vittalite_bricks_11"
+      }
+    ]
+  }
+}

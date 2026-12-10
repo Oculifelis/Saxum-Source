@@ -30,7 +30,7 @@ public class BoulderFeature extends Feature<NoneFeatureConfiguration> {
         ChunkPos cp = ChunkPos.containing(ctx.origin());
         int x = cp.getMinBlockX() + 3 + random.nextInt(10);
         int z = cp.getMinBlockZ() + 3 + random.nextInt(10);
-        ProvinceDef p = SaxumData.derived().provinceList().get(map.sample(x, z).province());
+        ProvinceDef p = SaxumData.derived().provinceList().get(SaxumWorld.provinceAt(level, map, x, z));
         if (p.boulderBlock().isEmpty() || random.nextDouble() >= p.boulderChance()) return false;
         int y = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, x, z);
         BlockPos ground = new BlockPos(x, y - 1, z);

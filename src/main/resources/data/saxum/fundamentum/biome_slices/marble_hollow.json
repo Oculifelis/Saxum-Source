@@ -1,0 +1,10 @@
+{
+  "biome": "saxum:marble_hollow",
+  "dimension": "minecraft:overworld",
+  "share": {
+    "with": "minecraft:meadow",
+    "axis": "weirdness",
+    "side": "high"
+  },
+  "weight": 0.4
+}

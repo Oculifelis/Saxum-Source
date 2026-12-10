@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:siphonite_bricks",
+  "result": {
+    "count": 1,
+    "id": "saxum:siphonite_brick_wall"
+  }
+}

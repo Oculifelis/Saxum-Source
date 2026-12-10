@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/cracked_verdine_bricks"
+      },
+      {
+        "model": "saxum:block/cracked_verdine_bricks_1"
+      },
+      {
+        "model": "saxum:block/cracked_verdine_bricks_2"
+      },
+      {
+        "model": "saxum:block/cracked_verdine_bricks_3"
+      }
+    ]
+  }
+}

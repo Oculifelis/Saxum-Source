@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "saxum:block/polished_ashveil",
+    "top": "saxum:block/polished_ashveil",
+    "side": "saxum:block/polished_ashveil"
+  }
+}

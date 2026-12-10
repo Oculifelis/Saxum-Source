@@ -12,6 +12,42 @@
       },
       {
         "model": "saxum:block/hearthrock_cobble_3"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_4"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_5"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_6"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_7"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_8"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_9"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_10"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_11"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_12"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_13"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_14"
+      },
+      {
+        "model": "saxum:block/hearthrock_cobble_15"
       }
     ]
   }

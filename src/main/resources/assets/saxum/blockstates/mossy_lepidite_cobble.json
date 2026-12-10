@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/mossy_lepidite_cobble"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_1"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_2"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_3"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_4"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_5"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_6"
+      },
+      {
+        "model": "saxum:block/mossy_lepidite_cobble_7"
+      }
+    ]
+  }
+}

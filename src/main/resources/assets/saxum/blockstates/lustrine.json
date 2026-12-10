@@ -18,6 +18,36 @@
       },
       {
         "model": "saxum:block/lustrine_5"
+      },
+      {
+        "model": "saxum:block/lustrine_6"
+      },
+      {
+        "model": "saxum:block/lustrine_7"
+      },
+      {
+        "model": "saxum:block/lustrine_8"
+      },
+      {
+        "model": "saxum:block/lustrine_9"
+      },
+      {
+        "model": "saxum:block/lustrine_10"
+      },
+      {
+        "model": "saxum:block/lustrine_11"
+      },
+      {
+        "model": "saxum:block/lustrine_12"
+      },
+      {
+        "model": "saxum:block/lustrine_13"
+      },
+      {
+        "model": "saxum:block/lustrine_14"
+      },
+      {
+        "model": "saxum:block/lustrine_15"
       }
     ]
   }

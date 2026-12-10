@@ -1,0 +1,226 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/sablite_cobble_slab"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_1"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_2"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_3"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_4"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_5"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_6"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_7"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_8"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_9"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_10"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_11"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_12"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_13"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_14"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_15"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_16"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_17"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_18"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_19"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_20"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_21"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_22"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_23"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/sablite_cobble"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_1"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_2"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_3"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_4"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_5"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_6"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_7"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_8"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_9"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_10"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_11"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_12"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_13"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_14"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_15"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_16"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_17"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_18"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_19"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_20"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_21"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_22"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_23"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/sablite_cobble_slab_top"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_1"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_2"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_3"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_4"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_5"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_6"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_7"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_8"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_9"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_10"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_11"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_12"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_13"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_14"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_15"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_16"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_17"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_18"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_19"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_20"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_21"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_22"
+      },
+      {
+        "model": "saxum:block/sablite_cobble_slab_top_23"
+      }
+    ]
+  }
+}

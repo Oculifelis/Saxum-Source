@@ -1,0 +1,8 @@
+{
+  "name": "unlock.saxum.rock.terracite_filled",
+  "icon": "saxum:chiseled_terracite",
+  "hidden": false,
+  "parents": [
+    "saxum:rock/terracite"
+  ]
+}

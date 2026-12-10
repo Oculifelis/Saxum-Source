@@ -12,6 +12,66 @@
       },
       {
         "model": "saxum:block/polished_hearthrock_slab_3"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_4"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_5"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_6"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_7"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_8"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_9"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_10"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_11"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_12"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_13"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_14"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_15"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_16"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_17"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_18"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_19"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_20"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_21"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_22"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_23"
       }
     ],
     "type=double": [
@@ -26,6 +86,66 @@
       },
       {
         "model": "saxum:block/polished_hearthrock_3"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_4"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_5"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_6"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_7"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_8"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_9"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_10"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_11"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_12"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_13"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_14"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_15"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_16"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_17"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_18"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_19"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_20"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_21"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_22"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_23"
       }
     ],
     "type=top": [
@@ -40,6 +160,66 @@
       },
       {
         "model": "saxum:block/polished_hearthrock_slab_top_3"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_4"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_5"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_6"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_7"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_8"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_9"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_10"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_11"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_12"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_13"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_14"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_15"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_16"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_17"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_18"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_19"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_20"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_21"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_22"
+      },
+      {
+        "model": "saxum:block/polished_hearthrock_slab_top_23"
       }
     ]
   }

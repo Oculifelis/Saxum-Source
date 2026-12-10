@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/bitumite_cobble"
+      },
+      {
+        "model": "saxum:block/bitumite_cobble_1"
+      },
+      {
+        "model": "saxum:block/bitumite_cobble_2"
+      },
+      {
+        "model": "saxum:block/bitumite_cobble_3"
+      }
+    ]
+  }
+}

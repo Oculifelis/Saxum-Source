@@ -2,15 +2,28 @@ package com.oculifelis.saxum.gametest;
 
 import com.mojang.authlib.GameProfile;
 import com.oculifelis.saxum.Saxum;
+import com.oculifelis.saxum.block.AccretingRockBlock;
 import com.oculifelis.saxum.block.FossilBlock;
 import com.oculifelis.saxum.block.FossilDisplayBlock;
+import com.oculifelis.saxum.block.NataliteBlock;
+import com.oculifelis.saxum.block.BuddingCrystalBlock;
+import com.oculifelis.saxum.block.SaxumTags;
+import com.oculifelis.saxum.block.SteamVentBlock;
 import com.oculifelis.saxum.data.SaxumData;
 import com.oculifelis.saxum.event.SaxumEvents;
 import com.oculifelis.saxum.item.ProspectingHammerItem;
 import com.oculifelis.saxum.registry.SaxumItems;
 import com.oculifelis.saxum.world.BandFeature;
 import com.oculifelis.saxum.world.BandSampler;
+import com.oculifelis.saxum.world.FindsFeature;
 import com.oculifelis.saxum.world.ProvinceMap;
+import com.oculifelis.saxum.world.SaxumWorld;
+import com.fundamentum.biome.BiomeSlices;
+import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.block.RotatedPillarBlock;
+import net.minecraft.world.level.block.SlabBlock;
+import net.minecraft.world.level.block.StairBlock;
+import net.minecraft.world.level.block.WallBlock;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -32,9 +45,14 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.tags.TagKey;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.animal.pig.Pig;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.GameType;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.entity.BrushableBlockEntity;
@@ -62,6 +80,29 @@ public final class SaxumGameTests {
         TESTS.put("chisel_unlock", new Test(SaxumGameTests::chiselUnlock, 40));
         TESTS.put("fossil_set", new Test(SaxumGameTests::fossilSet, 40));
         TESTS.put("band_fill", new Test(SaxumGameTests::bandFill, 40));
+        TESTS.put("vent_launch", new Test(SaxumGameTests::ventLaunch, 40));
+        TESTS.put("froth_stone_rise", new Test(SaxumGameTests::froth_stoneRise, 60));
+        TESTS.put("natalite_pull", new Test(SaxumGameTests::natalitePull, 40));
+        TESTS.put("terracite_grow", new Test(SaxumGameTests::terraciteGrow, 40));
+        TESTS.put("slime_shy", new Test(SaxumGameTests::slimeShy, 40));
+        TESTS.put("rock_fuel", new Test(SaxumGameTests::rockFuel, 40));
+        TESTS.put("vent_furnace", new Test(SaxumGameTests::ventFurnace, 260));
+        TESTS.put("world_features", new Test(SaxumGameTests::worldFeatures, 40));
+        TESTS.put("rock_traits", new Test(SaxumGameTests::rockTraits, 40));
+        TESTS.put("special_forms", new Test(SaxumGameTests::specialForms, 40));
+        TESTS.put("special_cobble_drop", new Test(SaxumGameTests::specialCobbleDrop, 40));
+        TESTS.put("pillar_variants", new Test(SaxumGameTests::pillarVariants, 40));
+        TESTS.put("province_biomes", new Test(SaxumGameTests::provinceBiomes, 40));
+        TESTS.put("cave_biomes", new Test(SaxumGameTests::caveBiomes, 40));
+        TESTS.put("province_geodes", new Test(SaxumGameTests::provinceGeodes, 40));
+        TESTS.put("finds_place", new Test(SaxumGameTests::findsPlace, 40));
+        TESTS.put("natalite_compass", new Test(SaxumGameTests::nataliteCompass, 40));
+        TESTS.put("budding_growth", new Test(SaxumGameTests::buddingGrowth, 40));
+        TESTS.put("nether_quartz_geode", new Test(SaxumGameTests::netherQuartzGeode, 40));
+        TESTS.put("sablite_nether", new Test(SaxumGameTests::sabliteNether, 40));
+        TESTS.put("crystal_blocks", new Test(SaxumGameTests::crystalBlocks, 40));
+        TESTS.put("lepidite_lithium", new Test(SaxumGameTests::lepiditeLithium, 40));
+        TESTS.put("lepidite_pockets", new Test(SaxumGameTests::lepiditePockets, 40));
     }
 
     private SaxumGameTests() {}
@@ -93,15 +134,18 @@ public final class SaxumGameTests {
     }
 
     private static void tablesLoaded(GameTestHelper h) {
-        h.assertValueEqual(SaxumData.rocks().size(), 4, "rocks");
-        h.assertValueEqual(SaxumData.provinces().size(), 4, "provinces");
-        h.assertValueEqual(SaxumData.traits().size(), 3, "traits");
+        h.assertValueEqual(SaxumData.rocks().size(), 18, "rocks");
+        h.assertValueEqual(SaxumData.provinces().size(), 8, "provinces");
+        h.assertValueEqual(SaxumData.traits().size(), 12, "traits");
         h.assertValueEqual(SaxumData.fossilSets().size(), 5, "fossil sets");
         SaxumData.Derived d = SaxumData.derived();
         h.assertTrue(!d.bandRocks().isEmpty(), "band rocks resolved");
-        h.assertValueEqual(d.bands().size(), 4, "band lists");
-        h.assertTrue(SaxumData.rockOf(block("seepstone")).isPresent(), "seepstone is a rock");
+        h.assertValueEqual(d.bands().size(), 8, "band lists");
+        h.assertTrue(SaxumData.rockOf(block("guttalite")).isPresent(), "guttalite is a rock");
         h.assertTrue(SaxumData.rockOf(block("polished_hearthrock")).isPresent(), "polished hearthrock is a rock");
+        h.assertTrue(SaxumData.rockOf(block("verdine_brick_wall")).isPresent(), "verdine brick wall is a rock");
+        h.assertTrue(SaxumData.rockOf(block("siphonite")).isPresent(), "siphonite is a rock");
+        h.assertTrue(SaxumData.provinceOres().isEmpty(), "metallurgy veins load only with metallurgy");
         h.succeed();
     }
 
@@ -131,17 +175,17 @@ public final class SaxumGameTests {
 
     private static void porousRoots(GameTestHelper h) {
         TagKey<Block> roots = TagKey.create(Registries.BLOCK, Saxum.id("dripstone_roots"));
-        BlockState seep = block("seepstone").defaultBlockState();
-        h.assertTrue(seep.is(roots), "seepstone feeds dripstone");
-        h.assertTrue(SaxumData.trait(seep.getBlock(), SaxumData.POROUS) > 1.0, "seepstone is porous");
-        h.assertTrue(SaxumData.trait(block("shearslate"), SaxumData.POROUS) == 0.0, "shearslate is not porous");
+        BlockState seep = block("guttalite").defaultBlockState();
+        h.assertTrue(seep.is(roots), "guttalite feeds dripstone");
+        h.assertTrue(SaxumData.trait(seep.getBlock(), SaxumData.POROUS) > 1.0, "guttalite is porous");
+        h.assertTrue(SaxumData.trait(block("schizolith"), SaxumData.POROUS) == 0.0, "schizolith is not porous");
         h.succeed();
     }
 
     private static void hammerReadout(GameTestHelper h) {
         ServerPlayer sp = player(h);
         BlockPos rel = new BlockPos(4, 2, 4);
-        h.setBlock(rel, block("shearslate"));
+        h.setBlock(rel, block("schizolith"));
         BlockPos abs = h.absolutePos(rel);
         for (var item : SaxumItems.HAMMER_ITEMS.values()) {
             ProspectingHammerItem hammer = item.get();
@@ -153,10 +197,10 @@ public final class SaxumGameTests {
 
     private static void fossilBrushable(GameTestHelper h) {
         BlockPos rel = new BlockPos(4, 2, 4);
-        Block fossil = block("seepstone_fossil");
+        Block fossil = block("guttalite_fossil");
         h.setBlock(rel, fossil);
         h.assertTrue(h.getBlockEntity(rel, BrushableBlockEntity.class) != null, "fossil has a brush entity");
-        h.assertValueEqual(((FossilBlock) fossil).lootTable().identifier().toString(), "saxum:archaeology/seepstone_fossil", "loot table");
+        h.assertValueEqual(((FossilBlock) fossil).lootTable().identifier().toString(), "saxum:archaeology/guttalite_fossil", "loot table");
         h.succeed();
     }
 
@@ -205,5 +249,535 @@ public final class SaxumGameTests {
         h.assertBlockPresent(block("lustrine"), rel);
         h.assertBlockPresent(block("lustrine"), rel.above());
         h.succeed();
+    }
+
+    private static void ventLaunch(GameTestHelper h) {
+        BlockPos rel = new BlockPos(4, 2, 4);
+        h.setBlock(rel, block("steam_vent"));
+        BlockPos abs = h.absolutePos(rel);
+        long start = h.getLevel().getGameTime();
+        int puffs = 0;
+        for (int t = 0; t < SteamVentBlock.CYCLE; t++) {
+            if (Math.floorMod(start + t + (abs.asLong() & 63L), SteamVentBlock.CYCLE) < SteamVentBlock.PUFF) puffs++;
+        }
+        h.assertValueEqual(puffs, SteamVentBlock.PUFF, "puff length per cycle");
+        Pig pig = h.spawn(EntityType.PIG, rel.above());
+        SteamVentBlock.launch(pig);
+        h.assertTrue(pig.getDeltaMovement().y >= SteamVentBlock.LIFT, "vent throws the pig up");
+        h.succeed();
+    }
+
+    private static void froth_stoneRise(GameTestHelper h) {
+        BlockPos rel = new BlockPos(4, 2, 4);
+        for (int dy = 0; dy <= 3; dy++) {
+            for (Direction d : Direction.Plane.HORIZONTAL) h.setBlock(rel.above(dy).relative(d), Blocks.GLASS);
+        }
+        h.setBlock(rel.above(3), Blocks.GLASS);
+        h.setBlock(rel.above(), Blocks.WATER);
+        h.setBlock(rel.above(2), Blocks.WATER);
+        h.setBlock(rel, block("froth_stone"));
+        h.succeedWhen(() -> {
+            h.assertBlockPresent(block("froth_stone"), rel.above(2));
+            h.assertBlockPresent(Blocks.WATER, rel);
+        });
+    }
+
+    private static void natalitePull(GameTestHelper h) {
+        BlockPos rel = new BlockPos(4, 2, 4);
+        h.setBlock(rel, block("natalite"));
+        h.spawnItem(Items.IRON_INGOT, new BlockPos(7, 3, 4));
+        h.spawnItem(Items.GOLD_INGOT, new BlockPos(4, 3, 7));
+        h.assertValueEqual(NataliteBlock.pull(h.getLevel(), h.absolutePos(rel)), 1, "only the iron is pulled");
+        h.succeed();
+    }
+
+    private static void terraciteGrow(GameTestHelper h) {
+        BlockPos rel = new BlockPos(4, 3, 4);
+        ServerLevel level = h.getLevel();
+        h.setBlock(rel.below(), Blocks.STONE);
+        h.setBlock(rel, block("terracite"));
+        for (Direction d : Direction.Plane.HORIZONTAL) {
+            BlockPos w = rel.relative(d);
+            h.setBlock(w.below(), block("steam_vent"));
+            h.setBlock(w, Blocks.WATER);
+        }
+        BlockPos water = rel.east();
+        h.assertTrue(AccretingRockBlock.heated(level, h.absolutePos(water)), "a steam vent counts as heat");
+        BlockState rock = block("terracite").defaultBlockState();
+        RandomSource random = RandomSource.create(7);
+        boolean grew = false;
+        for (int i = 0; i < 200 && !grew; i++) grew = AccretingRockBlock.grow(rock, level, h.absolutePos(rel), random);
+        h.assertTrue(grew, "terracite grew into heated water");
+        h.succeed();
+    }
+
+    private static void slimeShy(GameTestHelper h) {
+        h.assertTrue(block("verdine").defaultBlockState().is(SaxumTags.REPELS_SLIMES), "verdine repels slimes");
+        h.assertTrue(block("polished_verdine").defaultBlockState().is(SaxumTags.REPELS_SLIMES), "polished verdine repels slimes");
+        h.assertTrue(!block("guttalite").defaultBlockState().is(SaxumTags.REPELS_SLIMES), "guttalite allows slimes");
+        h.assertTrue(EntityType.SLIME.builtInRegistryHolder().is(SaxumTags.SLICK_ROCK_SHY), "slimes are shy");
+        h.succeed();
+    }
+
+    private static void rockFuel(GameTestHelper h) {
+        var fuels = h.getLevel().fuelValues();
+        h.assertValueEqual(new ItemStack(block("bitumite")).getBurnTime(RecipeType.SMELTING, fuels), 2400, "bitumite burn time");
+        h.assertValueEqual(new ItemStack(block("mirebed")).getBurnTime(RecipeType.SMELTING, fuels), 400, "mirebed burn time");
+        h.assertValueEqual(new ItemStack(block("guttalite")).getBurnTime(RecipeType.SMELTING, fuels), 0, "guttalite does not burn");
+        h.succeed();
+    }
+
+    private static void ventFurnace(GameTestHelper h) {
+        BlockPos warm = new BlockPos(2, 2, 2);
+        BlockPos plain = new BlockPos(6, 2, 6);
+        h.setBlock(warm.below(), block("steam_vent"));
+        for (BlockPos p : List.of(warm, plain)) {
+            h.setBlock(p, Blocks.FURNACE);
+            FurnaceBlockEntity f = h.getBlockEntity(p, FurnaceBlockEntity.class);
+            f.setItem(0, new ItemStack(Items.RAW_IRON));
+            f.setItem(1, new ItemStack(Items.COAL));
+        }
+        // A heat source adds 0.25 per tick, so the warm furnace finishes near tick 160.
+        h.runAtTickTime(185, () -> {
+            h.assertTrue(!h.getBlockEntity(warm, FurnaceBlockEntity.class).getItem(2).isEmpty(), "vent furnace finished early");
+            h.assertTrue(h.getBlockEntity(plain, FurnaceBlockEntity.class).getItem(2).isEmpty(), "plain furnace still cooking");
+            h.succeed();
+        });
+    }
+
+    private static void worldFeatures(GameTestHelper h) {
+        var placed = h.getLevel().registryAccess().lookupOrThrow(Registries.PLACED_FEATURE);
+        for (String id : List.of("extra/chalk_stack", "extra/gneiss_tor", "extra/diamond_pipe", "extra/ash_vents",
+                "extra/deep_vents", "extra/hot_spring", "extra/quartz_geode", "extra/calcite_geode", "extra/quartz_vault",
+                "extra/fossil_cave", "extra/pitch_pockets", "extra/froth_stone_pockets", "extra/natalite_pockets", "extra/lepidite_pockets", "extra/lepidite_granite_pockets", "extra/sablite_masses", "extra/emerald")) {
+            h.assertTrue(placed.get(ResourceKey.create(Registries.PLACED_FEATURE, Saxum.id(id))).isPresent(), "placed feature " + id);
+        }
+        h.assertTrue(placed.get(ResourceKey.create(Registries.PLACED_FEATURE, Saxum.id("compat/metallurgy/manganese"))).isEmpty(),
+                "metallurgy features load only with metallurgy");
+        boolean sulfur = BuiltInRegistries.BLOCK.containsKey(Identifier.withDefaultNamespace("sulfur"));
+        h.assertValueEqual(placed.get(ResourceKey.create(Registries.PLACED_FEATURE, Saxum.id("compat/sulfur_ore"))).isPresent(), sulfur,
+                "sulfur ore follows the game's sulfur");
+        h.succeed();
+    }
+
+    private static void rockTraits(GameTestHelper h) {
+        h.assertTrue(SaxumData.hasTrait(block("cretite"), SaxumData.CRUMBLING), "cretite crumbles");
+        h.assertTrue(SaxumData.hasTrait(block("cretite"), SaxumData.FLUXING), "cretite is a flux");
+        h.assertTrue(SaxumData.hasTrait(block("terracite"), SaxumData.ACCRETING), "terracite accretes");
+        h.assertTrue(block("siphonite").defaultBlockState().is(TagKey.create(Registries.BLOCK,
+                Identifier.withDefaultNamespace("stone_ore_replaceables"))), "siphonite hosts ores");
+        h.succeed();
+    }
+
+    private static final List<String> SPECIALS = List.of("froth_stone", "natalite", "bitumite", "siphonite", "lepidite", "sablite");
+
+    private static void specialForms(GameTestHelper h) {
+        for (String r : SPECIALS) {
+            for (String f : List.of(r, r + "_cobble", "mossy_" + r + "_cobble", "polished_" + r, r + "_bricks",
+                    "cracked_" + r + "_bricks", "mossy_" + r + "_bricks", r + "_tiles", "chiseled_" + r, r + "_pillar")) {
+                h.assertTrue(SaxumData.rockOf(block(f)).isPresent(), f + " is a rock form");
+            }
+            for (String base : List.of(r, r + "_cobble", "mossy_" + r + "_cobble", "polished_" + r, r + "_brick")) {
+                h.assertTrue(block(base + "_stairs") instanceof StairBlock, base + " stairs");
+                h.assertTrue(block(base + "_slab") instanceof SlabBlock, base + " slab");
+                h.assertTrue(block(base + "_wall") instanceof WallBlock, base + " wall");
+            }
+            h.assertTrue(block(r + "_pillar") instanceof RotatedPillarBlock, r + " pillar turns");
+        }
+        // only the raw block keeps the special behaviour
+        h.assertTrue(block("natalite").getClass() != block("natalite_bricks").getClass(), "natalite bricks are plain");
+        h.succeed();
+    }
+
+    private static void specialCobbleDrop(GameTestHelper h) {
+        ServerLevel level = h.getLevel();
+        BlockPos pos = h.absolutePos(new BlockPos(2, 2, 2));
+        for (String r : SPECIALS) {
+            List<ItemStack> drops = Block.getDrops(block(r).defaultBlockState(), level, pos, null, null,
+                    new ItemStack(Items.IRON_PICKAXE));
+            h.assertTrue(drops.size() == 1 && drops.get(0).is(block(r + "_cobble").asItem()), r + " drops its cobble, got " + drops);
+        }
+        h.succeed();
+    }
+
+    private static void pillarVariants(GameTestHelper h) {
+        // 8 side variants per axis, each its own model; read from the blockstate file packed in the jar
+        for (String r : List.of("froth_stone", "natalite", "siphonite")) {
+            String path = "/assets/saxum/blockstates/" + r + "_pillar.json";
+            try (var in = SaxumGameTests.class.getResourceAsStream(path)) {
+                h.assertTrue(in != null, "blockstate " + path);
+                var json = com.google.gson.JsonParser.parseReader(new java.io.InputStreamReader(in)).getAsJsonObject();
+                var axisY = json.getAsJsonObject("variants").get("axis=y");
+                h.assertTrue(axisY.isJsonArray() && axisY.getAsJsonArray().size() > 1, r + " pillar has side variants");
+            } catch (java.io.IOException e) {
+                throw new IllegalStateException(e);
+            }
+            h.assertTrue(block(r + "_pillar").defaultBlockState().hasProperty(RotatedPillarBlock.AXIS), r + " pillar axis");
+        }
+        h.succeed();
+    }
+
+    private static void provinceBiomes(GameTestHelper h) {
+        var biomes = h.getLevel().registryAccess().lookupOrThrow(Registries.BIOME);
+        var ids = SaxumData.derived().provinceIds();
+        h.assertValueEqual(ids.size(), 8, "provinces");
+        for (int i = 0; i < ids.size(); i++) {
+            Identifier id = ids.get(i);
+            var b = biomes.get(ResourceKey.create(Registries.BIOME, id));
+            h.assertTrue(b.isPresent(), "biome " + id);
+            h.assertValueEqual(SaxumWorld.provinceOfBiome(b.get()), i, "province of biome " + id);
+            h.assertTrue(b.get().is(TagKey.create(Registries.BIOME, Identifier.withDefaultNamespace("is_overworld"))), id + " is overworld");
+            h.assertTrue(BiomeSlices.status().stream().anyMatch(st -> st.biome().equals(id.toString())), "slice for " + id);
+            var fx = b.get().value().getSpecialEffects();
+            h.assertTrue(fx.grassColorOverride().isPresent() && fx.foliageColorOverride().isPresent(), id + " has its own grass and foliage");
+            var def = SaxumData.provinces().get(id);
+            h.assertTrue(def != null && def.boulderChance() > 0 && def.boulderBlock().isPresent(), id + " has surface boulders");
+        }
+        var plains = biomes.get(ResourceKey.create(Registries.BIOME, Identifier.withDefaultNamespace("plains"))).orElseThrow();
+        h.assertValueEqual(SaxumWorld.provinceOfBiome(plains), -1, "plains is no province");
+        h.succeed();
+    }
+
+    private static void caveBiomes(GameTestHelper h) {
+        var biomes = h.getLevel().registryAccess().lookupOrThrow(Registries.BIOME);
+        TagKey<Biome> named = TagKey.create(Registries.BIOME, Saxum.id("hammer_named"));
+        TagKey<Biome> cave = TagKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath("c", "is_cave"));
+        for (String path : List.of("fossil_caves", "crystal_vaults")) {
+            Identifier id = Saxum.id(path);
+            var b = biomes.get(ResourceKey.create(Registries.BIOME, id));
+            h.assertTrue(b.isPresent(), "biome " + id);
+            h.assertTrue(b.get().is(named), id + " is named by the hammer");
+            h.assertTrue(b.get().is(cave), id + " is a cave biome");
+            h.assertTrue(b.get().is(TagKey.create(Registries.BIOME, Identifier.withDefaultNamespace("is_overworld"))), id + " is overworld");
+            h.assertTrue(BiomeSlices.status().stream().anyMatch(st -> st.biome().equals(id.toString())), "slice for " + id);
+            h.assertValueEqual(SaxumWorld.provinceOfBiome(b.get()), -1, id + " is no province");
+        }
+        // the hammer also names the vanilla cave biomes
+        for (String path : List.of("lush_caves", "dripstone_caves", "deep_dark")) {
+            var b = biomes.get(ResourceKey.create(Registries.BIOME, Identifier.withDefaultNamespace(path)));
+            h.assertTrue(b.isPresent() && b.get().is(named), path + " is named by the hammer");
+        }
+        // wide climate boxes, clear of lush caves (humidity 0.7+) and dripstone caves (continentalness 0.8+)
+        var fossil = sliceClimate("fossil_caves");
+        var crystal = sliceClimate("crystal_vaults");
+        h.assertTrue(span(fossil, "humidity") >= 0.7 && span(fossil, "continentalness") >= 0.99, "fossil caves box is wide");
+        h.assertTrue(span(crystal, "humidity") >= 0.75 && span(crystal, "temperature") >= 0.8
+                && span(crystal, "continentalness") >= 0.8, "crystal vaults box is wide");
+        for (var c : List.of(fossil, crystal)) {
+            h.assertTrue(c.getAsJsonArray("humidity").get(1).getAsDouble() < 0.7, "cave box stays out of lush caves");
+            h.assertTrue(c.getAsJsonArray("continentalness").get(1).getAsDouble() <= 0.8, "cave box stays out of dripstone caves");
+        }
+        h.assertTrue(fossil.getAsJsonArray("humidity").get(1).getAsDouble()
+                <= crystal.getAsJsonArray("humidity").get(0).getAsDouble(), "cave boxes do not overlap");
+        h.succeed();
+    }
+
+    private static com.google.gson.JsonObject sliceClimate(String biome) {
+        String path = "/data/saxum/fundamentum/biome_slices/" + biome + ".json";
+        try (var in = SaxumGameTests.class.getResourceAsStream(path)) {
+            if (in == null) throw new IllegalStateException("missing " + path);
+            return com.google.gson.JsonParser.parseReader(new java.io.InputStreamReader(in)).getAsJsonObject()
+                    .getAsJsonObject("climate");
+        } catch (java.io.IOException e) {
+            throw new IllegalStateException(e);
+        }
+    }
+
+    private static double span(com.google.gson.JsonObject climate, String axis) {
+        var a = climate.getAsJsonArray(axis);
+        return a.get(1).getAsDouble() - a.get(0).getAsDouble();
+    }
+
+    private static final Map<String, Identifier> GEODE_CLUSTERS = Map.of(
+            "old_seabed", Identifier.withDefaultNamespace("amethyst_cluster"),
+            "folded_belt", Saxum.id("pyrite_cluster"),
+            "deep_root", Saxum.id("olivine_cluster"),
+            "chalk_downs", Saxum.id("quartz_cluster"),
+            "old_shield", Saxum.id("pyrite_cluster"),
+            "green_scar", Saxum.id("olivine_cluster"),
+            "marble_hollow", Saxum.id("calcite_cluster"));
+
+    private static void provinceGeodes(GameTestHelper h) {
+        var placed = h.getLevel().registryAccess().lookupOrThrow(Registries.PLACED_FEATURE);
+        h.assertValueEqual(SaxumData.provinces().size(), 8, "provinces");
+        SaxumData.provinces().forEach((id, def) -> {
+            var geode = def.extraFeatures().stream().filter(f -> f.getPath().endsWith("_geode")).findFirst();
+            // Ash Fields has no geode: its quartz geode moved to the Nether, and only the quartz vault stays
+            if (id.getPath().equals("ash_fields")) {
+                h.assertTrue(geode.isEmpty(), "ash_fields has no geode");
+                h.assertTrue(def.extraFeatures().contains(Saxum.id("extra/quartz_vault")), "ash_fields keeps its quartz vault");
+                return;
+            }
+            h.assertTrue(geode.isPresent(), id + " has a geode");
+            var pf = placed.get(ResourceKey.create(Registries.PLACED_FEATURE, geode.get()));
+            h.assertTrue(pf.isPresent(), "placed feature " + geode.get());
+            var cfg = (net.minecraft.world.level.levelgen.feature.configurations.GeodeConfiguration)
+                    pf.get().value().feature().value().config();
+            var placements = cfg.geodeBlockSettings.innerPlacements;
+            Identifier cluster = BuiltInRegistries.BLOCK.getKey(placements.get(placements.size() - 1).getBlock());
+            Identifier want = GEODE_CLUSTERS.get(id.getPath());
+            h.assertValueEqual(cluster, want, id + " geode cluster");
+            // every geode that grows crystals carries its own budding block as the alternate inner layer
+            {
+                var encoded = net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider.CODEC
+                        .encodeStart(com.mojang.serialization.JsonOps.INSTANCE, cfg.geodeBlockSettings.alternateInnerLayerProvider)
+                        .getOrThrow().getAsJsonObject();
+                Identifier budding = Identifier.parse(encoded.getAsJsonObject("state").get("Name").getAsString());
+                Identifier wantBudding = want.getNamespace().equals("minecraft") ? Identifier.withDefaultNamespace("budding_amethyst")
+                        : Saxum.id("budding_" + want.getPath().replace("_cluster", ""));
+                h.assertValueEqual(budding, wantBudding, id + " geode budding block");
+            }
+        });
+        // varied: no cluster fills more than two provinces
+        for (Identifier c : Set.copyOf(GEODE_CLUSTERS.values())) {
+            long n = GEODE_CLUSTERS.values().stream().filter(c::equals).count();
+            h.assertTrue(n <= 2, c + " fills " + n + " provinces");
+        }
+        for (String id : List.of("cave/fossil_floor", "cave/fossil_finds", "cave/crystal_ceiling", "cave/crystal_floor",
+                "finds", "uranium/pitchblende", "uranium/glass")) {
+            h.assertTrue(placed.get(ResourceKey.create(Registries.PLACED_FEATURE, Saxum.id(id))).isPresent(), "placed feature " + id);
+        }
+        h.succeed();
+    }
+
+    private static void findsPlace(GameTestHelper h) {
+        h.assertValueEqual(SaxumData.finds().size(), 18, "finds tables");
+        h.assertTrue(SaxumData.findsFor(Saxum.id("guttalite")).isPresent(), "guttalite has finds");
+        for (String r : SPECIALS) h.assertTrue(SaxumData.findsFor(Saxum.id(r)).isPresent(), r + " has finds");
+        BlockPos rel = new BlockPos(4, 2, 4);
+        h.setBlock(rel.below(), Blocks.STONE);
+        h.setBlock(rel, block("guttalite"));
+        h.setBlock(rel.above(), Blocks.AIR);
+        h.assertTrue(FindsFeature.place(h.getLevel(), h.absolutePos(rel), RandomSource.create(7)), "finds placed");
+        h.assertBlockPresent(Blocks.SUSPICIOUS_GRAVEL, rel);
+        BrushableBlockEntity be = h.getBlockEntity(rel, BrushableBlockEntity.class);
+        h.assertTrue(be != null, "finds block has a brush entity");
+        String saved = be.saveWithoutMetadata(h.getLevel().registryAccess()).toString();
+        h.assertTrue(saved.contains("saxum:finds/guttalite"), "finds loot table, saved " + saved);
+        // plain stone takes no finds
+        BlockPos other = new BlockPos(6, 2, 4);
+        h.setBlock(other, Blocks.STONE);
+        h.assertTrue(!FindsFeature.place(h.getLevel(), h.absolutePos(other), RandomSource.create(7)), "stone gets no finds");
+        // a special rock's cave floor takes its own finds
+        BlockPos sp = new BlockPos(2, 2, 2);
+        h.setBlock(sp.below(), Blocks.STONE);
+        h.setBlock(sp, block("bitumite"));
+        h.setBlock(sp.above(), Blocks.AIR);
+        h.assertTrue(FindsFeature.place(h.getLevel(), h.absolutePos(sp), RandomSource.create(7)), "bitumite finds placed");
+        BrushableBlockEntity sbe = h.getBlockEntity(sp, BrushableBlockEntity.class);
+        String ssaved = sbe.saveWithoutMetadata(h.getLevel().registryAccess()).toString();
+        h.assertTrue(ssaved.contains("saxum:finds/bitumite"), "bitumite finds loot table, saved " + ssaved);
+        h.succeed();
+    }
+
+    private static void nataliteCompass(GameTestHelper h) {
+        ServerPlayer sp = player(h);
+        BlockPos abs = h.absolutePos(new BlockPos(4, 2, 4));
+        ItemStack compass = new ItemStack(Items.COMPASS);
+        NataliteBlock.bindCompass(compass, h.getLevel(), abs, sp);
+        var tracker = compass.get(net.minecraft.core.component.DataComponents.LODESTONE_TRACKER);
+        h.assertTrue(tracker != null && tracker.target().isPresent(), "compass bound");
+        h.assertValueEqual(tracker.target().get().pos(), abs, "compass target");
+        h.assertTrue(!tracker.tracked(), "compass keeps its target");
+        h.succeed();
+    }
+
+    private static void lepiditeLithium(GameTestHelper h) {
+        TagKey<Block> lithiumOre = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("c", "ores/lithium"));
+        TagKey<Item> lithiumItem = TagKey.create(Registries.ITEM, Saxum.id("lithium_sources"));
+        h.assertTrue(block("lepidite").defaultBlockState().is(lithiumOre), "lepidite is lithium ore");
+        h.assertTrue(block("lepidite").asItem().getDefaultInstance().is(lithiumItem), "lepidite item is a lithium source");
+        h.assertTrue(block("lepidite_cobble").asItem().getDefaultInstance().is(lithiumItem), "lepidite cobble is a lithium source");
+        h.assertTrue(block("lepidite") instanceof com.oculifelis.saxum.block.GlintRockBlock, "lepidite glints");
+        h.assertTrue(!(block("lepidite_bricks") instanceof com.oculifelis.saxum.block.GlintRockBlock), "lepidite bricks are plain");
+        // random texture variants, read from the blockstate files packed in the jar
+        for (var e : Map.of("lepidite", 12, "lepidite_cobble", 12, "mossy_lepidite_cobble", 8, "polished_lepidite", 20,
+                "chiseled_lepidite", 1).entrySet()) {
+            h.assertValueEqual(variantCount(e.getKey(), ""), e.getValue(), e.getKey() + " variants");
+        }
+        h.assertValueEqual(variantCount("lepidite_pillar", "axis=y"), 12, "lepidite pillar side variants");
+        h.succeed();
+    }
+
+    private static int variantCount(String id, String key) {
+        String path = "/assets/saxum/blockstates/" + id + ".json";
+        try (var in = SaxumGameTests.class.getResourceAsStream(path)) {
+            if (in == null) return -1;
+            var v = com.google.gson.JsonParser.parseReader(new java.io.InputStreamReader(in)).getAsJsonObject()
+                    .getAsJsonObject("variants").get(key);
+            return v.isJsonArray() ? v.getAsJsonArray().size() : 1;
+        } catch (java.io.IOException e) {
+            throw new IllegalStateException(e);
+        }
+    }
+
+    /** Lepidite generates in two places: pockets in Old Shield gneiss and schist, and rare pockets in granite anywhere. */
+    private static void lepiditePockets(GameTestHelper h) {
+        var shield = SaxumData.provinces().get(Saxum.id("old_shield"));
+        h.assertTrue(shield != null && shield.extraFeatures().contains(Saxum.id("extra/lepidite_pockets")),
+                "the old shield runs lepidite pockets");
+        var placed = h.getLevel().registryAccess().lookupOrThrow(Registries.PLACED_FEATURE);
+        ResourceKey<net.minecraft.world.level.levelgen.placement.PlacedFeature> granite =
+                ResourceKey.create(Registries.PLACED_FEATURE, Saxum.id("extra/lepidite_granite_pockets"));
+        h.assertTrue(placed.get(granite).isPresent(), "granite pocket feature");
+        for (var key : List.of(net.minecraft.world.level.biome.Biomes.PLAINS, net.minecraft.world.level.biome.Biomes.FOREST,
+                net.minecraft.world.level.biome.Biomes.DRIPSTONE_CAVES)) {
+            Biome b = h.getLevel().registryAccess().lookupOrThrow(Registries.BIOME).getOrThrow(key).value();
+            boolean has = b.getGenerationSettings().features().stream().anyMatch(set -> set.stream().anyMatch(f -> f.is(granite)));
+            h.assertTrue(has, "granite lepidite pockets run in " + key.identifier());
+        }
+        h.assertTrue(pocket(h, "extra/lepidite_pockets", block("vittalite").defaultBlockState(), Blocks.GRANITE.defaultBlockState()) > 0,
+                "old shield pocket grows in vittalite");
+        h.assertTrue(pocket(h, "extra/lepidite_granite_pockets", Blocks.GRANITE.defaultBlockState(), Blocks.STONE.defaultBlockState()) > 0,
+                "granite pocket grows in granite");
+        h.assertTrue(pocket(h, "extra/lepidite_granite_pockets", block("vittalite").defaultBlockState(), Blocks.STONE.defaultBlockState()) == 0,
+                "granite pocket leaves other rock alone");
+        h.succeed();
+    }
+
+    /** Fills a box with host rock (every fifth block another rock), places the pocket a few times, counts lepidite. */
+    private static int pocket(GameTestHelper h, String feature, BlockState host, BlockState other) {
+        var cf = h.getLevel().registryAccess().lookupOrThrow(Registries.CONFIGURED_FEATURE)
+                .getOrThrow(ResourceKey.create(Registries.CONFIGURED_FEATURE, Saxum.id(feature))).value();
+        for (int x = 1; x <= 7; x++) for (int y = 1; y <= 5; y++) for (int z = 1; z <= 7; z++)
+            h.setBlock(new BlockPos(x, y, z), (x + y + z) % 5 == 0 ? other : host);
+        for (long seed = 1; seed <= 12; seed++)
+            cf.place(h.getLevel(), h.getLevel().getChunkSource().getGenerator(), RandomSource.create(seed), h.absolutePos(new BlockPos(4, 3, 4)));
+        int n = 0;
+        for (int x = 1; x <= 7; x++) for (int y = 1; y <= 5; y++) for (int z = 1; z <= 7; z++) {
+            BlockState s = h.getBlockState(new BlockPos(x, y, z));
+            if (s.is(block("lepidite"))) n++;
+            if ((x + y + z) % 5 == 0) h.assertTrue(s == other, feature + " left " + other + " alone");
+        }
+        return n;
+    }
+
+    private static void crystalBlocks(GameTestHelper h) {
+        TagKey<Block> uraniumOre = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("c", "ores/uranium"));
+        TagKey<Block> sources = TagKey.create(Registries.BLOCK, Saxum.id("uranium_sources"));
+        h.assertTrue(block("pitchblende").defaultBlockState().is(uraniumOre), "pitchblende is uranium ore");
+        h.assertTrue(block("pitchblende").defaultBlockState().is(sources), "pitchblende is a uranium source");
+        h.assertTrue(block("uranium_glass").defaultBlockState().is(sources), "uranium glass is a uranium source");
+        h.assertTrue(block("pitchblende").asItem().getDefaultInstance().is(TagKey.create(Registries.ITEM,
+                Identifier.fromNamespaceAndPath("c", "ores/uranium"))), "pitchblende item is uranium ore");
+        for (String b : List.of("pyrite_block", "olivine_block", "pyrite_cluster", "olivine_cluster")) block(b);
+        ServerLevel level = h.getLevel();
+        BlockPos pos = h.absolutePos(new BlockPos(2, 2, 2));
+        // a pickaxe takes 4 from a cluster, like amethyst
+        for (String[] c : new String[][] {{"pyrite_cluster", "pyrite_cube"}, {"olivine_cluster", "olivine"}}) {
+            List<ItemStack> drops = Block.getDrops(block(c[0]).defaultBlockState(), level, pos, null, null,
+                    new ItemStack(Items.IRON_PICKAXE));
+            int n = drops.stream().filter(s -> BuiltInRegistries.ITEM.getKey(s.getItem()).equals(Saxum.id(c[1])))
+                    .mapToInt(ItemStack::getCount).sum();
+            h.assertValueEqual(n, 4, c[0] + " drops, got " + drops);
+        }
+        h.succeed();
+    }
+
+    private static void buddingGrowth(GameTestHelper h) {
+        ServerLevel level = h.getLevel();
+        for (String c : List.of("olivine", "calcite", "quartz", "pyrite")) {
+            Block budding = block("budding_" + c);
+            BlockPos rel = new BlockPos(2, 2, 2);
+            BlockPos pos = h.absolutePos(rel);
+            h.setBlock(rel, budding);
+            for (Direction d : Direction.values()) h.setBlock(rel.relative(d), Blocks.AIR);
+            h.assertTrue(budding.defaultBlockState().is(Blocks.BUDDING_AMETHYST) == false, c + " budding is its own block");
+            h.assertValueEqual(budding.defaultBlockState().getPistonPushReaction(),
+                    net.minecraft.world.level.material.PushReaction.DESTROY, c + " budding push reaction");
+            // stage by stage: small, medium, large, cluster, then nothing more
+            BuddingCrystalBlock b = (BuddingCrystalBlock) budding;
+            List<String> stages = List.of("small_" + c + "_bud", "medium_" + c + "_bud", "large_" + c + "_bud", c + "_cluster");
+            for (String stage : stages) {
+                h.assertTrue(b.grow(level, pos, Direction.UP), c + " grows " + stage);
+                h.assertBlockPresent(block(stage), rel.above());
+                h.assertValueEqual(h.getBlockState(rel.above()).getValue(net.minecraft.world.level.block.AmethystClusterBlock.FACING),
+                        Direction.UP, stage + " faces away from the budding block");
+            }
+            h.assertTrue(!b.grow(level, pos, Direction.UP), c + " stops at the cluster");
+            // a solid neighbour takes no bud
+            h.setBlock(rel.north(), Blocks.STONE);
+            h.assertTrue(!b.grow(level, pos, Direction.NORTH), c + " does not grow into stone");
+            // random ticks grow buds on their own, roughly one tick in five tries a side
+            h.setBlock(rel.above(), Blocks.AIR);
+            RandomSource rand = RandomSource.create(11);
+            for (int i = 0; i < 400; i++) budding.defaultBlockState().randomTick(level, pos, rand);
+            boolean any = false;
+            for (Direction d : Direction.values()) any |= h.getBlockState(rel.relative(d)).is(block("small_" + c + "_bud"))
+                    || h.getBlockState(rel.relative(d)).is(block("medium_" + c + "_bud"))
+                    || h.getBlockState(rel.relative(d)).is(block("large_" + c + "_bud"))
+                    || h.getBlockState(rel.relative(d)).is(block(c + "_cluster"));
+            h.assertTrue(any, c + " budding block grew a bud on random ticks");
+            // drops: nothing from the budding block even with silk touch, silk touch keeps a bud, a pickaxe gets nothing from it
+            ItemStack silk = new ItemStack(Items.IRON_PICKAXE);
+            silk.enchant(level.registryAccess().lookupOrThrow(Registries.ENCHANTMENT)
+                    .getOrThrow(net.minecraft.world.item.enchantment.Enchantments.SILK_TOUCH), 1);
+            h.assertTrue(Block.getDrops(budding.defaultBlockState(), level, pos, null, null, silk).isEmpty(), c + " budding drops nothing");
+            h.assertTrue(Block.getDrops(budding.defaultBlockState(), level, pos, null, null, new ItemStack(Items.IRON_PICKAXE)).isEmpty(),
+                    c + " budding drops nothing to a pickaxe");
+            for (String stage : stages.subList(0, 3)) {
+                h.assertTrue(Block.getDrops(block(stage).defaultBlockState(), level, pos, null, null, new ItemStack(Items.IRON_PICKAXE)).isEmpty(),
+                        stage + " drops nothing without silk touch");
+                List<ItemStack> kept = Block.getDrops(block(stage).defaultBlockState(), level, pos, null, null, silk);
+                h.assertTrue(kept.size() == 1 && kept.get(0).is(block(stage).asItem()), stage + " silk touch keeps the bud, got " + kept);
+            }
+        }
+        h.succeed();
+    }
+
+    private static void netherQuartzGeode(GameTestHelper h) {
+        var biomes = h.getLevel().registryAccess().lookupOrThrow(Registries.BIOME);
+        var placed = h.getLevel().registryAccess().lookupOrThrow(Registries.PLACED_FEATURE)
+                .getOrThrow(ResourceKey.create(Registries.PLACED_FEATURE, Saxum.id("extra/quartz_geode")));
+        TagKey<Biome> nether = TagKey.create(Registries.BIOME, Identifier.withDefaultNamespace("is_nether"));
+        TagKey<Biome> overworld = TagKey.create(Registries.BIOME, Identifier.withDefaultNamespace("is_overworld"));
+        int inNether = 0;
+        for (Holder<Biome> b : biomes.getTagOrEmpty(nether)) {
+            inNether++;
+            h.assertTrue(b.value().getGenerationSettings().features().stream().anyMatch(step -> step.contains(placed)),
+                    b.getRegisteredName() + " places the quartz geode");
+        }
+        h.assertTrue(inNether > 0, "nether biomes found");
+        for (Holder<Biome> b : biomes.getTagOrEmpty(overworld)) {
+            h.assertTrue(b.value().getGenerationSettings().features().stream().noneMatch(step -> step.contains(placed)),
+                    b.getRegisteredName() + " no longer places the quartz geode");
+        }
+        // province extras no longer list it
+        SaxumData.provinces().forEach((id, def) -> h.assertTrue(!def.extraFeatures().contains(Saxum.id("extra/quartz_geode")),
+                id + " leaves the quartz geode to the Nether"));
+        h.succeed();
+    }
+
+    private static void sabliteNether(GameTestHelper h) {
+        var biomes = h.getLevel().registryAccess().lookupOrThrow(Registries.BIOME);
+        var placed = h.getLevel().registryAccess().lookupOrThrow(Registries.PLACED_FEATURE)
+                .getOrThrow(ResourceKey.create(Registries.PLACED_FEATURE, Saxum.id("extra/sablite_masses")));
+        int inNether = 0;
+        for (Holder<Biome> b : biomes.getTagOrEmpty(TagKey.create(Registries.BIOME, Identifier.withDefaultNamespace("is_nether")))) {
+            inNether++;
+            h.assertTrue(b.value().getGenerationSettings().features().stream().anyMatch(step -> step.contains(placed)),
+                    b.getRegisteredName() + " places sablite masses");
+        }
+        h.assertTrue(inNether > 0, "nether biomes found");
+        for (Holder<Biome> b : biomes.getTagOrEmpty(TagKey.create(Registries.BIOME, Identifier.withDefaultNamespace("is_overworld")))) {
+            h.assertTrue(b.value().getGenerationSettings().features().stream().noneMatch(step -> step.contains(placed)),
+                    b.getRegisteredName() + " places no sablite");
+        }
+        h.assertTrue(sablite(h, Blocks.NETHERRACK.defaultBlockState()) > 0, "sablite grows in netherrack");
+        h.assertTrue(sablite(h, Blocks.BLACKSTONE.defaultBlockState()) > 0, "sablite grows in blackstone");
+        h.assertTrue(sablite(h, Blocks.STONE.defaultBlockState()) == 0, "sablite leaves overworld stone alone");
+        h.succeed();
+    }
+
+    private static int sablite(GameTestHelper h, BlockState host) {
+        var cf = h.getLevel().registryAccess().lookupOrThrow(Registries.CONFIGURED_FEATURE)
+                .getOrThrow(ResourceKey.create(Registries.CONFIGURED_FEATURE, Saxum.id("extra/sablite_masses"))).value();
+        for (int x = 1; x <= 7; x++) for (int y = 1; y <= 5; y++) for (int z = 1; z <= 7; z++) h.setBlock(new BlockPos(x, y, z), host);
+        for (long seed = 1; seed <= 6; seed++)
+            cf.place(h.getLevel(), h.getLevel().getChunkSource().getGenerator(), RandomSource.create(seed), h.absolutePos(new BlockPos(4, 3, 4)));
+        int n = 0;
+        for (int x = 1; x <= 7; x++) for (int y = 1; y <= 5; y++) for (int z = 1; z <= 7; z++)
+            if (h.getBlockState(new BlockPos(x, y, z)).is(block("sablite"))) n++;
+        return n;
     }
 }

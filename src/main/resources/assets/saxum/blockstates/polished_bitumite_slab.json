@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/polished_bitumite_slab"
+      },
+      {
+        "model": "saxum:block/polished_bitumite_slab_1"
+      },
+      {
+        "model": "saxum:block/polished_bitumite_slab_2"
+      },
+      {
+        "model": "saxum:block/polished_bitumite_slab_3"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/polished_bitumite"
+      },
+      {
+        "model": "saxum:block/polished_bitumite_1"
+      },
+      {
+        "model": "saxum:block/polished_bitumite_2"
+      },
+      {
+        "model": "saxum:block/polished_bitumite_3"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/polished_bitumite_slab_top"
+      },
+      {
+        "model": "saxum:block/polished_bitumite_slab_top_1"
+      },
+      {
+        "model": "saxum:block/polished_bitumite_slab_top_2"
+      },
+      {
+        "model": "saxum:block/polished_bitumite_slab_top_3"
+      }
+    ]
+  }
+}

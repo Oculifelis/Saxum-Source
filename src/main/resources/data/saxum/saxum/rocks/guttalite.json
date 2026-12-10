@@ -1,0 +1,35 @@
+{
+  "blocks": [
+    "saxum:guttalite",
+    "saxum:guttalite_cobble",
+    "saxum:mossy_guttalite_cobble",
+    "saxum:polished_guttalite",
+    "saxum:guttalite_bricks",
+    "saxum:cracked_guttalite_bricks",
+    "saxum:mossy_guttalite_bricks",
+    "saxum:guttalite_tiles",
+    "saxum:chiseled_guttalite",
+    "saxum:guttalite_pillar",
+    "saxum:guttalite_stairs",
+    "saxum:guttalite_slab",
+    "saxum:guttalite_wall",
+    "saxum:guttalite_cobble_stairs",
+    "saxum:guttalite_cobble_slab",
+    "saxum:guttalite_cobble_wall",
+    "saxum:mossy_guttalite_cobble_stairs",
+    "saxum:mossy_guttalite_cobble_slab",
+    "saxum:mossy_guttalite_cobble_wall",
+    "saxum:polished_guttalite_stairs",
+    "saxum:polished_guttalite_slab",
+    "saxum:polished_guttalite_wall",
+    "saxum:guttalite_brick_stairs",
+    "saxum:guttalite_brick_slab",
+    "saxum:guttalite_brick_wall",
+    "saxum:guttalite_fossil"
+  ],
+  "kind": "saxum.kind.sedimentary",
+  "traits": [
+    "saxum:porous"
+  ],
+  "sample": "saxum:guttalite_sample"
+}

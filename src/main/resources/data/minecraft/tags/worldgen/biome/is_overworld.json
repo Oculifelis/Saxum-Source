@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "saxum:ash_fields",
+    "saxum:chalk_downs",
+    "saxum:crystal_vaults",
+    "saxum:deep_root",
+    "saxum:folded_belt",
+    "saxum:fossil_caves",
+    "saxum:green_scar",
+    "saxum:marble_hollow",
+    "saxum:old_seabed",
+    "saxum:old_shield"
+  ]
+}

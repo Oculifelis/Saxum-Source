@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "province": "saxum:marble_hollow",
+  "features": [
+    "saxum:compat/metallurgy/silver",
+    "saxum:compat/metallurgy/astral_silver",
+    "saxum:compat/metallurgy/platinum"
+  ],
+  "metals": [
+    "saxum.metal.silver",
+    "saxum.metal.astral_silver",
+    "saxum.metal.platinum"
+  ]
+}

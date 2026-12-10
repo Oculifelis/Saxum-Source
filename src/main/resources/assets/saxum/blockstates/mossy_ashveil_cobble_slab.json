@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "type=bottom": [
+      {
+        "model": "saxum:block/mossy_ashveil_cobble_slab"
+      },
+      {
+        "model": "saxum:block/mossy_ashveil_cobble_slab_1"
+      },
+      {
+        "model": "saxum:block/mossy_ashveil_cobble_slab_2"
+      },
+      {
+        "model": "saxum:block/mossy_ashveil_cobble_slab_3"
+      }
+    ],
+    "type=double": [
+      {
+        "model": "saxum:block/mossy_ashveil_cobble"
+      },
+      {
+        "model": "saxum:block/mossy_ashveil_cobble_1"
+      },
+      {
+        "model": "saxum:block/mossy_ashveil_cobble_2"
+      },
+      {
+        "model": "saxum:block/mossy_ashveil_cobble_3"
+      }
+    ],
+    "type=top": [
+      {
+        "model": "saxum:block/mossy_ashveil_cobble_slab_top"
+      },
+      {
+        "model": "saxum:block/mossy_ashveil_cobble_slab_top_1"
+      },
+      {
+        "model": "saxum:block/mossy_ashveil_cobble_slab_top_2"
+      },
+      {
+        "model": "saxum:block/mossy_ashveil_cobble_slab_top_3"
+      }
+    ]
+  }
+}

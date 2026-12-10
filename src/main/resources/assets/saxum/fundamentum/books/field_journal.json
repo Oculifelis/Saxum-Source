@@ -9,7 +9,7 @@
     {
       "id": "rocks",
       "title": "Rocks",
-      "icon": "saxum:seepstone_sample"
+      "icon": "saxum:guttalite_sample"
     },
     {
       "id": "provinces",
@@ -24,26 +24,26 @@
   ],
   "entries": [
     {
-      "id": "saxum:seepstone",
+      "id": "saxum:guttalite",
       "category": "rocks",
-      "title": "Seepstone",
+      "title": "Guttalite",
       "subtitle": "Sedimentary",
-      "icon": "saxum:seepstone",
+      "icon": "saxum:guttalite",
       "order": 1,
-      "unlock": "saxum:rock/seepstone",
+      "unlock": "saxum:rock/guttalite",
       "facts": [
         "A soft, porous seabed rock. Dripstone grows twice as fast under it.",
         "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
       ]
     },
     {
-      "id": "saxum:shearslate",
+      "id": "saxum:schizolith",
       "category": "rocks",
-      "title": "Shearslate",
+      "title": "Schizolith",
       "subtitle": "Metamorphic",
-      "icon": "saxum:shearslate",
+      "icon": "saxum:schizolith",
       "order": 2,
-      "unlock": "saxum:rock/shearslate",
+      "unlock": "saxum:rock/schizolith",
       "facts": [
         "A slate that splits into thin tiles when mined.",
         "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
@@ -76,15 +76,197 @@
       ]
     },
     {
+      "id": "saxum:cretite",
+      "category": "rocks",
+      "title": "Cretite",
+      "subtitle": "Sedimentary",
+      "icon": "saxum:cretite",
+      "order": 5,
+      "unlock": "saxum:rock/cretite",
+      "facts": [
+        "A soft white chalk. It crumbles and sometimes drops flint when mined.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:mirebed",
+      "category": "rocks",
+      "title": "Mirebed",
+      "subtitle": "Sedimentary",
+      "icon": "saxum:mirebed",
+      "order": 6,
+      "unlock": "saxum:rock/mirebed",
+      "facts": [
+        "A dark, oily shale. Raw mirebed burns a little in a furnace.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:scintillite",
+      "category": "rocks",
+      "title": "Scintillite",
+      "subtitle": "Metamorphic",
+      "icon": "saxum:scintillite",
+      "order": 7,
+      "unlock": "saxum:rock/scintillite",
+      "facts": [
+        "A layered schist full of mica that glints in the light.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:vittalite",
+      "category": "rocks",
+      "title": "Vittalite",
+      "subtitle": "Metamorphic",
+      "icon": "saxum:vittalite",
+      "order": 8,
+      "unlock": "saxum:rock/vittalite",
+      "facts": [
+        "A hard banded rock that shrugs off explosions.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:shinite",
+      "category": "rocks",
+      "title": "Shinite",
+      "subtitle": "Metamorphic",
+      "icon": "saxum:shinite",
+      "order": 9,
+      "unlock": "saxum:rock/shinite",
+      "facts": [
+        "A hard, sugary rock made of sand grains welded together. Raw shinite smelts into glass.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:verdine",
+      "category": "rocks",
+      "title": "Verdine",
+      "subtitle": "Metamorphic",
+      "icon": "saxum:verdine",
+      "order": 10,
+      "unlock": "saxum:rock/verdine",
+      "facts": [
+        "A slick green rock. Slimes never spawn on it.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:ashveil",
+      "category": "rocks",
+      "title": "Ashveil",
+      "subtitle": "Igneous",
+      "icon": "saxum:ashveil",
+      "order": 11,
+      "unlock": "saxum:rock/ashveil",
+      "facts": [
+        "A pale rock of welded ash.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:terracite",
+      "category": "rocks",
+      "title": "Terracite",
+      "subtitle": "Sedimentary",
+      "icon": "saxum:terracite",
+      "order": 12,
+      "unlock": "saxum:rock/terracite",
+      "facts": [
+        "A banded rock laid down by hot springs. It slowly grows into nearby water when heat is under it.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:siphonite",
+      "category": "rocks",
+      "title": "Siphonite",
+      "subtitle": "Igneous",
+      "icon": "saxum:siphonite",
+      "order": 13,
+      "unlock": "saxum:rock/siphonite",
+      "facts": [
+        "A dark blue-grey rock from deep pipes. Diamonds sit in it.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:froth_stone",
+      "category": "rocks",
+      "title": "Froth Stone",
+      "subtitle": "Igneous",
+      "icon": "saxum:froth_stone",
+      "order": 14,
+      "unlock": "saxum:rock/froth_stone",
+      "facts": [
+        "A light, airy rock. Placed in water, it floats up to the surface.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:natalite",
+      "category": "rocks",
+      "title": "Natalite",
+      "subtitle": "Igneous",
+      "icon": "saxum:natalite",
+      "order": 15,
+      "unlock": "saxum:rock/natalite",
+      "facts": [
+        "A heavy black rock that pulls iron items toward it.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:bitumite",
+      "category": "rocks",
+      "title": "Bitumite",
+      "subtitle": "Sedimentary",
+      "icon": "saxum:bitumite",
+      "order": 16,
+      "unlock": "saxum:rock/bitumite",
+      "facts": [
+        "A black, tarry rock that burns like coal.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:lepidite",
+      "category": "rocks",
+      "title": "Lepidite",
+      "subtitle": "Igneous",
+      "icon": "saxum:lepidite",
+      "order": 17,
+      "unlock": "saxum:rock/lepidite",
+      "facts": [
+        "A pale lilac mica rock from pegmatite veins in the Old Shield and from rare pockets in granite. It is a source of lithium.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
+      "id": "saxum:sablite",
+      "category": "rocks",
+      "title": "Sablite",
+      "subtitle": "Metamorphic",
+      "icon": "saxum:sablite",
+      "order": 18,
+      "unlock": "saxum:rock/sablite",
+      "facts": [
+        "A dark steel-grey Nether rock flecked with silver mica. It forms large masses in netherrack, basalt and blackstone.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
       "id": "saxum:province_old_seabed",
       "category": "provinces",
       "title": "Old Seabed",
-      "subtitle": "Seepstone",
-      "icon": "saxum:seepstone",
-      "order": 5,
+      "subtitle": "Guttalite",
+      "icon": "saxum:guttalite",
+      "order": 19,
       "unlock": "saxum:province/old_seabed",
       "facts": [
-        "The main rock here is Seepstone.",
+        "The main rock here is Guttalite.",
         "Coal and clay sit in the soft seabed rock. Fossils are common."
       ]
     },
@@ -92,12 +274,12 @@
       "id": "saxum:province_folded_belt",
       "category": "provinces",
       "title": "Folded Belt",
-      "subtitle": "Shearslate",
-      "icon": "saxum:shearslate",
-      "order": 6,
+      "subtitle": "Schizolith",
+      "icon": "saxum:schizolith",
+      "order": 20,
       "unlock": "saxum:province/folded_belt",
       "facts": [
-        "The main rock here is Shearslate.",
+        "The main rock here is Schizolith.",
         "Iron and copper run through the folded slate."
       ]
     },
@@ -107,11 +289,11 @@
       "title": "Marble Hollow",
       "subtitle": "Lustrine",
       "icon": "saxum:lustrine",
-      "order": 7,
+      "order": 21,
       "unlock": "saxum:province/marble_hollow",
       "facts": [
         "The main rock here is Lustrine.",
-        "Lapis and gold sit in the pale marble."
+        "Lapis and gold sit in the pale marble. Calcite geodes hide in it."
       ]
     },
     {
@@ -120,11 +302,63 @@
       "title": "Deep Root",
       "subtitle": "Hearthrock",
       "icon": "saxum:hearthrock",
-      "order": 8,
+      "order": 22,
       "unlock": "saxum:province/deep_root",
       "facts": [
         "The main rock here is Hearthrock.",
-        "Redstone and diamond lie deep in the dark basalt-like rock."
+        "Redstone and diamond lie deep in the dark basalt-like rock. Steam vents open in its caves."
+      ]
+    },
+    {
+      "id": "saxum:province_chalk_downs",
+      "category": "provinces",
+      "title": "Chalk Downs",
+      "subtitle": "Cretite",
+      "icon": "saxum:cretite",
+      "order": 23,
+      "unlock": "saxum:province/chalk_downs",
+      "facts": [
+        "The main rock here is Cretite.",
+        "Coal sits in the mirebed under the chalk. Bitumite lies in pockets."
+      ]
+    },
+    {
+      "id": "saxum:province_old_shield",
+      "category": "provinces",
+      "title": "Old Shield",
+      "subtitle": "Vittalite",
+      "icon": "saxum:vittalite",
+      "order": 24,
+      "unlock": "saxum:province/old_shield",
+      "facts": [
+        "The main rock here is Vittalite.",
+        "Iron and gold run through the old banded rock. Diamond pipes rise from deep down."
+      ]
+    },
+    {
+      "id": "saxum:province_green_scar",
+      "category": "provinces",
+      "title": "Green Scar",
+      "subtitle": "Verdine",
+      "icon": "saxum:verdine",
+      "order": 25,
+      "unlock": "saxum:province/green_scar",
+      "facts": [
+        "The main rock here is Verdine.",
+        "Emerald and copper sit in the green rock."
+      ]
+    },
+    {
+      "id": "saxum:province_ash_fields",
+      "category": "provinces",
+      "title": "Ash Fields",
+      "subtitle": "Ashveil",
+      "icon": "saxum:ashveil",
+      "order": 26,
+      "unlock": "saxum:province/ash_fields",
+      "facts": [
+        "The main rock here is Ashveil.",
+        "Redstone sits in the ash rock. Quartz vaults, hot springs and steam vents are common."
       ]
     },
     {
@@ -133,7 +367,7 @@
       "title": "Sea Floor",
       "subtitle": "Fossil Set",
       "icon": "saxum:ammonite_fossil",
-      "order": 9,
+      "order": 27,
       "facts": [
         "Pieces: Ammonite Fossil, Trilobite Fossil, Crinoid Fossil, Sea Urchin Fossil.",
         "Placing every piece within 4 blocks of the others completes the set once."
@@ -145,7 +379,7 @@
       "title": "Old Forest",
       "subtitle": "Fossil Set",
       "icon": "saxum:fern_fossil",
-      "order": 10,
+      "order": 28,
       "facts": [
         "Pieces: Fern Fossil, Amber Insect, Ginkgo Fossil.",
         "Placing every piece within 4 blocks of the others completes the set once."
@@ -157,7 +391,7 @@
       "title": "Great Beasts",
       "subtitle": "Fossil Set",
       "icon": "saxum:raptor_claw",
-      "order": 11,
+      "order": 29,
       "facts": [
         "Pieces: Raptor Claw, Mammoth Tusk, Dinosaur Egg Fossil.",
         "Placing every piece within 4 blocks of the others completes the set once."
@@ -169,7 +403,7 @@
       "title": "Ocean Hunters",
       "subtitle": "Fossil Set",
       "icon": "saxum:shark_tooth",
-      "order": 12,
+      "order": 30,
       "facts": [
         "Pieces: Shark Tooth, Fish Fossil, Belemnite Fossil.",
         "Placing every piece within 4 blocks of the others completes the set once."
@@ -181,7 +415,7 @@
       "title": "Deep Reef",
       "subtitle": "Fossil Set",
       "icon": "saxum:coral_fossil",
-      "order": 13,
+      "order": 31,
       "facts": [
         "Pieces: Coral Fossil, Nautilus Fossil, Sand Dollar Fossil.",
         "Placing every piece within 4 blocks of the others completes the set once."

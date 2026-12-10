@@ -18,6 +18,36 @@
       },
       {
         "model": "saxum:block/lustrine_slab_5"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_6"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_7"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_8"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_9"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_10"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_11"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_12"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_13"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_14"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_15"
       }
     ],
     "type=double": [
@@ -38,6 +68,36 @@
       },
       {
         "model": "saxum:block/lustrine_5"
+      },
+      {
+        "model": "saxum:block/lustrine_6"
+      },
+      {
+        "model": "saxum:block/lustrine_7"
+      },
+      {
+        "model": "saxum:block/lustrine_8"
+      },
+      {
+        "model": "saxum:block/lustrine_9"
+      },
+      {
+        "model": "saxum:block/lustrine_10"
+      },
+      {
+        "model": "saxum:block/lustrine_11"
+      },
+      {
+        "model": "saxum:block/lustrine_12"
+      },
+      {
+        "model": "saxum:block/lustrine_13"
+      },
+      {
+        "model": "saxum:block/lustrine_14"
+      },
+      {
+        "model": "saxum:block/lustrine_15"
       }
     ],
     "type=top": [
@@ -58,6 +118,36 @@
       },
       {
         "model": "saxum:block/lustrine_slab_top_5"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_top_6"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_top_7"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_top_8"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_top_9"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_top_10"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_top_11"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_top_12"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_top_13"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_top_14"
+      },
+      {
+        "model": "saxum:block/lustrine_slab_top_15"
       }
     ]
   }

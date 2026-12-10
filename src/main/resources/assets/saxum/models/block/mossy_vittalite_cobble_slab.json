@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "saxum:block/mossy_vittalite_cobble",
+    "top": "saxum:block/mossy_vittalite_cobble",
+    "side": "saxum:block/mossy_vittalite_cobble"
+  }
+}

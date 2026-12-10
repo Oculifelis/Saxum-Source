@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "saxum:block/verdine_cobble",
+    "top": "saxum:block/verdine_cobble",
+    "side": "saxum:block/verdine_cobble"
+  }
+}

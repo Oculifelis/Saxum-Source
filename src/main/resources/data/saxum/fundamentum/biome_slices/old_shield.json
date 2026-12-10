@@ -1,0 +1,10 @@
+{
+  "biome": "saxum:old_shield",
+  "dimension": "minecraft:overworld",
+  "share": {
+    "with": "minecraft:taiga",
+    "axis": "weirdness",
+    "side": "high"
+  },
+  "weight": 0.3
+}

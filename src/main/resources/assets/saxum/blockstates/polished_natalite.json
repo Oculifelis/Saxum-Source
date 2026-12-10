@@ -1,0 +1,66 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/polished_natalite"
+      },
+      {
+        "model": "saxum:block/polished_natalite_1"
+      },
+      {
+        "model": "saxum:block/polished_natalite_2"
+      },
+      {
+        "model": "saxum:block/polished_natalite_3"
+      },
+      {
+        "model": "saxum:block/polished_natalite_4"
+      },
+      {
+        "model": "saxum:block/polished_natalite_5"
+      },
+      {
+        "model": "saxum:block/polished_natalite_6"
+      },
+      {
+        "model": "saxum:block/polished_natalite_7"
+      },
+      {
+        "model": "saxum:block/polished_natalite_8"
+      },
+      {
+        "model": "saxum:block/polished_natalite_9"
+      },
+      {
+        "model": "saxum:block/polished_natalite_10"
+      },
+      {
+        "model": "saxum:block/polished_natalite_11"
+      },
+      {
+        "model": "saxum:block/polished_natalite_12"
+      },
+      {
+        "model": "saxum:block/polished_natalite_13"
+      },
+      {
+        "model": "saxum:block/polished_natalite_14"
+      },
+      {
+        "model": "saxum:block/polished_natalite_15"
+      },
+      {
+        "model": "saxum:block/polished_natalite_16"
+      },
+      {
+        "model": "saxum:block/polished_natalite_17"
+      },
+      {
+        "model": "saxum:block/polished_natalite_18"
+      },
+      {
+        "model": "saxum:block/polished_natalite_19"
+      }
+    ]
+  }
+}

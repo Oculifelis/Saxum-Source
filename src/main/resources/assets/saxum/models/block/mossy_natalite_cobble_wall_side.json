@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_side",
+  "textures": {
+    "wall": "saxum:block/mossy_natalite_cobble"
+  }
+}

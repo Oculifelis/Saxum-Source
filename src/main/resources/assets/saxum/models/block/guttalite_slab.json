@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "saxum:block/guttalite",
+    "top": "saxum:block/guttalite",
+    "side": "saxum:block/guttalite"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    "saxum:mirebed",
+    "saxum:mirebed_cobble",
+    "saxum:mossy_mirebed_cobble",
+    "saxum:polished_mirebed",
+    "saxum:mirebed_bricks",
+    "saxum:cracked_mirebed_bricks",
+    "saxum:mossy_mirebed_bricks",
+    "saxum:mirebed_tiles",
+    "saxum:chiseled_mirebed",
+    "saxum:mirebed_pillar",
+    "saxum:mirebed_stairs",
+    "saxum:mirebed_slab",
+    "saxum:mirebed_wall",
+    "saxum:mirebed_cobble_stairs",
+    "saxum:mirebed_cobble_slab",
+    "saxum:mirebed_cobble_wall",
+    "saxum:mossy_mirebed_cobble_stairs",
+    "saxum:mossy_mirebed_cobble_slab",
+    "saxum:mossy_mirebed_cobble_wall",
+    "saxum:polished_mirebed_stairs",
+    "saxum:polished_mirebed_slab",
+    "saxum:polished_mirebed_wall",
+    "saxum:mirebed_brick_stairs",
+    "saxum:mirebed_brick_slab",
+    "saxum:mirebed_brick_wall"
+  ],
+  "kind": "saxum.kind.sedimentary",
+  "traits": [
+    "saxum:fuel"
+  ],
+  "sample": "saxum:mirebed_sample"
+}

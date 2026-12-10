@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/verdine"
+      },
+      {
+        "model": "saxum:block/verdine_1"
+      },
+      {
+        "model": "saxum:block/verdine_2"
+      },
+      {
+        "model": "saxum:block/verdine_3"
+      },
+      {
+        "model": "saxum:block/verdine_4"
+      },
+      {
+        "model": "saxum:block/verdine_5"
+      },
+      {
+        "model": "saxum:block/verdine_6"
+      },
+      {
+        "model": "saxum:block/verdine_7"
+      }
+    ]
+  }
+}
