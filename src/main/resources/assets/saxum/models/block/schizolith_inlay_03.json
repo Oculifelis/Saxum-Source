@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "saxum:block/decor/schizolith_inlay_03",
+    "side": "saxum:block/polished_schizolith",
+    "bottom": "saxum:block/polished_schizolith"
+  }
+}

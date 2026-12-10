@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "saxum:block/decor/large_lepidite_bricks_s10",
+    "south": "saxum:block/decor/large_lepidite_bricks_s10",
+    "east": "saxum:block/decor/large_lepidite_bricks_s20",
+    "west": "saxum:block/decor/large_lepidite_bricks_s00",
+    "up": "saxum:block/decor/large_lepidite_bricks_t10",
+    "down": "saxum:block/decor/large_lepidite_bricks_t12",
+    "particle": "saxum:block/decor/large_lepidite_bricks_s00"
+  }
+}

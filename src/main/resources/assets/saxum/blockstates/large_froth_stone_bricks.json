@@ -1,0 +1,58 @@
+{
+  "variants": {
+    "gx=0,gy=0,gz=0": {
+      "model": "saxum:block/large_froth_stone_bricks_000"
+    },
+    "gx=0,gy=0,gz=1": {
+      "model": "saxum:block/large_froth_stone_bricks_001"
+    },
+    "gx=0,gy=0,gz=2": {
+      "model": "saxum:block/large_froth_stone_bricks_002"
+    },
+    "gx=0,gy=1,gz=0": {
+      "model": "saxum:block/large_froth_stone_bricks_010"
+    },
+    "gx=0,gy=1,gz=1": {
+      "model": "saxum:block/large_froth_stone_bricks_011"
+    },
+    "gx=0,gy=1,gz=2": {
+      "model": "saxum:block/large_froth_stone_bricks_012"
+    },
+    "gx=1,gy=0,gz=0": {
+      "model": "saxum:block/large_froth_stone_bricks_100"
+    },
+    "gx=1,gy=0,gz=1": {
+      "model": "saxum:block/large_froth_stone_bricks_101"
+    },
+    "gx=1,gy=0,gz=2": {
+      "model": "saxum:block/large_froth_stone_bricks_102"
+    },
+    "gx=1,gy=1,gz=0": {
+      "model": "saxum:block/large_froth_stone_bricks_110"
+    },
+    "gx=1,gy=1,gz=1": {
+      "model": "saxum:block/large_froth_stone_bricks_111"
+    },
+    "gx=1,gy=1,gz=2": {
+      "model": "saxum:block/large_froth_stone_bricks_112"
+    },
+    "gx=2,gy=0,gz=0": {
+      "model": "saxum:block/large_froth_stone_bricks_200"
+    },
+    "gx=2,gy=0,gz=1": {
+      "model": "saxum:block/large_froth_stone_bricks_201"
+    },
+    "gx=2,gy=0,gz=2": {
+      "model": "saxum:block/large_froth_stone_bricks_202"
+    },
+    "gx=2,gy=1,gz=0": {
+      "model": "saxum:block/large_froth_stone_bricks_210"
+    },
+    "gx=2,gy=1,gz=1": {
+      "model": "saxum:block/large_froth_stone_bricks_211"
+    },
+    "gx=2,gy=1,gz=2": {
+      "model": "saxum:block/large_froth_stone_bricks_212"
+    }
+  }
+}

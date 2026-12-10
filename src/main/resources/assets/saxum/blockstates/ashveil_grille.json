@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/ashveil_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/ashveil_grille",
+      "y": 90
+    }
+  }
+}

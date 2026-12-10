@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/scintillite_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/scintillite_grille",
+      "y": 90
+    }
+  }
+}

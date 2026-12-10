@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "part=single": {
+      "model": "saxum:block/bitumite_flared_column_single"
+    },
+    "part=base": {
+      "model": "saxum:block/bitumite_flared_column_base"
+    },
+    "part=middle": {
+      "model": "saxum:block/bitumite_flared_column_middle"
+    },
+    "part=top": {
+      "model": "saxum:block/bitumite_flared_column_top"
+    }
+  }
+}

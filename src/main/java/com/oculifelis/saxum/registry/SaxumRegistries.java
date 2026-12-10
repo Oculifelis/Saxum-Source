@@ -5,6 +5,7 @@ import com.oculifelis.saxum.Saxum;
 import com.oculifelis.saxum.loot.TraitChanceCondition;
 import com.oculifelis.saxum.world.BandFeature;
 import com.oculifelis.saxum.world.CaveDressingFeature;
+import com.oculifelis.saxum.world.RockDripstoneFeature;
 import com.oculifelis.saxum.world.HotSpringFeature;
 import com.oculifelis.saxum.world.FindsFeature;
 import com.oculifelis.saxum.world.UraniumGlassFeature;
@@ -39,6 +40,8 @@ public final class SaxumRegistries {
             FEATURES.register("hot_spring", () -> new HotSpringFeature(HotSpringFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, CaveDressingFeature> CAVE_DRESSING =
             FEATURES.register("cave_dressing", () -> new CaveDressingFeature(CaveDressingFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, RockDripstoneFeature> ROCK_DRIPSTONE =
+            FEATURES.register("rock_dripstone", () -> new RockDripstoneFeature(RockDripstoneFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, SteamVentFeature> STEAM_VENTS =
             FEATURES.register("steam_vents", () -> new SteamVentFeature(SteamVentFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, PipeFeature> PIPE =

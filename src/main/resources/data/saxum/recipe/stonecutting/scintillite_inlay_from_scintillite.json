@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:scintillite",
+  "result": {
+    "count": 1,
+    "id": "saxum:scintillite_inlay"
+  }
+}

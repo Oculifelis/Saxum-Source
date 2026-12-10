@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/lit/shimmering_shinite_1",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/shimmering_shinite_2",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/shimmering_shinite_3",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/shimmering_shinite_4",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/shimmering_shinite_5",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/shimmering_shinite_6",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/shimmering_shinite_7",
+        "weight": 2
+      },
+      {
+        "model": "saxum:block/lit/shimmering_shinite_8",
+        "weight": 2
+      }
+    ]
+  }
+}

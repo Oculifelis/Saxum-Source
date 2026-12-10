@@ -9,6 +9,19 @@ import com.oculifelis.saxum.block.GlintRockBlock;
 import com.oculifelis.saxum.block.NataliteBlock;
 import com.oculifelis.saxum.block.BitumiteBlock;
 import com.oculifelis.saxum.block.SteamVentBlock;
+import com.oculifelis.saxum.block.GrilleBlock;
+import com.oculifelis.saxum.block.HexColumnBlock;
+import com.oculifelis.saxum.block.InlayBlock;
+import com.oculifelis.saxum.block.KeystoneBlock;
+import com.oculifelis.saxum.block.AuroraSeedBlock;
+import com.oculifelis.saxum.block.LargeBrickBlock;
+import com.oculifelis.saxum.block.LichenBlock;
+import com.oculifelis.saxum.block.MosaicBlock;
+import com.oculifelis.saxum.block.PebbleCarpetBlock;
+import com.oculifelis.saxum.block.RockDripstoneBlock;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.core.particles.SimpleParticleType;
+import com.oculifelis.saxum.block.StackedBlock;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -83,6 +96,9 @@ public final class SaxumBlocks {
             "crinoid_fossil", "sea_urchin_fossil", "shark_tooth", "amber_insect", "raptor_claw", "mammoth_tusk",
             "nautilus_fossil", "belemnite_fossil", "coral_fossil", "ginkgo_fossil", "sand_dollar_fossil", "dinosaur_egg_fossil");
 
+    /** Rocks that come as pointed dripstone. */
+    public static final List<String> DRIPSTONE_ROCKS = List.of("guttalite", "lustrine", "cretite", "terracite", "hearthrock");
+
     /** Every rock block by id, in creative tab order. */
     public static final Map<String, DeferredBlock<? extends Block>> ROCK_BLOCKS = new LinkedHashMap<>();
     public static final Map<String, DeferredBlock<FossilDisplayBlock>> DISPLAYS = new LinkedHashMap<>();
@@ -101,6 +117,58 @@ public final class SaxumBlocks {
             case "chiseled" -> "chiseled_" + rock;
             case "pillar" -> rock + "_pillar";
             default -> throw new IllegalArgumentException(form);
+        };
+    }
+
+    /** Building pieces each rock also comes as. */
+    public static final List<String> DECOR = List.of("column", "flared_column", "spire", "hex_column", "keystone",
+            "large_bricks", "herringbone", "inlay", "grille", "frieze");
+
+    /** Glowing rocks: id, the rock they are cut from, light level. */
+    public static final List<String[]> LIT = List.of(
+            new String[] {"ember_hearthrock_vent", "hearthrock", "7"},
+            new String[] {"lava_lit_cobble", "hearthrock", "9"},
+            new String[] {"starfield_sablite", "sablite", "3"},
+            new String[] {"bioluminescent_verdine", "verdine", "6"},
+            new String[] {"glinting_lepidite_bricks", "lepidite", "2"},
+            new String[] {"phosphor_pitchblende", "bitumite", "7"},
+            new String[] {"shimmering_shinite", "shinite", "3"});
+
+    public static String decorId(String d, String rock) {
+        return d.equals("large_bricks") ? "large_" + rock + "_bricks" : rock + "_" + d;
+    }
+
+    private static final Map<StackedBlock.Part, net.minecraft.world.phys.shapes.VoxelShape> SPIRE = StackedBlock.shapes(
+            new double[][] {{4, 0, 4, 12, 7, 12}, {5, 7, 5, 11, 12, 11}, {7, 12, 7, 9, 16, 9}},
+            new double[][] {{1, 0, 1, 15, 10, 15}, {2, 10, 2, 14, 16, 14}},
+            new double[][] {{3, 0, 3, 13, 8, 13}, {4, 8, 4, 12, 16, 12}},
+            new double[][] {{5, 0, 5, 11, 6, 11}, {6, 6, 6, 10, 11, 10}, {7, 11, 7, 9, 16, 9}});
+    private static final Map<StackedBlock.Part, net.minecraft.world.phys.shapes.VoxelShape> FLARED = StackedBlock.shapes(
+            new double[][] {{0, 0, 0, 16, 3, 16}, {1, 3, 1, 15, 5, 15}, {3, 5, 3, 13, 11, 13}, {1, 11, 1, 15, 13, 15},
+                    {0, 13, 0, 16, 16, 16}},
+            new double[][] {{0, 0, 0, 16, 3, 16}, {1, 3, 1, 15, 6, 15}, {3, 6, 3, 13, 16, 13}},
+            new double[][] {{3, 0, 3, 13, 16, 13}},
+            new double[][] {{3, 0, 3, 13, 10, 13}, {1, 10, 1, 15, 13, 15}, {0, 13, 0, 16, 16, 16}});
+
+    private static Function<BlockBehaviour.Properties, ? extends Block> decorFactory(String d) {
+        return switch (d) {
+            case "column" -> StackedBlock::new;
+            case "flared_column" -> p -> new StackedBlock(FLARED, p);
+            case "spire" -> p -> new StackedBlock(SPIRE, p);
+            case "hex_column" -> HexColumnBlock::new;
+            case "keystone" -> KeystoneBlock::new;
+            case "large_bricks" -> LargeBrickBlock::new;
+            case "inlay" -> InlayBlock::new;
+            case "grille" -> GrilleBlock::new;
+            default -> Block::new;
+        };
+    }
+
+    private static BlockBehaviour.Properties decorProps(String d, Rock r) {
+        BlockBehaviour.Properties p = props(r, false);
+        return switch (d) {
+            case "flared_column", "spire", "hex_column", "grille" -> p.noOcclusion().forceSolidOn();
+            default -> p;
         };
     }
 
@@ -152,6 +220,7 @@ public final class SaxumBlocks {
                 boolean polished = form.equals("polished");
                 Function<BlockBehaviour.Properties, ? extends Block> f =
                         form.equals("pillar") ? RotatedPillarBlock::new : form.equals("raw") ? factory(r) : Block::new;
+                if (id.equals("polished_shinite")) f = p -> new AuroraSeedBlock(() -> get("aurora_shinite"), p);
                 boolean raw = form.equals("raw");
                 DeferredBlock<? extends Block> base = BLOCKS.registerBlock(id, f, () -> raw ? rawProps(r) : props(r, polished));
                 ROCK_BLOCKS.put(id, base);
@@ -165,8 +234,49 @@ public final class SaxumBlocks {
                             () -> props(r, polished).forceSolidOn()));
                 }
             }
+            for (String d : DECOR) {
+                String id = decorId(d, r.name());
+                ROCK_BLOCKS.put(id, BLOCKS.registerBlock(id, decorFactory(d), () -> decorProps(d, r)));
+            }
         }
-        ROCK_BLOCKS.put("steam_vent", BLOCKS.registerBlock("steam_vent", SteamVentBlock::new, () -> BlockBehaviour.Properties.of()
+        ROCK_BLOCKS.put("strata_trim", BLOCKS.registerBlock("strata_trim", Block::new, () -> BlockBehaviour.Properties.of()
+                .mapColor(MapColor.TERRACOTTA_ORANGE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
+                .strength(1.5F, 6.0F)));
+        for (String[] l : LIT) {
+            Rock r = java.util.stream.Stream.concat(ROCKS.stream(), SPECIALS.stream())
+                    .filter(k -> k.name().equals(l[1])).findFirst().orElseThrow();
+            int light = Integer.parseInt(l[2]);
+            ROCK_BLOCKS.put(l[0], BLOCKS.registerBlock(l[0], Block::new, () -> props(r, false).lightLevel(s -> light)));
+        }
+        Rock shinite = ROCKS.stream().filter(k -> k.name().equals("shinite")).findFirst().orElseThrow();
+        ROCK_BLOCKS.put("aurora_shinite", BLOCKS.registerBlock("aurora_shinite", Block::new,
+                () -> props(shinite, true).lightLevel(st -> 4)));
+        ROCK_BLOCKS.put("offcut_mosaic", BLOCKS.registerBlock("offcut_mosaic", p -> new MosaicBlock(2, p), () -> BlockBehaviour.Properties.of()
+                .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
+                .strength(1.5F, 6.0F)));
+        ROCK_BLOCKS.put("sun_mosaic", BLOCKS.registerBlock("sun_mosaic", p -> new MosaicBlock(3, p), () -> BlockBehaviour.Properties.of()
+                .mapColor(MapColor.TERRACOTTA_ORANGE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
+                .strength(1.5F, 6.0F)));
+        ROCK_BLOCKS.put("pebble_carpet", BLOCKS.registerBlock("pebble_carpet", PebbleCarpetBlock::new, () -> BlockBehaviour.Properties.of()
+                .mapColor(MapColor.STONE).strength(0.3F).sound(SoundType.GRAVEL).pushReaction(PushReaction.DESTROY)));
+        for (String l : new String[] {"ember_lichen", "pulse_lichen"}) {
+            ROCK_BLOCKS.put(l, BLOCKS.registerBlock(l, LichenBlock::new, () -> BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.TERRACOTTA_GRAY).replaceable().noCollision().strength(0.2F).sound(SoundType.GLOW_LICHEN)
+                    .lightLevel(st -> 7).pushReaction(PushReaction.DESTROY)));
+        }
+        // Pointed dripstone of the cave rocks. Guttalite drips water and hearthrock drips lava; hearthrock glows faintly.
+        for (String d : DRIPSTONE_ROCKS) {
+            Rock r = ROCKS.stream().filter(k -> k.name().equals(d)).findFirst().orElseThrow();
+            boolean hot = d.equals("hearthrock");
+            SimpleParticleType drip = hot ? ParticleTypes.DRIPPING_DRIPSTONE_LAVA
+                    : d.equals("guttalite") ? ParticleTypes.DRIPPING_DRIPSTONE_WATER : null;
+            ROCK_BLOCKS.put(d + "_pointed_dripstone", BLOCKS.registerBlock(d + "_pointed_dripstone", p -> new RockDripstoneBlock(drip, p),
+                    () -> BlockBehaviour.Properties.of().mapColor(r.color()).forceSolidOn().instrument(NoteBlockInstrument.BASEDRUM)
+                            .noOcclusion().sound(SoundType.POINTED_DRIPSTONE).strength(1.5F, 3.0F)
+                            .dynamicShape().offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(PushReaction.DESTROY)
+                            .isRedstoneConductor((st, l, ps) -> false).lightLevel(st -> hot ? 3 : 0)));
+        }
+        ROCK_BLOCKS.put("steam_vent",BLOCKS.registerBlock("steam_vent", SteamVentBlock::new, () -> BlockBehaviour.Properties.of()
                 .mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
                 .strength(2.5F, 6.0F).sound(SoundType.BASALT)));
         ROCK_BLOCKS.put("quartz_cluster", BLOCKS.registerBlock("quartz_cluster", p -> new AmethystClusterBlock(7.0F, 3.0F, p),

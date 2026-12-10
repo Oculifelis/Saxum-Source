@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/siphonite_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/siphonite_grille",
+      "y": 90
+    }
+  }
+}

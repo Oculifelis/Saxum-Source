@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:polished_siphonite",
+  "result": {
+    "count": 1,
+    "id": "saxum:large_siphonite_bricks"
+  }
+}

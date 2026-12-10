@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:shinite",
+  "result": {
+    "count": 2,
+    "id": "saxum:shinite_grille"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:polished_cretite",
+  "result": {
+    "count": 1,
+    "id": "saxum:cretite_spire"
+  }
+}

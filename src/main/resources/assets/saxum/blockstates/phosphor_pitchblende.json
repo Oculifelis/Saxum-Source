@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/lit/phosphor_pitchblende_1",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/phosphor_pitchblende_2",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/phosphor_pitchblende_3",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/phosphor_pitchblende_4",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/phosphor_pitchblende_5",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/phosphor_pitchblende_6",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/phosphor_pitchblende_7",
+        "weight": 2
+      },
+      {
+        "model": "saxum:block/lit/phosphor_pitchblende_8",
+        "weight": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "part=single": {
+      "model": "saxum:block/ashveil_spire_single"
+    },
+    "part=base": {
+      "model": "saxum:block/ashveil_spire_base"
+    },
+    "part=middle": {
+      "model": "saxum:block/ashveil_spire_middle"
+    },
+    "part=top": {
+      "model": "saxum:block/ashveil_spire_top"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "part=single": {
+      "model": "saxum:block/cretite_spire_single"
+    },
+    "part=base": {
+      "model": "saxum:block/cretite_spire_base"
+    },
+    "part=middle": {
+      "model": "saxum:block/cretite_spire_middle"
+    },
+    "part=top": {
+      "model": "saxum:block/cretite_spire_top"
+    }
+  }
+}

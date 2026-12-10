@@ -1,0 +1,6 @@
+- Added Offcut Mosaic, a floor that lays out in a two-block pattern of stone offcuts
+- Added Sun Mosaic, a floor that forms a three-by-three sun picture
+- Added Pebble Carpet, a thin layer of pebbles that joins with the carpet beside it
+- Added Ember Lichen and Pulse Lichen, glowing lichen that joins into one patch with the lichen beside it
+- Added Aurora Shinite, made by leaving polished shinite with an end rod on top under the open night sky
+- Added dripstone for Guttalite, Lustrine, Cretite, Terracite and Hearthrock, found hanging in caves of those rocks

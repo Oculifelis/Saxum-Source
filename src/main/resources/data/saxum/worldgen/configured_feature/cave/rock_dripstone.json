@@ -1,0 +1,30 @@
+{
+  "type": "saxum:rock_dripstone",
+  "config": {
+    "entries": [
+      {
+        "rock": "saxum:guttalite",
+        "dripstone": "saxum:guttalite_pointed_dripstone"
+      },
+      {
+        "rock": "saxum:lustrine",
+        "dripstone": "saxum:lustrine_pointed_dripstone"
+      },
+      {
+        "rock": "saxum:cretite",
+        "dripstone": "saxum:cretite_pointed_dripstone"
+      },
+      {
+        "rock": "saxum:terracite",
+        "dripstone": "saxum:terracite_pointed_dripstone"
+      },
+      {
+        "rock": "saxum:hearthrock",
+        "dripstone": "saxum:hearthrock_pointed_dripstone"
+      }
+    ],
+    "tries": 48,
+    "min_y": -60,
+    "max_y": 120
+  }
+}

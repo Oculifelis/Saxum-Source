@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/terracite_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/terracite_grille",
+      "y": 90
+    }
+  }
+}

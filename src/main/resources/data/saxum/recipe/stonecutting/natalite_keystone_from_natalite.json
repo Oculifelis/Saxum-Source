@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:natalite",
+  "result": {
+    "count": 1,
+    "id": "saxum:natalite_keystone"
+  }
+}

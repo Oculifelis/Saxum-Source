@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "saxum:block/decor/large_cretite_bricks_s20",
+    "south": "saxum:block/decor/large_cretite_bricks_s00",
+    "east": "saxum:block/decor/large_cretite_bricks_s20",
+    "west": "saxum:block/decor/large_cretite_bricks_s00",
+    "up": "saxum:block/decor/large_cretite_bricks_t00",
+    "down": "saxum:block/decor/large_cretite_bricks_t02",
+    "particle": "saxum:block/decor/large_cretite_bricks_s00"
+  }
+}

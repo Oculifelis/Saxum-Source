@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "saxum:block/lit/lava_lit_cobble_8"
+  }
+}

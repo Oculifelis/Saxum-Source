@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "saxum:block/vittalite_keystone"
+    },
+    "facing=east": {
+      "model": "saxum:block/vittalite_keystone",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "saxum:block/vittalite_keystone",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "saxum:block/vittalite_keystone",
+      "y": 270
+    }
+  }
+}

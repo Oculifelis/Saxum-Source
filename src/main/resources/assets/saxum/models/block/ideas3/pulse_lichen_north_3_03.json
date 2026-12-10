@@ -1,0 +1,47 @@
+{
+  "render_type": "minecraft:cutout",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "saxum:block/ideas3/pulse_lichen_0_15",
+    "base": "saxum:block/ideas3/pulse_lichen_1_03",
+    "glow_": "saxum:block/ideas3/pulse_lichen_glow_1_03"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0.1
+      ],
+      "to": [
+        16,
+        16,
+        0.1
+      ],
+      "faces": {
+        "south": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0.2
+      ],
+      "to": [
+        16,
+        16,
+        0.2
+      ],
+      "faces": {
+        "south": {
+          "texture": "#glow_"
+        }
+      },
+      "light_emission": 15,
+      "shade": false
+    }
+  ]
+}

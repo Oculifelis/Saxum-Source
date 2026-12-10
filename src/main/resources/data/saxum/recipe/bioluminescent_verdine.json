@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "saxum:verdine",
+    "minecraft:glow_berries"
+  ],
+  "result": {
+    "count": 1,
+    "id": "saxum:bioluminescent_verdine"
+  }
+}

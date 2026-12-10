@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:lustrine",
+  "result": {
+    "count": 1,
+    "id": "saxum:lustrine_column"
+  }
+}

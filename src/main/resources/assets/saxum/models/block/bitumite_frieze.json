@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "saxum:block/decor/bitumite_frieze",
+    "end": "saxum:block/polished_bitumite"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/verdine_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/verdine_grille",
+      "y": 90
+    }
+  }
+}

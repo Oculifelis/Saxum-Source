@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/lustrine_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/lustrine_grille",
+      "y": 90
+    }
+  }
+}

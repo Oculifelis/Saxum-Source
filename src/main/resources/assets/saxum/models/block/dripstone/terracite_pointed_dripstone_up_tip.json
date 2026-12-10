@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/pointed_dripstone",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "cross": "saxum:block/dripstone/terracite_pointed_dripstone_up_tip"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "saxum:block/decor/large_terracite_bricks_s10",
+    "south": "saxum:block/decor/large_terracite_bricks_s10",
+    "east": "saxum:block/decor/large_terracite_bricks_s10",
+    "west": "saxum:block/decor/large_terracite_bricks_s10",
+    "up": "saxum:block/decor/large_terracite_bricks_t11",
+    "down": "saxum:block/decor/large_terracite_bricks_t11",
+    "particle": "saxum:block/decor/large_terracite_bricks_s00"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/schizolith_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/schizolith_grille",
+      "y": 90
+    }
+  }
+}

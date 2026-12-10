@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "saxum:block/decor/bitumite_inlay_11",
+    "side": "saxum:block/polished_bitumite",
+    "bottom": "saxum:block/polished_bitumite"
+  }
+}

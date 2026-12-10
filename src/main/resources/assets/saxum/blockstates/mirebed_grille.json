@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/mirebed_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/mirebed_grille",
+      "y": 90
+    }
+  }
+}

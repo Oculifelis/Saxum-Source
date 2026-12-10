@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "saxum:block/ideas3/offcut_mosaic_01",
+    "bottom": "saxum:block/ideas3/offcut_mosaic_01",
+    "side": "saxum:block/ideas3/offcut_mosaic_01"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "saxum:block/lit/glinting_lepidite_bricks_8"
+  }
+}

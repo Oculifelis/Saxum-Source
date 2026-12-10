@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "saxum:polished_cretite",
+    "saxum:polished_terracite",
+    "saxum:polished_lustrine",
+    "saxum:polished_siphonite"
+  ],
+  "result": {
+    "count": 4,
+    "id": "saxum:sun_mosaic"
+  }
+}

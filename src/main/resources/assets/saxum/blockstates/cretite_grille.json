@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/cretite_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/cretite_grille",
+      "y": 90
+    }
+  }
+}

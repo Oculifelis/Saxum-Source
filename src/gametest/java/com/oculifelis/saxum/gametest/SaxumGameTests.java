@@ -103,6 +103,16 @@ public final class SaxumGameTests {
         TESTS.put("crystal_blocks", new Test(SaxumGameTests::crystalBlocks, 40));
         TESTS.put("lepidite_lithium", new Test(SaxumGameTests::lepiditeLithium, 40));
         TESTS.put("lepidite_pockets", new Test(SaxumGameTests::lepiditePockets, 40));
+        TESTS.put("column_parts", new Test(SaxumGameTests::columnParts, 40));
+        TESTS.put("hex_column_stack", new Test(SaxumGameTests::hexColumnStack, 40));
+        TESTS.put("large_brick_grid", new Test(SaxumGameTests::largeBrickGrid, 40));
+        TESTS.put("inlay_border", new Test(SaxumGameTests::inlayBorder, 40));
+        TESTS.put("decor_forms", new Test(SaxumGameTests::decorForms, 40));
+        TESTS.put("mosaic_grid", new Test(SaxumGameTests::mosaicGrid, 40));
+        TESTS.put("pebble_carpet_joins", new Test(SaxumGameTests::pebbleCarpetJoins, 40));
+        TESTS.put("lichen_joins", new Test(SaxumGameTests::lichenJoins, 40));
+        TESTS.put("aurora_shinite", new Test(SaxumGameTests::auroraShinite, 40));
+        TESTS.put("rock_dripstone", new Test(SaxumGameTests::rockDripstone, 60));
     }
 
     private SaxumGameTests() {}
@@ -779,5 +789,212 @@ public final class SaxumGameTests {
         for (int x = 1; x <= 7; x++) for (int y = 1; y <= 5; y++) for (int z = 1; z <= 7; z++)
             if (h.getBlockState(new BlockPos(x, y, z)).is(block("sablite"))) n++;
         return n;
+    }
+
+    /** Stacked columns, flared columns and spires pick base, middle and top from the same block above and below. */
+    private static void columnParts(GameTestHelper h) {
+        for (String id : List.of("guttalite_column", "sablite_flared_column", "terracite_spire")) {
+            Block b = block(id);
+            BlockPos p0 = new BlockPos(2, 2, 2);
+            for (int i = 0; i < 3; i++) h.setBlock(p0.above(i), b);
+            for (int i = 0; i < 3; i++) {
+                BlockPos p = p0.above(i);
+                h.setBlock(p, ((com.oculifelis.saxum.block.StackedBlock) b).partAt(h.getLevel(), h.absolutePos(p))
+                        == null ? b.defaultBlockState() : b.defaultBlockState().setValue(com.oculifelis.saxum.block.StackedBlock.PART,
+                        ((com.oculifelis.saxum.block.StackedBlock) b).partAt(h.getLevel(), h.absolutePos(p))));
+            }
+            h.assertBlockProperty(p0, com.oculifelis.saxum.block.StackedBlock.PART, com.oculifelis.saxum.block.StackedBlock.Part.BASE);
+            h.assertBlockProperty(p0.above(), com.oculifelis.saxum.block.StackedBlock.PART, com.oculifelis.saxum.block.StackedBlock.Part.MIDDLE);
+            h.assertBlockProperty(p0.above(2), com.oculifelis.saxum.block.StackedBlock.PART, com.oculifelis.saxum.block.StackedBlock.Part.TOP);
+            // breaking the top turns the middle into the new top through the neighbour update
+            h.setBlock(p0.above(2), net.minecraft.world.level.block.Blocks.AIR);
+            h.assertBlockProperty(p0.above(), com.oculifelis.saxum.block.StackedBlock.PART, com.oculifelis.saxum.block.StackedBlock.Part.TOP);
+            h.setBlock(p0, net.minecraft.world.level.block.Blocks.AIR);
+            h.assertBlockProperty(p0.above(), com.oculifelis.saxum.block.StackedBlock.PART, com.oculifelis.saxum.block.StackedBlock.Part.SINGLE);
+            h.setBlock(p0.above(), net.minecraft.world.level.block.Blocks.AIR);
+        }
+        h.succeed();
+    }
+
+    /** Hex column stubs drop one stub per layer. */
+    private static void hexColumnStack(GameTestHelper h) {
+        Block b = block("sablite_hex_column");
+        for (int n = 1; n <= 4; n++) {
+            BlockState s = b.defaultBlockState().setValue(com.oculifelis.saxum.block.HexColumnBlock.HEIGHT, n);
+            List<ItemStack> drops = Block.getDrops(s, h.getLevel(), h.absolutePos(new BlockPos(1, 2, 1)), null, null,
+                    new ItemStack(Items.IRON_PICKAXE));
+            int count = drops.stream().mapToInt(ItemStack::getCount).sum();
+            h.assertTrue(count == n, "height " + n + " drops " + count);
+        }
+        h.succeed();
+    }
+
+    /** Large bricks take their pattern piece from their place in the world grid, whatever state they were set with. */
+    private static void largeBrickGrid(GameTestHelper h) {
+        Block b = block("large_cretite_bricks");
+        for (int x = 0; x < 3; x++) {
+            for (int y = 2; y < 4; y++) {
+                BlockPos p = new BlockPos(x, y, 1);
+                h.getLevel().setBlock(h.absolutePos(p), b.defaultBlockState(), Block.UPDATE_ALL);
+                BlockPos a = h.absolutePos(p);
+                BlockState s = h.getBlockState(p);
+                h.assertTrue(s.getValue(com.oculifelis.saxum.block.LargeBrickBlock.GX) == Math.floorMod(a.getX(), 3)
+                        && s.getValue(com.oculifelis.saxum.block.LargeBrickBlock.GY) == Math.floorMod(a.getY(), 2)
+                        && s.getValue(com.oculifelis.saxum.block.LargeBrickBlock.GZ) == Math.floorMod(a.getZ(), 3), "grid piece at " + a);
+            }
+        }
+        h.succeed();
+    }
+
+    /** Inlay joins to inlay beside it, so a floor shows one border around its edge. */
+    private static void inlayBorder(GameTestHelper h) {
+        Block b = block("guttalite_inlay");
+        BlockPos a = new BlockPos(1, 1, 1);
+        BlockPos c = a.east();
+        h.setBlock(a, b);
+        h.setBlock(c, ((com.oculifelis.saxum.block.InlayBlock) b).connect(h.getLevel(), h.absolutePos(c)));
+        h.assertBlockProperty(c, com.oculifelis.saxum.block.InlayBlock.WEST, true);
+        h.assertBlockProperty(a, com.oculifelis.saxum.block.InlayBlock.EAST, true);
+        h.assertBlockProperty(a, com.oculifelis.saxum.block.InlayBlock.WEST, false);
+        h.succeed();
+    }
+
+    /** Every rock comes as each building piece, and each piece drops itself. */
+    private static void decorForms(GameTestHelper h) {
+        BlockPos pos = h.absolutePos(new BlockPos(2, 2, 2));
+        int n = 0;
+        for (var r : java.util.stream.Stream.concat(com.oculifelis.saxum.registry.SaxumBlocks.ROCKS.stream(),
+                com.oculifelis.saxum.registry.SaxumBlocks.SPECIALS.stream()).toList()) {
+            for (String d : com.oculifelis.saxum.registry.SaxumBlocks.DECOR) {
+                Block b = block(com.oculifelis.saxum.registry.SaxumBlocks.decorId(d, r.name()));
+                List<ItemStack> drops = Block.getDrops(b.defaultBlockState(), h.getLevel(), pos, null, null,
+                        new ItemStack(Items.IRON_PICKAXE));
+                h.assertTrue(drops.size() == 1 && drops.get(0).is(b.asItem()), b + " drops itself, got " + drops);
+                n++;
+            }
+        }
+        h.assertTrue(n == 180, "decor count " + n);
+        for (String id : List.of("strata_trim", "ember_hearthrock_vent", "lava_lit_cobble", "starfield_sablite",
+                "bioluminescent_verdine", "glinting_lepidite_bricks", "phosphor_pitchblende", "shimmering_shinite")) {
+            Block b = block(id);
+            List<ItemStack> drops = Block.getDrops(b.defaultBlockState(), h.getLevel(), pos, null, null, new ItemStack(Items.IRON_PICKAXE));
+            h.assertTrue(drops.size() == 1 && drops.get(0).is(b.asItem()), id + " drops itself");
+        }
+        h.assertTrue(block("lava_lit_cobble").defaultBlockState().getLightEmission() > 0, "lava-lit cobble glows");
+        h.succeed();
+    }
+
+    /** Mosaics pick their tile from their place in the world: offcut repeats every two blocks, sun every three. */
+    private static void mosaicGrid(GameTestHelper h) {
+        for (String id : List.of("offcut_mosaic", "sun_mosaic")) {
+            var b = (com.oculifelis.saxum.block.MosaicBlock) block(id);
+            int size = id.startsWith("offcut") ? 2 : 3;
+            for (int x = 0; x < 3; x++) {
+                for (int z = 0; z < 3; z++) {
+                    BlockPos p = new BlockPos(x, 1 + (id.startsWith("sun") ? 1 : 0), z);
+                    BlockPos a = h.absolutePos(p);
+                    h.getLevel().setBlock(a, b.defaultBlockState(), Block.UPDATE_ALL);
+                    BlockState s = h.getBlockState(p);
+                    h.assertTrue(s.getValue(com.oculifelis.saxum.block.MosaicBlock.PX) == Math.floorMod(a.getX(), size)
+                            && s.getValue(com.oculifelis.saxum.block.MosaicBlock.PZ) == Math.floorMod(a.getZ(), size), id + " tile at " + a);
+                }
+            }
+        }
+        h.succeed();
+    }
+
+    /** Pebble carpet joins to carpet beside it and breaks when its floor is gone. */
+    private static void pebbleCarpetJoins(GameTestHelper h) {
+        var b = (com.oculifelis.saxum.block.PebbleCarpetBlock) block("pebble_carpet");
+        BlockPos a = new BlockPos(1, 2, 1);
+        BlockPos c = a.east();
+        h.setBlock(a.below(), Blocks.STONE);
+        h.setBlock(c.below(), Blocks.STONE);
+        h.setBlock(a, b);
+        h.setBlock(c, b.connect(h.getLevel(), h.absolutePos(c)));
+        h.assertBlockProperty(c, com.oculifelis.saxum.block.PebbleCarpetBlock.WEST, true);
+        h.assertBlockProperty(a, com.oculifelis.saxum.block.PebbleCarpetBlock.EAST, true);
+        h.assertBlockProperty(a, com.oculifelis.saxum.block.PebbleCarpetBlock.NORTH, false);
+        h.setBlock(c.below(), Blocks.AIR);
+        h.assertBlockNotPresent(b, c);
+        h.succeed();
+    }
+
+    /** Lichen on the same surface joins up, lichen on another surface does not, and lichen falls off when its rock goes. */
+    private static void lichenJoins(GameTestHelper h) {
+        for (String id : List.of("ember_lichen", "pulse_lichen")) {
+            var b = (com.oculifelis.saxum.block.LichenBlock) block(id);
+            int y = id.startsWith("ember") ? 2 : 4;
+            BlockPos a = new BlockPos(1, y, 1);
+            BlockPos c = a.east();
+            h.setBlock(a.below(), Blocks.STONE);
+            h.setBlock(c.below(), Blocks.STONE);
+            h.setBlock(a, b.connect(h.getLevel(), h.absolutePos(a), Direction.DOWN));
+            h.setBlock(c, b.connect(h.getLevel(), h.absolutePos(c), Direction.DOWN));
+            h.assertBlockProperty(a, com.oculifelis.saxum.block.LichenBlock.SIDES.get(Direction.EAST), true);
+            h.assertBlockProperty(c, com.oculifelis.saxum.block.LichenBlock.SIDES.get(Direction.WEST), true);
+            h.assertBlockProperty(a, com.oculifelis.saxum.block.LichenBlock.SIDES.get(Direction.WEST), false);
+            BlockPos ac = h.absolutePos(c);
+            h.assertTrue(h.getBlockState(c).getValue(com.oculifelis.saxum.block.LichenBlock.TILE)
+                    == com.oculifelis.saxum.block.LichenBlock.tile(ac, Direction.DOWN), id + " tile");
+            h.assertTrue(b.defaultBlockState().getLightEmission() > 0, id + " glows");
+            BlockPos odd = new BlockPos(3, y, 3);
+            h.setBlock(odd.below(), Blocks.STONE);
+            h.setBlock(odd, b);
+            h.assertTrue(h.getBlockState(odd).getValue(com.oculifelis.saxum.block.LichenBlock.TILE)
+                    == com.oculifelis.saxum.block.LichenBlock.tile(h.absolutePos(odd), Direction.DOWN), id + " tile when set directly");
+            h.setBlock(c.below(), Blocks.AIR);
+            h.assertBlockNotPresent(b, c);
+            h.assertBlockProperty(a, com.oculifelis.saxum.block.LichenBlock.SIDES.get(Direction.EAST), false);
+        }
+        h.succeed();
+    }
+
+    /** Rock dripstone hangs in tapering columns, re-tips when its tip breaks and falls apart when its rock is gone. */
+    private static void rockDripstone(GameTestHelper h) {
+        var T = com.oculifelis.saxum.block.RockDripstoneBlock.THICKNESS;
+        int x = 0;
+        for (String r : com.oculifelis.saxum.registry.SaxumBlocks.DRIPSTONE_ROCKS) {
+            var d = (com.oculifelis.saxum.block.RockDripstoneBlock) block(r + "_pointed_dripstone");
+            BlockPos top = new BlockPos(x, 4, 1);
+            h.setBlock(top, block(r));
+            int len = com.oculifelis.saxum.world.RockDripstoneFeature.column(h.getLevel(), h.absolutePos(top.below()), Direction.DOWN, d, 3);
+            h.assertTrue(len == 3, r + " column length " + len);
+            h.assertBlockProperty(top.below(), T, net.minecraft.world.level.block.state.properties.DripstoneThickness.BASE);
+            h.assertBlockProperty(top.below(2), T, net.minecraft.world.level.block.state.properties.DripstoneThickness.FRUSTUM);
+            h.assertBlockProperty(top.below(3), T, net.minecraft.world.level.block.state.properties.DripstoneThickness.TIP);
+            h.setBlock(top.below(3), Blocks.AIR);
+            h.assertBlockProperty(top.below(2), T, net.minecraft.world.level.block.state.properties.DripstoneThickness.TIP);
+            h.assertTrue(d.defaultBlockState().getLightEmission() == (r.equals("hearthrock") ? 3 : 0), r + " light");
+            h.setBlock(top, Blocks.AIR);
+            x += 1;
+        }
+        h.succeedWhen(() -> {
+            for (int i = 0; i < com.oculifelis.saxum.registry.SaxumBlocks.DRIPSTONE_ROCKS.size(); i++) {
+                h.assertBlockPresent(Blocks.AIR, new BlockPos(i, 3, 1));
+                h.assertBlockPresent(Blocks.AIR, new BlockPos(i, 2, 1));
+            }
+        });
+    }
+
+    /** Polished shinite turns into aurora shinite only with an upright end rod on top under the night sky. */
+    private static void auroraShinite(GameTestHelper h) {
+        var seed = (com.oculifelis.saxum.block.AuroraSeedBlock) block("polished_shinite");
+        BlockPos p = new BlockPos(1, 1, 1);
+        h.setBlock(p, seed);
+        h.assertTrue(!seed.charge(h.getLevel(), h.absolutePos(p)), "no rod, no aurora");
+        h.setBlock(p.above(), Blocks.END_ROD.defaultBlockState().setValue(net.minecraft.world.level.block.EndRodBlock.FACING, Direction.DOWN));
+        h.assertTrue(!seed.charge(h.getLevel(), h.absolutePos(p)), "a hanging rod does not count");
+        h.setBlock(p.above(), Blocks.END_ROD.defaultBlockState().setValue(net.minecraft.world.level.block.EndRodBlock.FACING, Direction.UP));
+        boolean night = h.getLevel().isDarkOutside() && h.getLevel().canSeeSky(h.absolutePos(p.above(2)));
+        h.assertTrue(seed.charge(h.getLevel(), h.absolutePos(p)) == night, "turns only at night under open sky");
+        if (night) h.assertBlockPresent(block("aurora_shinite"), p);
+        BlockPos pos = h.absolutePos(new BlockPos(3, 3, 3));
+        for (String id : List.of("aurora_shinite", "offcut_mosaic", "sun_mosaic", "pebble_carpet", "ember_lichen", "pulse_lichen")) {
+            Block b = block(id);
+            List<ItemStack> drops = Block.getDrops(b.defaultBlockState(), h.getLevel(), pos, null, null, new ItemStack(Items.IRON_PICKAXE));
+            h.assertTrue(drops.size() == 1 && drops.get(0).is(b.asItem()), id + " drops itself, got " + drops);
+        }
+        h.succeed();
     }
 }

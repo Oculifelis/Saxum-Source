@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:verdine",
+  "result": {
+    "count": 4,
+    "id": "saxum:verdine_hex_column"
+  }
+}

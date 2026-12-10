@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "east=false,north=false,south=false,west=false": {
+      "model": "saxum:block/shinite_inlay_00"
+    },
+    "east=false,north=true,south=false,west=false": {
+      "model": "saxum:block/shinite_inlay_01"
+    },
+    "east=true,north=false,south=false,west=false": {
+      "model": "saxum:block/shinite_inlay_02"
+    },
+    "east=true,north=true,south=false,west=false": {
+      "model": "saxum:block/shinite_inlay_03"
+    },
+    "east=false,north=false,south=true,west=false": {
+      "model": "saxum:block/shinite_inlay_04"
+    },
+    "east=false,north=true,south=true,west=false": {
+      "model": "saxum:block/shinite_inlay_05"
+    },
+    "east=true,north=false,south=true,west=false": {
+      "model": "saxum:block/shinite_inlay_06"
+    },
+    "east=true,north=true,south=true,west=false": {
+      "model": "saxum:block/shinite_inlay_07"
+    },
+    "east=false,north=false,south=false,west=true": {
+      "model": "saxum:block/shinite_inlay_08"
+    },
+    "east=false,north=true,south=false,west=true": {
+      "model": "saxum:block/shinite_inlay_09"
+    },
+    "east=true,north=false,south=false,west=true": {
+      "model": "saxum:block/shinite_inlay_10"
+    },
+    "east=true,north=true,south=false,west=true": {
+      "model": "saxum:block/shinite_inlay_11"
+    },
+    "east=false,north=false,south=true,west=true": {
+      "model": "saxum:block/shinite_inlay_12"
+    },
+    "east=false,north=true,south=true,west=true": {
+      "model": "saxum:block/shinite_inlay_13"
+    },
+    "east=true,north=false,south=true,west=true": {
+      "model": "saxum:block/shinite_inlay_14"
+    },
+    "east=true,north=true,south=true,west=true": {
+      "model": "saxum:block/shinite_inlay_15"
+    }
+  }
+}

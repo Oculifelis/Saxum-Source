@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/lit/bioluminescent_verdine_1",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/bioluminescent_verdine_2",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/bioluminescent_verdine_3",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/bioluminescent_verdine_4",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/bioluminescent_verdine_5",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/bioluminescent_verdine_6",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/bioluminescent_verdine_7",
+        "weight": 2
+      },
+      {
+        "model": "saxum:block/lit/bioluminescent_verdine_8",
+        "weight": 2
+      }
+    ]
+  }
+}

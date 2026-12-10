@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:polished_bitumite",
+  "result": {
+    "count": 4,
+    "id": "saxum:bitumite_hex_column"
+  }
+}

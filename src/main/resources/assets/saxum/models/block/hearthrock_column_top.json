@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "saxum:block/decor/hearthrock_column_top",
+    "end": "saxum:block/decor/hearthrock_column_end"
+  }
+}

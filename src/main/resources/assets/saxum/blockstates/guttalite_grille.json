@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/guttalite_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/guttalite_grille",
+      "y": 90
+    }
+  }
+}

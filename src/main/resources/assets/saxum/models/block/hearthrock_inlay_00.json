@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "saxum:block/decor/hearthrock_inlay_00",
+    "side": "saxum:block/polished_hearthrock",
+    "bottom": "saxum:block/polished_hearthrock"
+  }
+}

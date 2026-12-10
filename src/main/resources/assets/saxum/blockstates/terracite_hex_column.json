@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "height=1": {
+      "model": "saxum:block/terracite_hex_column_1"
+    },
+    "height=2": {
+      "model": "saxum:block/terracite_hex_column_2"
+    },
+    "height=3": {
+      "model": "saxum:block/terracite_hex_column_3"
+    },
+    "height=4": {
+      "model": "saxum:block/terracite_hex_column_4"
+    }
+  }
+}

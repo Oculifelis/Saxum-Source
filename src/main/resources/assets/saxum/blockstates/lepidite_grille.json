@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/lepidite_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/lepidite_grille",
+      "y": 90
+    }
+  }
+}

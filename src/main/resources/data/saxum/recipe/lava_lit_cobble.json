@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "saxum:hearthrock_cobble",
+    "minecraft:magma_cream"
+  ],
+  "result": {
+    "count": 1,
+    "id": "saxum:lava_lit_cobble"
+  }
+}

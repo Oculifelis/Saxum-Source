@@ -1,0 +1,38 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/lit/lava_lit_cobble_1",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/lava_lit_cobble_2",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/lava_lit_cobble_3",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/lava_lit_cobble_4",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/lava_lit_cobble_5",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/lava_lit_cobble_6",
+        "weight": 3
+      },
+      {
+        "model": "saxum:block/lit/lava_lit_cobble_7",
+        "weight": 2
+      },
+      {
+        "model": "saxum:block/lit/lava_lit_cobble_8",
+        "weight": 2
+      }
+    ]
+  }
+}

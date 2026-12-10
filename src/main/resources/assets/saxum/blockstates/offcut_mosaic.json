@@ -1,0 +1,31 @@
+{
+  "variants": {
+    "px=0,pz=0": {
+      "model": "saxum:block/ideas3/offcut_mosaic_00"
+    },
+    "px=0,pz=1": {
+      "model": "saxum:block/ideas3/offcut_mosaic_01"
+    },
+    "px=0,pz=2": {
+      "model": "saxum:block/ideas3/offcut_mosaic_00"
+    },
+    "px=1,pz=0": {
+      "model": "saxum:block/ideas3/offcut_mosaic_10"
+    },
+    "px=1,pz=1": {
+      "model": "saxum:block/ideas3/offcut_mosaic_11"
+    },
+    "px=1,pz=2": {
+      "model": "saxum:block/ideas3/offcut_mosaic_10"
+    },
+    "px=2,pz=0": {
+      "model": "saxum:block/ideas3/offcut_mosaic_00"
+    },
+    "px=2,pz=1": {
+      "model": "saxum:block/ideas3/offcut_mosaic_01"
+    },
+    "px=2,pz=2": {
+      "model": "saxum:block/ideas3/offcut_mosaic_00"
+    }
+  }
+}

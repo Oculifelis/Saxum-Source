@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/vittalite_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/vittalite_grille",
+      "y": 90
+    }
+  }
+}

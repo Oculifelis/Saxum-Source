@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:polished_hearthrock",
+  "result": {
+    "count": 4,
+    "id": "saxum:hearthrock_hex_column"
+  }
+}

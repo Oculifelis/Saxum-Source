@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "saxum:block/decor/strata_trim",
+    "end": "saxum:block/polished_terracite"
+  }
+}

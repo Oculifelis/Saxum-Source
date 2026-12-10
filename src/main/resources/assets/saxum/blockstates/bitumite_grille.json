@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/bitumite_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/bitumite_grille",
+      "y": 90
+    }
+  }
+}

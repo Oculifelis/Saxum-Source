@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:ashveil",
+  "result": {
+    "count": 4,
+    "id": "saxum:ashveil_hex_column"
+  }
+}

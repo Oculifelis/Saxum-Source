@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "saxum:block/decor/large_verdine_bricks_s10",
+    "south": "saxum:block/decor/large_verdine_bricks_s10",
+    "east": "saxum:block/decor/large_verdine_bricks_s00",
+    "west": "saxum:block/decor/large_verdine_bricks_s20",
+    "up": "saxum:block/decor/large_verdine_bricks_t12",
+    "down": "saxum:block/decor/large_verdine_bricks_t10",
+    "particle": "saxum:block/decor/large_verdine_bricks_s00"
+  }
+}

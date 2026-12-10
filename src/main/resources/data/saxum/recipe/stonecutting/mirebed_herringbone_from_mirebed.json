@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:mirebed",
+  "result": {
+    "count": 1,
+    "id": "saxum:mirebed_herringbone"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:polished_natalite",
+  "result": {
+    "count": 4,
+    "id": "saxum:natalite_hex_column"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:shinite",
+  "result": {
+    "count": 1,
+    "id": "saxum:shinite_flared_column"
+  }
+}

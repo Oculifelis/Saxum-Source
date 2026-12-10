@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "saxum:block/decor/large_sablite_bricks_s11",
+    "south": "saxum:block/decor/large_sablite_bricks_s11",
+    "east": "saxum:block/decor/large_sablite_bricks_s11",
+    "west": "saxum:block/decor/large_sablite_bricks_s11",
+    "up": "saxum:block/decor/large_sablite_bricks_t11",
+    "down": "saxum:block/decor/large_sablite_bricks_t11",
+    "particle": "saxum:block/decor/large_sablite_bricks_s00"
+  }
+}

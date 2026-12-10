@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "saxum:block/decor/large_mirebed_bricks_s11",
+    "south": "saxum:block/decor/large_mirebed_bricks_s11",
+    "east": "saxum:block/decor/large_mirebed_bricks_s01",
+    "west": "saxum:block/decor/large_mirebed_bricks_s21",
+    "up": "saxum:block/decor/large_mirebed_bricks_t12",
+    "down": "saxum:block/decor/large_mirebed_bricks_t10",
+    "particle": "saxum:block/decor/large_mirebed_bricks_s00"
+  }
+}

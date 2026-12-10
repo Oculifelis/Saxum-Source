@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "saxum:block/decor/ashveil_column_top",
+    "end": "saxum:block/decor/ashveil_column_end"
+  }
+}

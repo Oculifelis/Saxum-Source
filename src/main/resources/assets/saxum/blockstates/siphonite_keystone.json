@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "saxum:block/siphonite_keystone"
+    },
+    "facing=east": {
+      "model": "saxum:block/siphonite_keystone",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "saxum:block/siphonite_keystone",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "saxum:block/siphonite_keystone",
+      "y": 270
+    }
+  }
+}

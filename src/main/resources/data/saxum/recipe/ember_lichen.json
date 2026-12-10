@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:glow_lichen",
+    "saxum:hearthrock"
+  ],
+  "result": {
+    "count": 1,
+    "id": "saxum:ember_lichen"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/froth_stone_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/froth_stone_grille",
+      "y": 90
+    }
+  }
+}

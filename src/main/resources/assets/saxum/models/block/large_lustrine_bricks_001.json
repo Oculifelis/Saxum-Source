@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "saxum:block/decor/large_lustrine_bricks_s21",
+    "south": "saxum:block/decor/large_lustrine_bricks_s01",
+    "east": "saxum:block/decor/large_lustrine_bricks_s11",
+    "west": "saxum:block/decor/large_lustrine_bricks_s11",
+    "up": "saxum:block/decor/large_lustrine_bricks_t01",
+    "down": "saxum:block/decor/large_lustrine_bricks_t01",
+    "particle": "saxum:block/decor/large_lustrine_bricks_s00"
+  }
+}

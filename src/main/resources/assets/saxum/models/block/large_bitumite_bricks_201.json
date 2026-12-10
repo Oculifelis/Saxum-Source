@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "saxum:block/decor/large_bitumite_bricks_s01",
+    "south": "saxum:block/decor/large_bitumite_bricks_s21",
+    "east": "saxum:block/decor/large_bitumite_bricks_s11",
+    "west": "saxum:block/decor/large_bitumite_bricks_s11",
+    "up": "saxum:block/decor/large_bitumite_bricks_t21",
+    "down": "saxum:block/decor/large_bitumite_bricks_t21",
+    "particle": "saxum:block/decor/large_bitumite_bricks_s00"
+  }
+}

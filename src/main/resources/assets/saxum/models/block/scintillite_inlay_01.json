@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "saxum:block/decor/scintillite_inlay_01",
+    "side": "saxum:block/polished_scintillite",
+    "bottom": "saxum:block/polished_scintillite"
+  }
+}
