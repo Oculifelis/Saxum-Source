@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "giant_crystals"
+    }
+  ],
+  "type": "saxum:crystal_spear",
+  "config": {
+    "crystal": {
+      "Name": "saxum:olivine_crystal"
+    },
+    "point": {
+      "Name": "saxum:olivine_crystal_point",
+      "Properties": {
+        "facing": "up",
+        "waterlogged": "false"
+      }
+    },
+    "length": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 4,
+      "max_inclusive": 11
+    },
+    "tries": 24,
+    "max_tilt": 0.6,
+    "min_y": -40,
+    "max_y": 20
+  }
+}

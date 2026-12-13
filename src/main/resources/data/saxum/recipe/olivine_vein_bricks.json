@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "gem_lighting"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "saxum:olivine_veined_crystal"
+  },
+  "result": {
+    "count": 4,
+    "id": "saxum:olivine_vein_bricks"
+  }
+}

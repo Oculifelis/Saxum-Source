@@ -1,5 +1,8 @@
 package com.oculifelis.saxum.registry;
 
+import net.minecraft.world.level.block.IronBarsBlock;
+import com.oculifelis.saxum.block.ConnectedGlassBlock;
+import com.oculifelis.saxum.block.CrystalLanternBlock;
 import com.oculifelis.saxum.Saxum;
 import com.oculifelis.saxum.SaxumConfig;
 import com.oculifelis.saxum.SaxumConfig.Group;
@@ -81,7 +84,8 @@ public final class SaxumBlocks {
             new Rock("natalite", 3.0F, 9.0F, MapColor.COLOR_BLACK, 0, SoundType.DEEPSLATE, 0.6F, "north"),
             new Rock("bitumite", 1.0F, 3.0F, MapColor.COLOR_BLACK, 0, SoundType.TUFF, 0.6F, "pitch"),
             new Rock("lepidite", 1.6F, 5.0F, MapColor.COLOR_PINK, 0, SoundType.STONE, 0.6F, "glint"),
-            new Rock("sablite", 1.8F, 6.0F, MapColor.COLOR_BLACK, 0, SoundType.BASALT, 0.6F, "glint"));
+            new Rock("sablite", 1.8F, 6.0F, MapColor.COLOR_BLACK, 0, SoundType.BASALT, 0.6F, "glint"),
+            new Rock("fontalite", 1.2F, 5.0F, MapColor.TERRACOTTA_WHITE, 0, SoundType.CALCITE));
 
     /** Specials that ores show through, like the regular rocks. */
     public static final List<String> ORE_HOST_SPECIALS = List.of("siphonite");
@@ -338,6 +342,42 @@ public final class SaxumBlocks {
         }
         if (SaxumConfig.on(Group.CRYSTALS)) ROCK_BLOCKS.put("pyrite_block", BLOCKS.registerBlock("pyrite_block", Block::new, () -> crystalProps(MapColor.GOLD)));
         if (SaxumConfig.on(Group.CRYSTALS)) ROCK_BLOCKS.put("olivine_block", BLOCKS.registerBlock("olivine_block", Block::new, () -> crystalProps(MapColor.COLOR_LIGHT_GREEN)));
+        // Giant crystals (0.7.0): the crystal block cave spears are built of, the pointed tip on their end, and a gem inlay
+        // set in polished Fontalite. No gem item (saxum-tex-070): the blocks drop themselves.
+        if (SaxumConfig.on(Group.GIANT_CRYSTALS)) for (Object[] g : new Object[][] {
+                {"olivine", MapColor.COLOR_LIGHT_GREEN}, {"garnet", MapColor.COLOR_RED}, {"pyrite", MapColor.GOLD}}) {
+            String gem = (String) g[0];
+            MapColor color = (MapColor) g[1];
+            ROCK_BLOCKS.put(gem + "_crystal", BLOCKS.registerBlock(gem + "_crystal", Block::new,
+                    () -> crystalProps(color).lightLevel(st -> 2)));
+            ROCK_BLOCKS.put(gem + "_crystal_point", BLOCKS.registerBlock(gem + "_crystal_point",
+                    p -> new AmethystClusterBlock(12.0F, 2.0F, p), () -> clusterProps(color).lightLevel(st -> 5)));
+            ROCK_BLOCKS.put(gem + "_inlay", BLOCKS.registerBlock(gem + "_inlay", Block::new, () -> BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.TERRACOTTA_WHITE).requiresCorrectToolForDrops().strength(1.2F, 5.0F)
+                    .sound(SoundType.CALCITE).instrument(NoteBlockInstrument.BASEDRUM)));
+        }
+        // Gem lighting (0.7.0, saxum-tex-070c/d/e): crystal lantern, pillar lamp, window lamp, veined crystal, vein bricks,
+        // connected stained glass and its pane, per gem including amethyst.
+        if (SaxumConfig.on(Group.GEM_LIGHTING)) for (Object[] g : new Object[][] {{"olivine", MapColor.COLOR_LIGHT_GREEN},
+                {"garnet", MapColor.COLOR_RED}, {"pyrite", MapColor.GOLD}, {"amethyst", MapColor.COLOR_PURPLE}}) {
+            String gem = (String) g[0];
+            MapColor color = (MapColor) g[1];
+            ROCK_BLOCKS.put(gem + "_lantern", BLOCKS.registerBlock(gem + "_lantern", CrystalLanternBlock::new,
+                    () -> BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_WHITE).forceSolidOn().strength(3.5F)
+                            .sound(SoundType.LANTERN).lightLevel(st -> 15).noOcclusion().pushReaction(PushReaction.DESTROY)));
+            ROCK_BLOCKS.put(gem + "_pillar_lamp", BLOCKS.registerBlock(gem + "_pillar_lamp", RotatedPillarBlock::new,
+                    () -> lampProps(color, 15)));
+            ROCK_BLOCKS.put(gem + "_window_lamp", BLOCKS.registerBlock(gem + "_window_lamp", Block::new,
+                    () -> lampProps(color, 13)));
+            ROCK_BLOCKS.put(gem + "_veined_crystal", BLOCKS.registerBlock(gem + "_veined_crystal", Block::new,
+                    () -> crystalProps(color).lightLevel(st -> 11)));
+            ROCK_BLOCKS.put(gem + "_vein_bricks", BLOCKS.registerBlock(gem + "_vein_bricks", Block::new,
+                    () -> crystalProps(color).lightLevel(st -> 9)));
+            ROCK_BLOCKS.put(gem + "_stained_glass", BLOCKS.registerBlock(gem + "_stained_glass", ConnectedGlassBlock::new,
+                    () -> glassProps(color)));
+            ROCK_BLOCKS.put(gem + "_stained_glass_pane", BLOCKS.registerBlock(gem + "_stained_glass_pane", IronBarsBlock::new,
+                    () -> glassProps(color)));
+        }
         ROCK_BLOCKS.put("pitchblende", BLOCKS.registerBlock("pitchblende", Block::new, () -> BlockBehaviour.Properties.of()
                 .mapColor(MapColor.COLOR_BLACK).requiresCorrectToolForDrops().strength(4.0F, 6.0F).sound(SoundType.DEEPSLATE)
                 .instrument(NoteBlockInstrument.BASEDRUM)));
@@ -365,6 +405,18 @@ public final class SaxumBlocks {
     private static BlockBehaviour.Properties budProps(MapColor color, SoundType sound, int light) {
         return BlockBehaviour.Properties.of().mapColor(color).forceSolidOn().noOcclusion().strength(1.5F)
                 .sound(sound).lightLevel(s -> light).pushReaction(PushReaction.DESTROY);
+    }
+
+    private static BlockBehaviour.Properties glassProps(MapColor color) {
+        return BlockBehaviour.Properties.of().mapColor(color).strength(0.3F).sound(SoundType.GLASS).lightLevel(st -> 10)
+                .noOcclusion().instrument(NoteBlockInstrument.HAT).isValidSpawn((st, l, ps, t) -> false)
+                .isRedstoneConductor((st, l, ps) -> false).isSuffocating((st, l, ps) -> false)
+                .isViewBlocking((st, l, ps) -> false);
+    }
+
+    private static BlockBehaviour.Properties lampProps(MapColor color, int light) {
+        return BlockBehaviour.Properties.of().mapColor(color).requiresCorrectToolForDrops().strength(1.5F, 6.0F)
+                .sound(SoundType.CALCITE).lightLevel(st -> light).instrument(NoteBlockInstrument.BASEDRUM);
     }
 
     private static BlockBehaviour.Properties crystalProps(MapColor color) {

@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "gem_lighting"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "giant_crystals"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GGG",
+    "GPG",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "P": "saxum:garnet_crystal_point"
+  },
+  "result": {
+    "count": 8,
+    "id": "saxum:garnet_stained_glass"
+  }
+}

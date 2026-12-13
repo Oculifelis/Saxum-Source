@@ -150,7 +150,7 @@ public final class SaxumGameTests {
     }
 
     private static void tablesLoaded(GameTestHelper h) {
-        h.assertValueEqual(SaxumData.rocks().size(), 18, "rocks");
+        h.assertValueEqual(SaxumData.rocks().size(), 19, "rocks");
         h.assertValueEqual(SaxumData.provinces().size(), 8, "provinces");
         h.assertValueEqual(SaxumData.traits().size(), 12, "traits");
         h.assertValueEqual(SaxumData.fossilSets().size(), 5, "fossil sets");
@@ -557,7 +557,7 @@ public final class SaxumGameTests {
     }
 
     private static void findsPlace(GameTestHelper h) {
-        h.assertValueEqual(SaxumData.finds().size(), 18, "finds tables");
+        h.assertValueEqual(SaxumData.finds().size(), 19, "finds tables");
         h.assertTrue(SaxumData.findsFor(Saxum.id("guttalite")).isPresent(), "guttalite has finds");
         for (String r : SPECIALS) h.assertTrue(SaxumData.findsFor(Saxum.id(r)).isPresent(), r + " has finds");
         BlockPos rel = new BlockPos(4, 2, 4);
@@ -879,7 +879,7 @@ public final class SaxumGameTests {
                 n++;
             }
         }
-        h.assertTrue(n == 180, "decor count " + n);
+        h.assertTrue(n == 190, "decor count " + n);
         for (String id : List.of("strata_trim", "ember_hearthrock_vent", "lava_lit_cobble", "starfield_sablite",
                 "bioluminescent_verdine", "glinting_lepidite_bricks", "phosphor_pitchblende", "shimmering_shinite")) {
             Block b = block(id);

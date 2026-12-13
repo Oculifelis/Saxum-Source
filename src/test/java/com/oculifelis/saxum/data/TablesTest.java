@@ -36,7 +36,7 @@ class TablesTest {
     @Test
     void rocksParse() throws IOException {
         Map<String, RockDef> rocks = load("rocks", RockDef.CODEC);
-        assertEquals(18, rocks.size());
+        assertEquals(19, rocks.size());
         for (Map.Entry<String, RockDef> e : rocks.entrySet()) {
             assertEquals("saxum:" + e.getKey(), e.getValue().blocks().get(0).toString(), "raw rock comes first");
             assertTrue(e.getValue().sample().isPresent());

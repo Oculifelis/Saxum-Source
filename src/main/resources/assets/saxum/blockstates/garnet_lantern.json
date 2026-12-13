@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "saxum:block/garnet_lantern"
+    },
+    "hanging=true": {
+      "model": "saxum:block/garnet_lantern_hanging"
+    }
+  }
+}

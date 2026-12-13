@@ -89,6 +89,11 @@
     "saxum:sablite_cobble_stairs",
     "saxum:mossy_sablite_cobble_stairs",
     "saxum:polished_sablite_stairs",
-    "saxum:sablite_brick_stairs"
+    "saxum:sablite_brick_stairs",
+    "saxum:fontalite_stairs",
+    "saxum:fontalite_cobble_stairs",
+    "saxum:mossy_fontalite_cobble_stairs",
+    "saxum:polished_fontalite_stairs",
+    "saxum:fontalite_brick_stairs"
   ]
 }

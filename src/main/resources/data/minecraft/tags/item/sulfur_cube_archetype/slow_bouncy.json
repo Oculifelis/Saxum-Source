@@ -146,6 +146,16 @@
     "saxum:mossy_sablite_bricks",
     "saxum:sablite_tiles",
     "saxum:chiseled_sablite",
-    "saxum:sablite_pillar"
+    "saxum:sablite_pillar",
+    "saxum:fontalite",
+    "saxum:fontalite_cobble",
+    "saxum:mossy_fontalite_cobble",
+    "saxum:polished_fontalite",
+    "saxum:fontalite_bricks",
+    "saxum:cracked_fontalite_bricks",
+    "saxum:mossy_fontalite_bricks",
+    "saxum:fontalite_tiles",
+    "saxum:chiseled_fontalite",
+    "saxum:fontalite_pillar"
   ]
 }

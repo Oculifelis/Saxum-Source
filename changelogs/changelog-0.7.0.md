@@ -1,0 +1,8 @@
+- Added Fontalite, a pale spring rock with a full set of building blocks
+- Added spring towers of Fontalite in the Green Scar
+- Added lava tubes of Hearthrock in the Deep Root
+- Added giant olivine, garnet and pyrite crystals in caves, with crystal points and gem inlays
+- Added crystal lanterns that stand or hang, in olivine, garnet, pyrite and amethyst
+- Added pillar lamps, window lamps, veined crystal and vein bricks in each gem
+- Added stained glass and panes in each gem that join into one window when placed together
+- Added a config switch for the gem lighting blocks

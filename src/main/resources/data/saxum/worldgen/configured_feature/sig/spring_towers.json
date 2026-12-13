@@ -1,0 +1,46 @@
+{
+  "type": "saxum:landform",
+  "config": {
+    "shape": "tower",
+    "block": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "saxum:fontalite"
+          },
+          "weight": 5
+        },
+        {
+          "data": {
+            "Name": "saxum:fontalite_cobble"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 6
+    },
+    "accent_chance": 0.3,
+    "depth": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 6,
+      "max_inclusive": 12
+    },
+    "accent": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:mossy_fontalite_cobble"
+      }
+    },
+    "fill": {
+      "Name": "minecraft:water",
+      "Properties": {
+        "level": "0"
+      }
+    }
+  }
+}

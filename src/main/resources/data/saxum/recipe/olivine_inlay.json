@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "giant_crystals"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " F ",
+    "FPF",
+    " F "
+  ],
+  "key": {
+    "F": "saxum:polished_fontalite",
+    "P": "saxum:olivine_crystal_point"
+  },
+  "result": {
+    "count": 4,
+    "id": "saxum:olivine_inlay"
+  }
+}

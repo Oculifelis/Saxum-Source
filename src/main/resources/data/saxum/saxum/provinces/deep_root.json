@@ -28,7 +28,8 @@
     "saxum:extra/deep_vents",
     "saxum:extra/deep_root_geode",
     "saxum:sig/hearth_columns",
-    "saxum:sig/lustrine_curtains"
+    "saxum:sig/lustrine_curtains",
+    "saxum:sig/lava_tubes"
   ],
   "boulder_chance": 0.08,
   "boulder_block": "saxum:hearthrock"

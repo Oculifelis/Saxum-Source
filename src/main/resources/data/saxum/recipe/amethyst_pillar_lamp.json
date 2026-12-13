@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "gem_lighting"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "F",
+    "C",
+    "F"
+  ],
+  "key": {
+    "F": "saxum:polished_fontalite",
+    "C": "minecraft:amethyst_block"
+  },
+  "result": {
+    "count": 2,
+    "id": "saxum:amethyst_pillar_lamp"
+  }
+}

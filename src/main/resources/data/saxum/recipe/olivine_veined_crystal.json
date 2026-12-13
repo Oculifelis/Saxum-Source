@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "gem_lighting"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "giant_crystals"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "saxum:olivine_crystal",
+    "minecraft:glowstone_dust"
+  ],
+  "result": {
+    "count": 1,
+    "id": "saxum:olivine_veined_crystal"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "gem_lighting"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GGG",
+    "GPG",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "P": "minecraft:amethyst_shard"
+  },
+  "result": {
+    "count": 8,
+    "id": "saxum:amethyst_stained_glass"
+  }
+}

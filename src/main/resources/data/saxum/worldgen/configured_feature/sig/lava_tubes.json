@@ -1,0 +1,56 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "crystals"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "dripstone"
+    }
+  ],
+  "type": "saxum:lava_tube",
+  "config": {
+    "host": {
+      "Name": "saxum:hearthrock"
+    },
+    "drip_down": {
+      "Name": "saxum:hearthrock_pointed_dripstone",
+      "Properties": {
+        "thickness": "tip",
+        "vertical_direction": "down",
+        "waterlogged": "false"
+      }
+    },
+    "drip_up": {
+      "Name": "saxum:hearthrock_pointed_dripstone",
+      "Properties": {
+        "thickness": "tip",
+        "vertical_direction": "up",
+        "waterlogged": "false"
+      }
+    },
+    "nodule": {
+      "Name": "saxum:olivine_block"
+    },
+    "half_length": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 12,
+      "max_inclusive": 22
+    },
+    "width": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 3
+    },
+    "height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 5
+    },
+    "drip_chance": 0.15,
+    "nodule_chance": 0.03,
+    "lava_chance": 0.5,
+    "skylight_depth": 24
+  }
+}

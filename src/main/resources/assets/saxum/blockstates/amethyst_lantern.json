@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "saxum:block/amethyst_lantern"
+    },
+    "hanging=true": {
+      "model": "saxum:block/amethyst_lantern_hanging"
+    }
+  }
+}

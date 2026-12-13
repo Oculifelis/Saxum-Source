@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "gem_lighting"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "FP",
+    "PF"
+  ],
+  "key": {
+    "F": "saxum:polished_fontalite",
+    "P": "minecraft:amethyst_shard"
+  },
+  "result": {
+    "count": 2,
+    "id": "saxum:amethyst_window_lamp"
+  }
+}

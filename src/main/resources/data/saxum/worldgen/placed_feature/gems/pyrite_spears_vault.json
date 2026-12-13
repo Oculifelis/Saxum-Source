@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "crystal_spears"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "giant_crystals"
+    }
+  ],
+  "feature": "saxum:gems/pyrite_spears",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 2
+    }
+  ]
+}

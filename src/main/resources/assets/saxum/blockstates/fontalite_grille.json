@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "saxum:block/fontalite_grille"
+    },
+    "axis=x": {
+      "model": "saxum:block/fontalite_grille",
+      "y": 90
+    }
+  }
+}

@@ -71,6 +71,10 @@ public final class SaxumRegistries {
             FEATURES.register("column_field", () -> new ColumnFieldFeature(ColumnFieldFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, LandformFeature> LANDFORM =
             FEATURES.register("landform", () -> new LandformFeature(LandformFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, com.oculifelis.saxum.world.LavaTubeFeature> LAVA_TUBE =
+            FEATURES.register("lava_tube", () -> new com.oculifelis.saxum.world.LavaTubeFeature(com.oculifelis.saxum.world.LavaTubeFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, com.oculifelis.saxum.world.CrystalSpearFeature> CRYSTAL_SPEAR =
+            FEATURES.register("crystal_spear", () -> new com.oculifelis.saxum.world.CrystalSpearFeature(com.oculifelis.saxum.world.CrystalSpearFeature.Config.CODEC));
     public static final DeferredHolder<MapCodec<? extends LootItemCondition>, MapCodec<TraitChanceCondition>> TRAIT_CHANCE =
             LOOT_CONDITIONS.register("trait_chance", () -> TraitChanceCondition.MAP_CODEC);
 

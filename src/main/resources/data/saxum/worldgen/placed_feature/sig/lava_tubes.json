@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "crystals"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "dripstone"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "landforms"
+    }
+  ],
+  "feature": "saxum:sig/lava_tubes",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 4
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": -48
+        },
+        "max_inclusive": {
+          "absolute": 4
+        }
+      }
+    }
+  ]
+}

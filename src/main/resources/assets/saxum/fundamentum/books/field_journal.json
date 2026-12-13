@@ -258,12 +258,25 @@
       ]
     },
     {
+      "id": "saxum:fontalite",
+      "category": "rocks",
+      "title": "Fontalite",
+      "subtitle": "Sedimentary",
+      "icon": "saxum:fontalite",
+      "order": 19,
+      "unlock": "saxum:rock/fontalite",
+      "facts": [
+        "A warm cream travertine laid down by mineral springs. It builds towers and crusts around the spring pools of the Green Scar.",
+        "Eight samples fill its page. A filled page lets a prospecting hammer chisel it."
+      ]
+    },
+    {
       "id": "saxum:province_old_seabed",
       "category": "provinces",
       "title": "Old Seabed",
       "subtitle": "Guttalite",
       "icon": "saxum:guttalite",
-      "order": 19,
+      "order": 20,
       "unlock": "saxum:province/old_seabed",
       "facts": [
         "The main rock here is Guttalite.",
@@ -276,7 +289,7 @@
       "title": "Folded Belt",
       "subtitle": "Schizolith",
       "icon": "saxum:schizolith",
-      "order": 20,
+      "order": 21,
       "unlock": "saxum:province/folded_belt",
       "facts": [
         "The main rock here is Schizolith.",
@@ -289,7 +302,7 @@
       "title": "Marble Hollow",
       "subtitle": "Lustrine",
       "icon": "saxum:lustrine",
-      "order": 21,
+      "order": 22,
       "unlock": "saxum:province/marble_hollow",
       "facts": [
         "The main rock here is Lustrine.",
@@ -302,7 +315,7 @@
       "title": "Deep Root",
       "subtitle": "Hearthrock",
       "icon": "saxum:hearthrock",
-      "order": 22,
+      "order": 23,
       "unlock": "saxum:province/deep_root",
       "facts": [
         "The main rock here is Hearthrock.",
@@ -315,7 +328,7 @@
       "title": "Chalk Downs",
       "subtitle": "Cretite",
       "icon": "saxum:cretite",
-      "order": 23,
+      "order": 24,
       "unlock": "saxum:province/chalk_downs",
       "facts": [
         "The main rock here is Cretite.",
@@ -328,7 +341,7 @@
       "title": "Old Shield",
       "subtitle": "Vittalite",
       "icon": "saxum:vittalite",
-      "order": 24,
+      "order": 25,
       "unlock": "saxum:province/old_shield",
       "facts": [
         "The main rock here is Vittalite.",
@@ -341,7 +354,7 @@
       "title": "Green Scar",
       "subtitle": "Verdine",
       "icon": "saxum:verdine",
-      "order": 25,
+      "order": 26,
       "unlock": "saxum:province/green_scar",
       "facts": [
         "The main rock here is Verdine.",
@@ -354,7 +367,7 @@
       "title": "Ash Fields",
       "subtitle": "Ashveil",
       "icon": "saxum:ashveil",
-      "order": 26,
+      "order": 27,
       "unlock": "saxum:province/ash_fields",
       "facts": [
         "The main rock here is Ashveil.",
@@ -367,7 +380,7 @@
       "title": "Sea Floor",
       "subtitle": "Fossil Set",
       "icon": "saxum:ammonite_fossil",
-      "order": 27,
+      "order": 28,
       "facts": [
         "Pieces: Ammonite Fossil, Trilobite Fossil, Crinoid Fossil, Sea Urchin Fossil.",
         "Placing every piece within 4 blocks of the others completes the set once."
@@ -379,7 +392,7 @@
       "title": "Old Forest",
       "subtitle": "Fossil Set",
       "icon": "saxum:fern_fossil",
-      "order": 28,
+      "order": 29,
       "facts": [
         "Pieces: Fern Fossil, Amber Insect, Ginkgo Fossil.",
         "Placing every piece within 4 blocks of the others completes the set once."
@@ -391,7 +404,7 @@
       "title": "Great Beasts",
       "subtitle": "Fossil Set",
       "icon": "saxum:raptor_claw",
-      "order": 29,
+      "order": 30,
       "facts": [
         "Pieces: Raptor Claw, Mammoth Tusk, Dinosaur Egg Fossil.",
         "Placing every piece within 4 blocks of the others completes the set once."
@@ -403,7 +416,7 @@
       "title": "Ocean Hunters",
       "subtitle": "Fossil Set",
       "icon": "saxum:shark_tooth",
-      "order": 30,
+      "order": 31,
       "facts": [
         "Pieces: Shark Tooth, Fish Fossil, Belemnite Fossil.",
         "Placing every piece within 4 blocks of the others completes the set once."
@@ -415,7 +428,7 @@
       "title": "Deep Reef",
       "subtitle": "Fossil Set",
       "icon": "saxum:coral_fossil",
-      "order": 31,
+      "order": 32,
       "facts": [
         "Pieces: Coral Fossil, Nautilus Fossil, Sand Dollar Fossil.",
         "Placing every piece within 4 blocks of the others completes the set once."

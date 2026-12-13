@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "decor_sets"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:polished_fontalite",
+  "result": {
+    "count": 4,
+    "id": "saxum:fontalite_hex_column"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    "saxum:fontalite",
+    "saxum:fontalite_cobble",
+    "saxum:mossy_fontalite_cobble",
+    "saxum:polished_fontalite",
+    "saxum:fontalite_bricks",
+    "saxum:cracked_fontalite_bricks",
+    "saxum:mossy_fontalite_bricks",
+    "saxum:fontalite_tiles",
+    "saxum:chiseled_fontalite",
+    "saxum:fontalite_pillar",
+    "saxum:fontalite_stairs",
+    "saxum:fontalite_slab",
+    "saxum:fontalite_wall",
+    "saxum:fontalite_cobble_stairs",
+    "saxum:fontalite_cobble_slab",
+    "saxum:fontalite_cobble_wall",
+    "saxum:mossy_fontalite_cobble_stairs",
+    "saxum:mossy_fontalite_cobble_slab",
+    "saxum:mossy_fontalite_cobble_wall",
+    "saxum:polished_fontalite_stairs",
+    "saxum:polished_fontalite_slab",
+    "saxum:polished_fontalite_wall",
+    "saxum:fontalite_brick_stairs",
+    "saxum:fontalite_brick_slab",
+    "saxum:fontalite_brick_wall"
+  ],
+  "kind": "saxum.kind.sedimentary",
+  "traits": [],
+  "sample": "saxum:fontalite_sample"
+}

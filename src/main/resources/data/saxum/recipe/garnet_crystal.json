@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "giant_crystals"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "saxum:garnet_crystal_point"
+  },
+  "result": {
+    "count": 1,
+    "id": "saxum:garnet_crystal"
+  }
+}

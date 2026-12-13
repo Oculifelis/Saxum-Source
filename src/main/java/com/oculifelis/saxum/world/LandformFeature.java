@@ -26,14 +26,15 @@ import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvi
  * <li>pavement: bare limestone cut into clints by narrow grikes with moss and ferns in them;</li>
  * <li>scree: an apron of broken rock spilling down a slope;</li>
  * <li>cone: a stepped spring cone with a pool on top;</li>
- * <li>dome: an exfoliation dome peeling in curved sheets.</li>
+ * <li>dome: an exfoliation dome peeling in curved sheets;</li>
+ * <li>tower: a spring pool with knobbly travertine towers rising out of it and a crust round its rim.</li>
  * </ul>
  * {@code block} is the main rock, {@code accent} the second material (wall dressing, grike floor, loose slabs, cone
- * banding, dome sheets), {@code fill} the fluid or plant (sinkhole water, grike fern, cone pool).
+ * banding, dome sheets, tower crust), {@code fill} the fluid or plant (sinkhole water, grike fern, cone and tower pools).
  */
 public class LandformFeature extends Feature<LandformFeature.Config> {
     public enum Shape implements StringRepresentable {
-        SINKHOLE, PAVEMENT, SCREE, CONE, DOME;
+        SINKHOLE, PAVEMENT, SCREE, CONE, DOME, TOWER;
 
         public static final Codec<Shape> CODEC = StringRepresentable.fromEnum(Shape::values);
 
@@ -78,6 +79,7 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
             case SCREE -> scree(level, random, c, o.getX(), ground, o.getZ());
             case CONE -> cone(level, random, c, o.getX(), ground, o.getZ());
             case DOME -> dome(level, random, c, o.getX(), ground, o.getZ());
+            case TOWER -> tower(level, random, c, o.getX(), ground, o.getZ());
         };
     }
 
@@ -332,6 +334,75 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
             if (!blocked(level, m)) level.setBlock(m, c.fill().get(), 2);
             m.set(cx, ground + h, cz);
             if (!blocked(level, m) && level.getBlockState(m).canBeReplaced()) level.setBlock(m, AIR, 2);
+        }
+        return true;
+    }
+
+    // ---------------------------------------------------------------- spring towers
+    private static boolean tower(WorldGenLevel level, RandomSource random, Config c, int cx, int ground, int cz) {
+        int r = c.radius().sample(random);
+        for (Direction d : Direction.Plane.HORIZONTAL) {
+            if (Math.abs(groundAt(level, cx + d.getStepX() * (r + 1), cz + d.getStepZ() * (r + 1)) - ground) > 2) return false;
+        }
+        float p1 = random.nextFloat() * Mth.TWO_PI, p2 = random.nextFloat() * Mth.TWO_PI;
+        int surface = ground - 1;           // water level, one below the old ground
+        int floor = surface - 1 - random.nextInt(2);
+        BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();
+        int ri = r + 2;
+        // Basin: rock floor, water, a raised crust round the edge.
+        for (int dx = -ri; dx <= ri; dx++) {
+            for (int dz = -ri; dz <= ri; dz++) {
+                float d = Mth.sqrt(dx * dx + dz * dz);
+                float edge = rim(r, (float) Mth.atan2(dz, dx), p1, p2);
+                if (d > edge + 1.3F) continue;
+                int x = cx + dx, z = cz + dz;
+                boolean lip = d > edge;
+                int bottom = lip ? surface - 2 : floor - 1;
+                int top = lip ? surface + (d < edge + 0.7F && random.nextFloat() < 0.6F ? 1 : 0) : surface;
+                for (int y = bottom; y <= ground + 2; y++) {
+                    m.set(x, y, z);
+                    if (blocked(level, m)) continue;
+                    BlockState here = level.getBlockState(m);
+                    if (y > top) {
+                        if (here.canBeReplaced() && !here.isAir() && here.getFluidState().isEmpty()) level.setBlock(m, AIR, 2);
+                        continue;
+                    }
+                    if (lip || y < floor) {
+                        if (lip && y < groundAt(level, x, z) - 1 && !here.isAir()) continue;   // keep buried ground as it is
+                        boolean crust = c.accent().isPresent() && (y >= surface) && random.nextFloat() < c.accentChance();
+                        level.setBlock(m, crust ? c.accent().get().getState(level, random, m) : c.block().getState(level, random, m), 2);
+                    } else if (y == floor && random.nextFloat() < 0.5F) {
+                        level.setBlock(m, c.block().getState(level, random, m), 2);
+                    } else {
+                        level.setBlock(m, c.fill().orElse(AIR), 2);
+                    }
+                }
+            }
+        }
+        // Towers: knobbly columns that rise from the pool floor, the tallest near the middle.
+        int n = 2 + random.nextInt(4);
+        for (int t = 0; t < n; t++) {
+            float a = random.nextFloat() * Mth.TWO_PI;
+            float dist = t == 0 ? random.nextFloat() * 1.5F : 1.0F + random.nextFloat() * Math.max(1.0F, r - 2.0F);
+            int tx = cx + Math.round(Mth.cos(a) * dist), tz = cz + Math.round(Mth.sin(a) * dist);
+            int h = Math.max(2, Math.round(c.depth().sample(random) * (t == 0 ? 1.0F : 0.4F + random.nextFloat() * 0.5F)));
+            float base = (t == 0 ? 1.9F : 1.2F) + random.nextFloat() * 0.6F;
+            for (int y = floor - 1; y <= surface + h; y++) {
+                float f = (float) (y - floor) / (surface + h - floor);
+                float rr = Math.max(0.5F, base * (1.0F - 0.55F * f) + 0.35F * Mth.sin(y * 1.3F + a * 3));
+                int rc = (int) Math.ceil(rr);
+                for (int dx = -rc; dx <= rc; dx++) {
+                    for (int dz = -rc; dz <= rc; dz++) {
+                        if (dx * dx + dz * dz > rr * rr + 0.3F) continue;
+                        m.set(tx + dx, y, tz + dz);
+                        if (blocked(level, m)) continue;
+                        BlockState here = level.getBlockState(m);
+                        if (!here.canBeReplaced() && here.getFluidState().isEmpty() && y > surface) continue;
+                        boolean crust = c.accent().isPresent() && y > surface && random.nextFloat() < c.accentChance() * 0.5F;
+                        level.setBlock(m, crust ? c.accent().get().getState(level, random, m) : c.block().getState(level, random, m), 2);
+                    }
+                }
+            }
         }
         return true;
     }

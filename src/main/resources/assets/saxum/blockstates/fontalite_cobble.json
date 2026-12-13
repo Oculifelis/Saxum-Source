@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/fontalite_cobble"
+      },
+      {
+        "model": "saxum:block/fontalite_cobble_1"
+      },
+      {
+        "model": "saxum:block/fontalite_cobble_2"
+      },
+      {
+        "model": "saxum:block/fontalite_cobble_3"
+      }
+    ]
+  }
+}

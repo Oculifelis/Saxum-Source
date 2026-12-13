@@ -9938,6 +9938,530 @@
         }
       ]
     },
+    "saxum:fontalite": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:fontalite_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:fontalite_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_cobble": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:fontalite_cobble_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:fontalite_cobble_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:fontalite_cobble_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_fontalite_cobble": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_fontalite_cobble_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_fontalite_cobble_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_fontalite_cobble_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_fontalite": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:polished_fontalite_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_fontalite_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:polished_fontalite_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_brick_stairs": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:fontalite_brick_slab": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:fontalite_brick_wall": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:cracked_fontalite_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:perditio",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:mossy_fontalite_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:herba",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:fontalite_tiles": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:chiseled_fontalite": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_pillar": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_sample": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:cognitio",
+          "amount": 1
+        }
+      ]
+    },
     "saxum:steam_vent": {
       "neoforge:conditions": [
         {
@@ -10813,366 +11337,6 @@
         {
           "aspect": "thaumaturge:victus",
           "amount": 1
-        }
-      ]
-    },
-    "saxum:small_olivine_bud": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:medium_olivine_bud": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 2
-        },
-        {
-          "aspect": "thaumaturge:victus",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:large_olivine_bud": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 3
-        },
-        {
-          "aspect": "thaumaturge:victus",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:budding_olivine": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 2
-        },
-        {
-          "aspect": "thaumaturge:victus",
-          "amount": 1
-        },
-        {
-          "aspect": "thaumaturge:terra",
-          "amount": 2
-        }
-      ]
-    },
-    "saxum:small_calcite_bud": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:medium_calcite_bud": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 2
-        },
-        {
-          "aspect": "thaumaturge:terra",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:large_calcite_bud": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 3
-        },
-        {
-          "aspect": "thaumaturge:terra",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:budding_calcite": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 2
-        },
-        {
-          "aspect": "thaumaturge:terra",
-          "amount": 1
-        },
-        {
-          "aspect": "thaumaturge:victus",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:small_quartz_bud": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:medium_quartz_bud": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 2
-        },
-        {
-          "aspect": "thaumaturge:ordo",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:large_quartz_bud": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 3
-        },
-        {
-          "aspect": "thaumaturge:ordo",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:budding_quartz": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 3
-        },
-        {
-          "aspect": "thaumaturge:ordo",
-          "amount": 1
-        },
-        {
-          "aspect": "thaumaturge:victus",
-          "amount": 1
-        },
-        {
-          "aspect": "thaumaturge:terra",
-          "amount": 2
-        }
-      ]
-    },
-    "saxum:small_pyrite_bud": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:medium_pyrite_bud": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 2
-        },
-        {
-          "aspect": "thaumaturge:metallum",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:large_pyrite_bud": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 3
-        },
-        {
-          "aspect": "thaumaturge:metallum",
-          "amount": 1
-        }
-      ]
-    },
-    "saxum:budding_pyrite": {
-      "neoforge:conditions": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "thaumaturge"
-        },
-        {
-          "type": "saxum:enabled",
-          "group": "crystals"
-        }
-      ],
-      "value": [
-        {
-          "aspect": "thaumaturge:vitreus",
-          "amount": 2
-        },
-        {
-          "aspect": "thaumaturge:metallum",
-          "amount": 1
-        },
-        {
-          "aspect": "thaumaturge:victus",
-          "amount": 1
-        },
-        {
-          "aspect": "thaumaturge:terra",
-          "amount": 2
         }
       ]
     },
@@ -15336,6 +15500,226 @@
         }
       ]
     },
+    "saxum:fontalite_column": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "decor_sets"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_flared_column": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "decor_sets"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_spire": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "decor_sets"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_hex_column": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "decor_sets"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_keystone": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "decor_sets"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:large_fontalite_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "decor_sets"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_herringbone": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "decor_sets"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_inlay": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "decor_sets"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_grille": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "decor_sets"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:fontalite_frieze": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "decor_sets"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 2
+        }
+      ]
+    },
     "saxum:strata_trim": {
       "neoforge:conditions": [
         {
@@ -16069,6 +16453,1124 @@
         {
           "aspect": "thaumaturge:vitreus",
           "amount": 1
+        }
+      ]
+    },
+    "saxum:olivine_crystal": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "giant_crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:olivine_crystal_point": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "giant_crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:olivine_inlay": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "giant_crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:garnet_crystal": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "giant_crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:garnet_crystal_point": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "giant_crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:garnet_inlay": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "giant_crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:pyrite_crystal": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "giant_crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:pyrite_crystal_point": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "giant_crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:pyrite_inlay": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "giant_crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:olivine_lantern": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:olivine_pillar_lamp": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:olivine_window_lamp": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:olivine_veined_crystal": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:olivine_vein_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:olivine_stained_glass": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:olivine_stained_glass_pane": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:garnet_lantern": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:garnet_pillar_lamp": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:garnet_window_lamp": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:garnet_veined_crystal": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:garnet_vein_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:garnet_stained_glass": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:garnet_stained_glass_pane": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:pyrite_lantern": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:pyrite_pillar_lamp": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:pyrite_window_lamp": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:pyrite_veined_crystal": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:pyrite_vein_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:pyrite_stained_glass": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:pyrite_stained_glass_pane": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:amethyst_lantern": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:amethyst_pillar_lamp": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:amethyst_window_lamp": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:amethyst_veined_crystal": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:amethyst_vein_bricks": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:amethyst_stained_glass": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:amethyst_stained_glass_pane": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:small_olivine_bud": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:medium_olivine_bud": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:large_olivine_bud": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:budding_olivine": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:small_calcite_bud": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:medium_calcite_bud": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:large_calcite_bud": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:budding_calcite": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:small_quartz_bud": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:medium_quartz_bud": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:large_quartz_bud": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:budding_quartz": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ordo",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
+        }
+      ]
+    },
+    "saxum:small_pyrite_bud": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:medium_pyrite_bud": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:large_pyrite_bud": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 1
+        }
+      ]
+    },
+    "saxum:budding_pyrite": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "crystals"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 2
         }
       ]
     }

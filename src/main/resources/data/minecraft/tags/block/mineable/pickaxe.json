@@ -180,6 +180,16 @@
     "saxum:sablite_tiles",
     "saxum:chiseled_sablite",
     "saxum:sablite_pillar",
+    "saxum:fontalite",
+    "saxum:fontalite_cobble",
+    "saxum:mossy_fontalite_cobble",
+    "saxum:polished_fontalite",
+    "saxum:fontalite_bricks",
+    "saxum:cracked_fontalite_bricks",
+    "saxum:mossy_fontalite_bricks",
+    "saxum:fontalite_tiles",
+    "saxum:chiseled_fontalite",
+    "saxum:fontalite_pillar",
     "saxum:guttalite_stairs",
     "saxum:guttalite_cobble_stairs",
     "saxum:mossy_guttalite_cobble_stairs",
@@ -270,6 +280,11 @@
     "saxum:mossy_sablite_cobble_stairs",
     "saxum:polished_sablite_stairs",
     "saxum:sablite_brick_stairs",
+    "saxum:fontalite_stairs",
+    "saxum:fontalite_cobble_stairs",
+    "saxum:mossy_fontalite_cobble_stairs",
+    "saxum:polished_fontalite_stairs",
+    "saxum:fontalite_brick_stairs",
     "saxum:guttalite_slab",
     "saxum:guttalite_cobble_slab",
     "saxum:mossy_guttalite_cobble_slab",
@@ -360,6 +375,11 @@
     "saxum:mossy_sablite_cobble_slab",
     "saxum:polished_sablite_slab",
     "saxum:sablite_brick_slab",
+    "saxum:fontalite_slab",
+    "saxum:fontalite_cobble_slab",
+    "saxum:mossy_fontalite_cobble_slab",
+    "saxum:polished_fontalite_slab",
+    "saxum:fontalite_brick_slab",
     "saxum:guttalite_wall",
     "saxum:guttalite_cobble_wall",
     "saxum:mossy_guttalite_cobble_wall",
@@ -450,6 +470,11 @@
     "saxum:mossy_sablite_cobble_wall",
     "saxum:polished_sablite_wall",
     "saxum:sablite_brick_wall",
+    "saxum:fontalite_wall",
+    "saxum:fontalite_cobble_wall",
+    "saxum:mossy_fontalite_cobble_wall",
+    "saxum:polished_fontalite_wall",
+    "saxum:fontalite_brick_wall",
     "saxum:guttalite_fossil",
     "saxum:steam_vent",
     {
@@ -478,6 +503,986 @@
     },
     "saxum:pitchblende",
     "saxum:uranium_glass",
+    {
+      "id": "saxum:guttalite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:guttalite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:guttalite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:guttalite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:guttalite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_guttalite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:guttalite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:guttalite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:guttalite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:guttalite_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:schizolith_column",
+      "required": false
+    },
+    {
+      "id": "saxum:schizolith_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:schizolith_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:schizolith_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:schizolith_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_schizolith_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:schizolith_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:schizolith_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:schizolith_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:schizolith_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:lustrine_column",
+      "required": false
+    },
+    {
+      "id": "saxum:lustrine_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:lustrine_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:lustrine_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:lustrine_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_lustrine_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:lustrine_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:lustrine_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:lustrine_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:lustrine_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:hearthrock_column",
+      "required": false
+    },
+    {
+      "id": "saxum:hearthrock_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:hearthrock_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:hearthrock_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:hearthrock_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_hearthrock_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:hearthrock_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:hearthrock_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:hearthrock_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:hearthrock_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:cretite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:cretite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:cretite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:cretite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:cretite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_cretite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:cretite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:cretite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:cretite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:cretite_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:mirebed_column",
+      "required": false
+    },
+    {
+      "id": "saxum:mirebed_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:mirebed_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:mirebed_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:mirebed_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_mirebed_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:mirebed_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:mirebed_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:mirebed_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:mirebed_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:scintillite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:scintillite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:scintillite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:scintillite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:scintillite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_scintillite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:scintillite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:scintillite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:scintillite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:scintillite_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:vittalite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:vittalite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:vittalite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:vittalite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:vittalite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_vittalite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:vittalite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:vittalite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:vittalite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:vittalite_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:shinite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:shinite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:shinite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:shinite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:shinite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_shinite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:shinite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:shinite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:shinite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:shinite_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:verdine_column",
+      "required": false
+    },
+    {
+      "id": "saxum:verdine_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:verdine_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:verdine_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:verdine_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_verdine_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:verdine_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:verdine_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:verdine_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:verdine_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:ashveil_column",
+      "required": false
+    },
+    {
+      "id": "saxum:ashveil_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:ashveil_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:ashveil_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:ashveil_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_ashveil_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:ashveil_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:ashveil_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:ashveil_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:ashveil_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:terracite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:terracite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:terracite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:terracite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:terracite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_terracite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:terracite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:terracite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:terracite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:terracite_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:siphonite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:siphonite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:siphonite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:siphonite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:siphonite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_siphonite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:siphonite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:siphonite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:siphonite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:siphonite_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:froth_stone_column",
+      "required": false
+    },
+    {
+      "id": "saxum:froth_stone_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:froth_stone_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:froth_stone_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:froth_stone_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_froth_stone_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:froth_stone_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:froth_stone_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:froth_stone_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:froth_stone_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:natalite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:natalite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:natalite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:natalite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:natalite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_natalite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:natalite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:natalite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:natalite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:natalite_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:bitumite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:bitumite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:bitumite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:bitumite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:bitumite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_bitumite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:bitumite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:bitumite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:bitumite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:bitumite_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:lepidite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:lepidite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:lepidite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:lepidite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:lepidite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_lepidite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:lepidite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:lepidite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:lepidite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:lepidite_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:sablite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:sablite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:sablite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:sablite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:sablite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_sablite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:sablite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:sablite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:sablite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:sablite_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_fontalite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_frieze",
+      "required": false
+    },
+    {
+      "id": "saxum:strata_trim",
+      "required": false
+    },
+    {
+      "id": "saxum:ember_hearthrock_vent",
+      "required": false
+    },
+    {
+      "id": "saxum:lava_lit_cobble",
+      "required": false
+    },
+    {
+      "id": "saxum:starfield_sablite",
+      "required": false
+    },
+    {
+      "id": "saxum:bioluminescent_verdine",
+      "required": false
+    },
+    {
+      "id": "saxum:glinting_lepidite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:phosphor_pitchblende",
+      "required": false
+    },
+    {
+      "id": "saxum:shimmering_shinite",
+      "required": false
+    },
+    {
+      "id": "saxum:offcut_mosaic",
+      "required": false
+    },
+    {
+      "id": "saxum:sun_mosaic",
+      "required": false
+    },
+    {
+      "id": "saxum:aurora_shinite",
+      "required": false
+    },
+    {
+      "id": "saxum:guttalite_pointed_dripstone",
+      "required": false
+    },
+    {
+      "id": "saxum:lustrine_pointed_dripstone",
+      "required": false
+    },
+    {
+      "id": "saxum:cretite_pointed_dripstone",
+      "required": false
+    },
+    {
+      "id": "saxum:terracite_pointed_dripstone",
+      "required": false
+    },
+    {
+      "id": "saxum:hearthrock_pointed_dripstone",
+      "required": false
+    },
+    {
+      "id": "saxum:ashveil_tafoni",
+      "required": false
+    },
+    {
+      "id": "saxum:guttalite_flowstone",
+      "required": false
+    },
+    {
+      "id": "saxum:lustrine_flowstone",
+      "required": false
+    },
+    {
+      "id": "saxum:smouldering_mirebed",
+      "required": false
+    },
+    {
+      "id": "saxum:lodestone_natalite",
+      "required": false
+    },
+    {
+      "id": "saxum:rusty_natalite",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_scintillite",
+      "required": false
+    },
+    {
+      "id": "saxum:rippled_shinite",
+      "required": false
+    },
+    {
+      "id": "saxum:staurolite_scintillite",
+      "required": false
+    },
+    {
+      "id": "saxum:pipe_ring_siphonite",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_crystal_point",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_crystal_point",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_crystal_point",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_lantern",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_pillar_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_window_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_veined_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_vein_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_lantern",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_pillar_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_window_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_veined_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_vein_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_lantern",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_pillar_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_window_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_veined_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_vein_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_lantern",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_pillar_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_window_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_veined_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_vein_bricks",
+      "required": false
+    },
     {
       "id": "saxum:budding_olivine",
       "required": false
@@ -1263,6 +2268,46 @@
       "required": false
     },
     {
+      "id": "saxum:fontalite_column",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_flared_column",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_spire",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_hex_column",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_keystone",
+      "required": false
+    },
+    {
+      "id": "saxum:large_fontalite_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_herringbone",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_grille",
+      "required": false
+    },
+    {
+      "id": "saxum:fontalite_frieze",
+      "required": false
+    },
+    {
       "id": "saxum:strata_trim",
       "required": false
     },
@@ -1364,6 +2409,122 @@
     },
     {
       "id": "saxum:pipe_ring_siphonite",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_crystal_point",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_crystal_point",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_crystal_point",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_inlay",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_lantern",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_pillar_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_window_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_veined_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_vein_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_lantern",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_pillar_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_window_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_veined_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_vein_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_lantern",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_pillar_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_window_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_veined_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_vein_bricks",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_lantern",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_pillar_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_window_lamp",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_veined_crystal",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_vein_bricks",
       "required": false
     }
   ]

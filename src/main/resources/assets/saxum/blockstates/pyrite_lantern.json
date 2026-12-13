@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "saxum:block/pyrite_lantern"
+    },
+    "hanging=true": {
+      "model": "saxum:block/pyrite_lantern_hanging"
+    }
+  }
+}

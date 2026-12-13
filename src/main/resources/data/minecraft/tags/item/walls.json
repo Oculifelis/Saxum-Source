@@ -89,6 +89,11 @@
     "saxum:sablite_cobble_wall",
     "saxum:mossy_sablite_cobble_wall",
     "saxum:polished_sablite_wall",
-    "saxum:sablite_brick_wall"
+    "saxum:sablite_brick_wall",
+    "saxum:fontalite_wall",
+    "saxum:fontalite_cobble_wall",
+    "saxum:mossy_fontalite_cobble_wall",
+    "saxum:polished_fontalite_wall",
+    "saxum:fontalite_brick_wall"
   ]
 }

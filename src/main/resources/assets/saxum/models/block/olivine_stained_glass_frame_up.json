@@ -1,0 +1,64 @@
+{
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "glass": "saxum:block/olivine_stained_glass",
+    "frame": "saxum:block/olivine_stained_glass_frame",
+    "particle": "saxum:block/olivine_stained_glass"
+  },
+  "elements": [
+    {
+      "from": [
+        -0.01,
+        14,
+        -0.01
+      ],
+      "to": [
+        16.01,
+        16,
+        16.01
+      ],
+      "faces": {
+        "north": {
+          "texture": "#frame",
+          "uv": [
+            4,
+            0,
+            12,
+            2
+          ],
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#frame",
+          "uv": [
+            4,
+            0,
+            12,
+            2
+          ],
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#frame",
+          "uv": [
+            4,
+            0,
+            12,
+            2
+          ],
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#frame",
+          "uv": [
+            4,
+            0,
+            12,
+            2
+          ],
+          "cullface": "west"
+        }
+      }
+    }
+  ]
+}

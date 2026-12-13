@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "gem_lighting"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "giant_crystals"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "pattern": [
+    "F",
+    "P",
+    "F"
+  ],
+  "key": {
+    "F": "saxum:polished_fontalite",
+    "P": "saxum:pyrite_crystal_point"
+  },
+  "result": {
+    "count": 1,
+    "id": "saxum:pyrite_lantern"
+  }
+}

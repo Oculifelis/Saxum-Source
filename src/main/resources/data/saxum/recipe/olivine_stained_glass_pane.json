@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "gem_lighting"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "saxum:olivine_stained_glass"
+  },
+  "result": {
+    "count": 16,
+    "id": "saxum:olivine_stained_glass_pane"
+  }
+}
