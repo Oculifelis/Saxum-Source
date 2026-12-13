@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "geodes"
+    }
+  ],
   "feature": "saxum:extra/old_seabed_geode",
   "placement": [
     {

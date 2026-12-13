@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "dripstone"
+    }
+  ],
   "feature": "saxum:cave/rock_dripstone",
   "placement": []
 }

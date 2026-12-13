@@ -28,7 +28,11 @@
     "saxum:extra/natalite_pockets",
     "saxum:extra/lepidite_pockets",
     "saxum:extra/gneiss_tor",
-    "saxum:extra/old_shield_geode"
+    "saxum:extra/old_shield_geode",
+    "saxum:sig/garnet_schist",
+    "saxum:sig/lodestone_outcrops",
+    "saxum:sig/gneiss_scree",
+    "saxum:sig/exfoliation_domes"
   ],
   "boulder_chance": 0.14,
   "boulder_block": "saxum:vittalite"

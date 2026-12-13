@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "motif_blocks"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:scintillite",
+  "result": {
+    "count": 1,
+    "id": "saxum:staurolite_scintillite"
+  }
+}

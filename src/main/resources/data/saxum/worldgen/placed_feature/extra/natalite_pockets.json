@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "outcrops"
+    }
+  ],
   "feature": "saxum:extra/natalite_pockets",
   "placement": [
     {

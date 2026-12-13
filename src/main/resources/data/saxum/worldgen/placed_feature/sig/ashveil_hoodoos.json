@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "signature_formations"
+    }
+  ],
+  "feature": "saxum:sig/ashveil_hoodoos",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 5
+    },
+    {
+      "type": "minecraft:in_square"
+    }
+  ]
+}

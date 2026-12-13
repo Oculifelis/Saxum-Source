@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "landforms"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "signature_faces"
+    }
+  ],
+  "feature": "saxum:sig/karst_sinkholes",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 14
+    },
+    {
+      "type": "minecraft:in_square"
+    }
+  ]
+}

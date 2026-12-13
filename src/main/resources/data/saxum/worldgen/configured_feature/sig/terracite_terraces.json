@@ -1,0 +1,21 @@
+{
+  "type": "saxum:pool",
+  "config": {
+    "rim": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:terracite"
+      }
+    },
+    "fill": {
+      "Name": "minecraft:water"
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 3
+    },
+    "steps": 3,
+    "cave": false
+  }
+}

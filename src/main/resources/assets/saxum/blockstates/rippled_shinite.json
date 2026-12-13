@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/sig/rippled_shinite"
+      },
+      {
+        "model": "saxum:block/sig/rippled_shinite_1"
+      },
+      {
+        "model": "saxum:block/sig/rippled_shinite_2"
+      }
+    ]
+  }
+}

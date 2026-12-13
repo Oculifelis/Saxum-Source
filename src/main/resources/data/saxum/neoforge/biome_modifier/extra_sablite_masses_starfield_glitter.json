@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "glowing_rocks"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "signature_formations"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": [
+    "saxum:sig/starfield_glitter"
+  ],
+  "step": "underground_decoration"
+}

@@ -17,6 +17,7 @@ public final class Saxum {
     public static final Logger LOG = LoggerFactory.getLogger("Saxum");
 
     public Saxum(IEventBus bus, ModContainer container) {
+        SaxumConfig.register(bus, container);
         SaxumRegistries.register(bus);
         bus.addListener((net.neoforged.neoforge.event.BlockEntityTypeAddBlocksEvent e) ->
                 e.modify(net.minecraft.world.level.block.entity.BlockEntityType.BRUSHABLE_BLOCK,

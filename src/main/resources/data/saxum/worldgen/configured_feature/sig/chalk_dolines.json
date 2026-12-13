@@ -1,0 +1,35 @@
+{
+  "type": "saxum:landform",
+  "config": {
+    "shape": "sinkhole",
+    "block": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:cretite"
+      }
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 4
+    },
+    "accent_chance": 0.2,
+    "depth": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 7,
+      "max_inclusive": 11
+    },
+    "accent": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:mossy_cretite_cobble"
+      }
+    },
+    "fill": {
+      "Name": "minecraft:water",
+      "Properties": {
+        "level": "0"
+      }
+    }
+  }
+}

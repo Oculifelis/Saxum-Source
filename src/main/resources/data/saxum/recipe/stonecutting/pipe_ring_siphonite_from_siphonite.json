@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "motif_blocks"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": "saxum:siphonite",
+  "result": {
+    "count": 1,
+    "id": "saxum:pipe_ring_siphonite"
+  }
+}

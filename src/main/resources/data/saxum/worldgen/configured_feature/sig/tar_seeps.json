@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "signature_faces"
+    }
+  ],
+  "type": "saxum:pool",
+  "config": {
+    "rim": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:bitumite"
+      }
+    },
+    "fill": {
+      "Name": "saxum:tar_seep"
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 3
+    },
+    "steps": 1,
+    "cave": false,
+    "extra": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:bone_block",
+        "Properties": {
+          "axis": "x"
+        }
+      }
+    },
+    "extra_chance": 0.15
+  }
+}

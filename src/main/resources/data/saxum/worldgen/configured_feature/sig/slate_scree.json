@@ -1,0 +1,39 @@
+{
+  "type": "saxum:landform",
+  "config": {
+    "shape": "scree",
+    "block": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "saxum:schizolith_cobble"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "saxum:schizolith"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 5
+    },
+    "accent_chance": 0.35,
+    "accent": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:schizolith_cobble_slab",
+        "Properties": {
+          "type": "bottom",
+          "waterlogged": "false"
+        }
+      }
+    }
+  }
+}

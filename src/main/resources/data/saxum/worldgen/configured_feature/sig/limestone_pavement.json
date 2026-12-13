@@ -1,0 +1,27 @@
+{
+  "type": "saxum:landform",
+  "config": {
+    "shape": "pavement",
+    "block": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:guttalite"
+      }
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 4,
+      "max_inclusive": 7
+    },
+    "accent_chance": 0.45,
+    "accent": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:moss_block"
+      }
+    },
+    "fill": {
+      "Name": "minecraft:fern"
+    }
+  }
+}

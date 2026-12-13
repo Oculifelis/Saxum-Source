@@ -1,0 +1,52 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "signature_faces"
+    }
+  ],
+  "type": "saxum:landform",
+  "config": {
+    "shape": "sinkhole",
+    "block": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:guttalite"
+      }
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 5
+    },
+    "accent_chance": 0.25,
+    "depth": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 10,
+      "max_inclusive": 16
+    },
+    "accent": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "saxum:mossy_guttalite_cobble"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "saxum:guttalite_flowstone"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "fill": {
+      "Name": "minecraft:water",
+      "Properties": {
+        "level": "0"
+      }
+    }
+  }
+}

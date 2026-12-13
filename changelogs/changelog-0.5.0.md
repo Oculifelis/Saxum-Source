@@ -1,0 +1,11 @@
+- Added capped hoodoo spires and honeycomb tafoni faces in the Ash Fields
+- Added pumice rafts on Ash Fields water and stepped hot spring terraces
+- Added tar seeps with bones, slow to wade through and dug with a shovel
+- Added smouldering seams in Mirebed
+- Added flowstone walls and rimstone pools in Guttalite caves
+- Added fields of six-sided Hearthrock columns in the Deep Root
+- Added white Lustrine flowstone curtains and fluted marble outcrops
+- Added glowing green slickensides on Verdine and rippled Shinite cave floors
+- Added rare garnet schist in Scintillite
+- Added lodestone outcrops with rust halos in the Old Shield
+- Added starfield glitter seams in Sablite

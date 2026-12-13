@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "boulders"
+    }
+  ],
   "type": "neoforge:add_features",
   "biomes": "#minecraft:is_overworld",
   "features": "saxum:boulders",

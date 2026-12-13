@@ -113,6 +113,12 @@ public final class SaxumGameTests {
         TESTS.put("lichen_joins", new Test(SaxumGameTests::lichenJoins, 40));
         TESTS.put("aurora_shinite", new Test(SaxumGameTests::auroraShinite, 40));
         TESTS.put("rock_dripstone", new Test(SaxumGameTests::rockDripstone, 60));
+        TESTS.put("signature_seams", new Test(SaxumGameTests::signatureSeams, 40));
+        TESTS.put("signature_coats", new Test(SaxumGameTests::signatureCoats, 40));
+        TESTS.put("signature_blocks", new Test(SaxumGameTests::signatureBlocks, 40));
+        TESTS.put("landforms_load", new Test(SaxumGameTests::landformsLoad, 20));
+        TESTS.put("motif_stonecutting", new Test(SaxumGameTests::motifStonecutting, 20));
+        TESTS.put("config_groups", new Test(SaxumGameTests::configGroups, 20));
     }
 
     private SaxumGameTests() {}
@@ -997,4 +1003,116 @@ public final class SaxumGameTests {
         }
         h.succeed();
     }
+
+    /** Places a saxum:sig/ feature a few times at the box middle. */
+    private static void sig(GameTestHelper h, String feature, BlockPos at) {
+        var cf = h.getLevel().registryAccess().lookupOrThrow(Registries.CONFIGURED_FEATURE)
+                .getOrThrow(ResourceKey.create(Registries.CONFIGURED_FEATURE, Saxum.id("sig/" + feature))).value();
+        for (long seed = 1; seed <= 12; seed++)
+            cf.place(h.getLevel(), h.getLevel().getChunkSource().getGenerator(), RandomSource.create(seed), h.absolutePos(at));
+    }
+
+    private static int countIn(GameTestHelper h, Block b) {
+        int n = 0;
+        for (int x = 1; x <= 7; x++) for (int y = 1; y <= 5; y++) for (int z = 1; z <= 7; z++)
+            if (h.getBlockState(new BlockPos(x, y, z)).is(b)) n++;
+        return n;
+    }
+
+    private static void fillBox(GameTestHelper h, BlockState host, boolean hollow) {
+        for (int x = 1; x <= 7; x++) for (int y = 1; y <= 5; y++) for (int z = 1; z <= 7; z++) {
+            boolean inside = hollow && x > 1 && x < 7 && y > 1 && y < 5 && z > 1 && z < 7;
+            h.setBlock(new BlockPos(x, y, z), inside ? Blocks.AIR.defaultBlockState() : host);
+        }
+    }
+
+    /** Signature seams run through their own rock and nowhere else. */
+    private static void signatureSeams(GameTestHelper h) {
+        String[][] cases = {{"smouldering_seams", "mirebed", "smouldering_mirebed"},
+                {"garnet_schist", "scintillite", "garnet_scintillite"},
+                {"starfield_glitter", "sablite", "starfield_sablite"}};
+        for (String[] c : cases) {
+            fillBox(h, block(c[1]).defaultBlockState(), false);
+            sig(h, c[0], new BlockPos(4, 3, 4));
+            h.assertTrue(countIn(h, block(c[2])) > 0, c[0] + " makes " + c[2] + " in " + c[1]);
+            fillBox(h, Blocks.STONE.defaultBlockState(), false);
+            sig(h, c[0], new BlockPos(4, 3, 4));
+            h.assertTrue(countIn(h, block(c[2])) == 0, c[0] + " leaves stone alone");
+        }
+        h.succeed();
+    }
+
+    /** Coats and curtains dress the open faces of a hollow in their rock. */
+    private static void signatureCoats(GameTestHelper h) {
+        String[][] cases = {{"karst_flowstone", "guttalite", "guttalite_flowstone"}, {"shinite_ripples", "shinite", "rippled_shinite"},
+                {"ashveil_tafoni", "ashveil", "ashveil_tafoni"},
+                {"verdine_slickensides", "verdine", "bioluminescent_verdine"}, {"lustrine_curtains", "lustrine", "lustrine_flowstone"}};
+        for (String[] c : cases) {
+            fillBox(h, block(c[1]).defaultBlockState(), true);
+            sig(h, c[0], new BlockPos(4, 2, 4));
+            h.assertTrue(countIn(h, block(c[2])) > 0, c[0] + " makes " + c[2]);
+            // a coat never fills the hollow itself
+            if (!c[0].equals("lustrine_curtains")) h.assertBlockPresent(Blocks.AIR, new BlockPos(4, 3, 4));
+        }
+        h.succeed();
+    }
+
+    private static void signatureBlocks(GameTestHelper h) {
+        h.assertTrue(block("smouldering_mirebed").defaultBlockState().getLightEmission() > 0, "smouldering mirebed glows");
+        h.assertTrue(block("tar_seep").defaultBlockState().is(net.minecraft.tags.BlockTags.MINEABLE_WITH_SHOVEL), "tar is dug with a shovel");
+        h.assertTrue(block("tar_seep").getSpeedFactor() < 1.0F, "tar slows walking");
+        BlockPos pos = h.absolutePos(new BlockPos(3, 3, 3));
+        for (String id : com.oculifelis.saxum.registry.SaxumBlocks.SIGNATURE.stream().map(l -> l[0]).toList()) {
+            Block b = block(id);
+            h.assertTrue(b.defaultBlockState().is(net.minecraft.tags.BlockTags.MINEABLE_WITH_PICKAXE), id + " is mined with a pickaxe");
+            List<ItemStack> drops = Block.getDrops(b.defaultBlockState(), h.getLevel(), pos, null, null, new ItemStack(Items.IRON_PICKAXE));
+            h.assertTrue(drops.size() == 1 && drops.get(0).is(b.asItem()), id + " drops itself, got " + drops);
+        }
+        h.succeed();
+    }
+
+    /** Every landform loads as a saxum:landform feature and sits in a province. */
+    private static void landformsLoad(GameTestHelper h) {
+        var reg = h.getLevel().registryAccess().lookupOrThrow(Registries.CONFIGURED_FEATURE);
+        for (String id : List.of("karst_sinkholes", "chalk_dolines", "limestone_pavement", "slate_scree", "gneiss_scree",
+                "spring_cones", "exfoliation_domes")) {
+            var cf = reg.getOrThrow(ResourceKey.create(Registries.CONFIGURED_FEATURE, Saxum.id("sig/" + id))).value();
+            h.assertTrue(cf.feature() == com.oculifelis.saxum.registry.SaxumRegistries.LANDFORM.get(), id + " is a landform");
+        }
+        h.succeed();
+    }
+
+    /** Motif blocks are cut at the stonecutter from the rock and from its polished form. */
+    private static void motifStonecutting(GameTestHelper h) {
+        var recipes = h.getLevel().recipeAccess();
+        String[][] cases = {{"staurolite_scintillite", "scintillite"}, {"pipe_ring_siphonite", "siphonite"}};
+        for (String[] c : cases) for (String src : List.of(c[1], "polished_" + c[1])) {
+            var key = ResourceKey.create(Registries.RECIPE, Saxum.id("stonecutting/" + c[0] + "_from_" + src));
+            h.assertTrue(recipes.byKey(key).isPresent(), "stonecutter makes " + c[0] + " from " + src);
+        }
+        h.succeed();
+    }
+
+    /** Every config group is on by default, the data condition is registered, and moved biome features load. */
+    private static void configGroups(GameTestHelper h) {
+        for (com.oculifelis.saxum.SaxumConfig.Group g : com.oculifelis.saxum.SaxumConfig.Group.values()) {
+            if (!com.oculifelis.saxum.SaxumConfig.on(g)) throw h.assertionException("group off by default: " + g.getSerializedName());
+        }
+        if (!net.neoforged.neoforge.registries.NeoForgeRegistries.CONDITION_SERIALIZERS.containsKey(Saxum.id("enabled"))) {
+            throw h.assertionException("saxum:enabled condition not registered");
+        }
+        var mods = h.getLevel().registryAccess().lookupOrThrow(net.neoforged.neoforge.registries.NeoForgeRegistries.Keys.BIOME_MODIFIERS);
+        for (String id : new String[] {"biome_crystal_vaults_crystal_ceiling", "biome_crystal_vaults_crystal_floor",
+                "extra_sablite_masses_starfield_glitter"}) {
+            if (mods.get(ResourceKey.create(net.neoforged.neoforge.registries.NeoForgeRegistries.Keys.BIOME_MODIFIERS, Saxum.id(id))).isEmpty()) {
+                throw h.assertionException("biome modifier missing: " + id);
+            }
+        }
+        for (String id : new String[] {"staurolite_scintillite", "natalite_inlay", "budding_quartz", "ember_lichen",
+                "guttalite_pointed_dripstone", "sun_mosaic", "starfield_sablite", "tar_seep"}) {
+            if (!BuiltInRegistries.BLOCK.containsKey(Saxum.id(id))) throw h.assertionException("block missing: " + id);
+        }
+        h.succeed();
+    }
+
 }

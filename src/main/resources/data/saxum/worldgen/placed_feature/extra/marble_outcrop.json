@@ -1,4 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "outcrops"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "signature_faces"
+    }
+  ],
   "feature": "saxum:extra/marble_outcrop",
   "placement": [
     {

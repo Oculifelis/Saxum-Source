@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/sig/rusty_natalite"
+      },
+      {
+        "model": "saxum:block/sig/rusty_natalite_1"
+      },
+      {
+        "model": "saxum:block/sig/rusty_natalite_2"
+      }
+    ]
+  }
+}

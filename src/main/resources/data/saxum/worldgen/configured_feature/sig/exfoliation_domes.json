@@ -1,0 +1,24 @@
+{
+  "type": "saxum:landform",
+  "config": {
+    "shape": "dome",
+    "block": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:vittalite"
+      }
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 4,
+      "max_inclusive": 7
+    },
+    "accent_chance": 0.7,
+    "accent": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:polished_vittalite"
+      }
+    }
+  }
+}

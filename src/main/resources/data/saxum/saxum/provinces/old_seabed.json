@@ -25,7 +25,11 @@
     "saxum:extra/coal",
     "saxum:extra/clay",
     "saxum:extra/fossil_cave",
-    "saxum:extra/old_seabed_geode"
+    "saxum:extra/old_seabed_geode",
+    "saxum:sig/karst_flowstone",
+    "saxum:sig/rimstone_pools",
+    "saxum:sig/karst_sinkholes",
+    "saxum:sig/limestone_pavement"
   ],
   "boulder_chance": 0.1,
   "boulder_block": "saxum:guttalite",

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/sig/lustrine_flowstone"
+      },
+      {
+        "model": "saxum:block/sig/lustrine_flowstone_1"
+      },
+      {
+        "model": "saxum:block/sig/lustrine_flowstone_2"
+      }
+    ]
+  }
+}

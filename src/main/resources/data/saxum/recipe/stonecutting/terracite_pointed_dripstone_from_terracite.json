@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "dripstone"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "saxum:terracite",
   "result": {

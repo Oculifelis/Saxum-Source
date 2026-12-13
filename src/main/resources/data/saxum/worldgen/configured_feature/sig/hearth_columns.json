@@ -1,0 +1,62 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "decor_sets"
+    }
+  ],
+  "type": "saxum:column_field",
+  "config": {
+    "body": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:hearthrock_pillar",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    },
+    "top": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "saxum:hearthrock_hex_column",
+            "Properties": {
+              "height": "2"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:hearthrock_hex_column",
+            "Properties": {
+              "height": "3"
+            }
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "saxum:hearthrock_hex_column",
+            "Properties": {
+              "height": "4"
+            }
+          },
+          "weight": 2
+        }
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 4
+    },
+    "height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 7
+    }
+  }
+}

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "crystals"
+    }
+  ],
   "type": "minecraft:block",
   "pools": [],
   "random_sequence": "saxum:blocks/budding_pyrite"

@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "signature_formations"
+    }
+  ],
+  "feature": "saxum:sig/terracite_terraces",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 6
+    },
+    {
+      "type": "minecraft:in_square"
+    }
+  ]
+}

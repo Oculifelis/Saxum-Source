@@ -1,6 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "outcrops"
+    }
+  ],
   "type": "neoforge:add_features",
   "biomes": "#minecraft:is_overworld",
-  "features": "saxum:extra/lepidite_granite_pockets",
+  "features": [
+    "saxum:extra/lepidite_granite_pockets"
+  ],
   "step": "underground_ores"
 }

@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "mosaics"
+    }
+  ],
   "type": "minecraft:block",
   "pools": [
     {

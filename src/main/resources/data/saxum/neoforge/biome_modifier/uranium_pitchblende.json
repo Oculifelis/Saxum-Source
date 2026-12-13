@@ -1,6 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "uranium"
+    }
+  ],
   "type": "neoforge:add_features",
   "biomes": "#minecraft:is_overworld",
-  "features": "saxum:uranium/pitchblende",
+  "features": [
+    "saxum:uranium/pitchblende"
+  ],
   "step": "underground_ores"
 }

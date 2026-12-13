@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "signature_faces"
+    }
+  ],
+  "type": "saxum:pool",
+  "config": {
+    "rim": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:guttalite_flowstone"
+      }
+    },
+    "fill": {
+      "Name": "minecraft:water"
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 2
+    },
+    "steps": 1,
+    "cave": true
+  }
+}

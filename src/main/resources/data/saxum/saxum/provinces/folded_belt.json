@@ -25,7 +25,10 @@
     "saxum:extra/iron",
     "saxum:extra/copper",
     "saxum:extra/slate_tor",
-    "saxum:extra/folded_belt_geode"
+    "saxum:extra/folded_belt_geode",
+    "saxum:sig/karst_flowstone",
+    "saxum:sig/rimstone_pools",
+    "saxum:sig/slate_scree"
   ],
   "boulder_chance": 0.12,
   "boulder_block": "saxum:schizolith"

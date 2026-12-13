@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "glowing_rocks"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "signature_formations"
+    }
+  ],
+  "feature": "saxum:sig/verdine_slickensides",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 5
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:random_offset",
+      "xz_spread": 0,
+      "y_spread": {
+        "type": "minecraft:uniform",
+        "min_inclusive": -8,
+        "max_inclusive": 0
+      }
+    }
+  ]
+}

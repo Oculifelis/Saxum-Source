@@ -26,7 +26,8 @@
     "saxum:extra/gold",
     "saxum:extra/marble_outcrop",
     "saxum:extra/calcite_geode",
-    "saxum:extra/calcite_vault"
+    "saxum:extra/calcite_vault",
+    "saxum:sig/lustrine_curtains"
   ],
   "boulder_chance": 0.1,
   "boulder_block": "saxum:lustrine"

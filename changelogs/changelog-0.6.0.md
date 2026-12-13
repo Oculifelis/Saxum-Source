@@ -1,0 +1,7 @@
+- Added sinkholes with water at the bottom in Old Seabed karst and the Chalk Downs
+- Added limestone pavement with ferns growing in the cracks
+- Added scree fans of loose slate and gneiss below slopes
+- Added hot spring cones with a pool on top in the Ash Fields
+- Added exfoliation domes of peeling gneiss in the Old Shield
+- Added Staurolite Scintillite and Pipe Ring Siphonite, cut at the stonecutter
+- Added a config file with on/off switches for each group of blocks and world generation

@@ -24,7 +24,9 @@
   "extra_features": [
     "saxum:extra/emerald",
     "saxum:extra/copper",
-    "saxum:extra/green_scar_geode"
+    "saxum:extra/green_scar_geode",
+    "saxum:sig/verdine_slickensides",
+    "saxum:sig/shinite_ripples"
   ],
   "boulder_chance": 0.1,
   "boulder_block": "saxum:verdine"

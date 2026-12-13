@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "signature_faces"
+    }
+  ],
+  "type": "saxum:seam",
+  "config": {
+    "targets": [
+      "saxum:scintillite"
+    ],
+    "block": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:garnet_scintillite"
+      }
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 5
+    },
+    "thickness": 1.5,
+    "tilt": 1.0,
+    "density": 0.35
+  }
+}

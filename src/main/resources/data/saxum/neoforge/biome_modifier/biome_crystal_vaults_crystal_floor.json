@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "crystals"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "saxum:crystal_vaults",
+  "features": "saxum:cave/crystal_floor",
+  "step": "underground_decoration"
+}

@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "landforms"
+    }
+  ],
+  "feature": "saxum:sig/exfoliation_domes",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 9
+    },
+    {
+      "type": "minecraft:in_square"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/sig/smouldering_mirebed"
+      },
+      {
+        "model": "saxum:block/sig/smouldering_mirebed_1"
+      },
+      {
+        "model": "saxum:block/sig/smouldering_mirebed_2"
+      }
+    ]
+  }
+}

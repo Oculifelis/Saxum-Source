@@ -26,7 +26,9 @@
     "saxum:extra/diamond",
     "saxum:extra/hearth_column",
     "saxum:extra/deep_vents",
-    "saxum:extra/deep_root_geode"
+    "saxum:extra/deep_root_geode",
+    "saxum:sig/hearth_columns",
+    "saxum:sig/lustrine_curtains"
   ],
   "boulder_chance": 0.08,
   "boulder_block": "saxum:hearthrock"

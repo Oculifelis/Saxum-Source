@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "glowing_rocks"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "signature_formations"
+    }
+  ],
+  "feature": "saxum:sig/starfield_glitter",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 6
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": 10
+        },
+        "max_inclusive": {
+          "absolute": 118
+        }
+      }
+    }
+  ]
+}

@@ -33,7 +33,12 @@
     "saxum:extra/coal",
     "saxum:extra/pitch_pockets",
     "saxum:extra/chalk_stack",
-    "saxum:extra/chalk_downs_geode"
+    "saxum:extra/chalk_downs_geode",
+    "saxum:sig/tar_seeps",
+    "saxum:sig/smouldering_seams",
+    "saxum:sig/karst_flowstone",
+    "saxum:sig/rimstone_pools",
+    "saxum:sig/chalk_dolines"
   ],
   "boulder_chance": 0.1,
   "boulder_block": "saxum:cretite",

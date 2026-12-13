@@ -64,10 +64,7 @@
       "minecraft:disk_clay",
       "minecraft:disk_gravel"
     ],
-    [
-      "saxum:cave/crystal_ceiling",
-      "saxum:cave/crystal_floor"
-    ],
+    [],
     [
       "minecraft:spring_water",
       "minecraft:spring_lava"

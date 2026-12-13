@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "signature_faces"
+    }
+  ],
+  "type": "saxum:coat",
+  "config": {
+    "targets": [
+      "saxum:guttalite"
+    ],
+    "block": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:guttalite_flowstone"
+      }
+    },
+    "radius": 6,
+    "side": "wall",
+    "chance": 0.6
+  }
+}

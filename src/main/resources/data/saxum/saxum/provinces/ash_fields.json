@@ -34,7 +34,12 @@
     "saxum:extra/ash_vents",
     "saxum:extra/hot_spring",
     "saxum:extra/froth_stone_pockets",
-    "saxum:extra/quartz_vault"
+    "saxum:extra/quartz_vault",
+    "saxum:sig/ashveil_hoodoos",
+    "saxum:sig/ashveil_tafoni",
+    "saxum:sig/pumice_rafts",
+    "saxum:sig/terracite_terraces",
+    "saxum:sig/spring_cones"
   ],
   "boulder_chance": 0.08,
   "boulder_block": "saxum:ashveil",

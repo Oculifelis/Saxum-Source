@@ -1,6 +1,8 @@
 package com.oculifelis.saxum.registry;
 
 import com.oculifelis.saxum.Saxum;
+import com.oculifelis.saxum.SaxumConfig;
+import com.oculifelis.saxum.SaxumConfig.Group;
 import com.oculifelis.saxum.block.AccretingRockBlock;
 import com.oculifelis.saxum.block.FrothStoneBlock;
 import com.oculifelis.saxum.block.FossilBlock;
@@ -134,6 +136,22 @@ public final class SaxumBlocks {
             new String[] {"phosphor_pitchblende", "bitumite", "7"},
             new String[] {"shimmering_shinite", "shinite", "3"});
 
+    /** Signature rock faces from the geology plan: id, the rock whose stats they take, light level. */
+    public static final List<String[]> SIGNATURE = List.of(
+            new String[] {"ashveil_tafoni", "ashveil", "0"},
+            new String[] {"guttalite_flowstone", "guttalite", "0"},
+            new String[] {"lustrine_flowstone", "lustrine", "0"},
+            new String[] {"smouldering_mirebed", "mirebed", "6"},
+            new String[] {"lodestone_natalite", "natalite", "0"},
+            new String[] {"rusty_natalite", "natalite", "0"},
+            new String[] {"garnet_scintillite", "scintillite", "0"},
+            new String[] {"rippled_shinite", "shinite", "0"},
+            new String[] {"staurolite_scintillite", "scintillite", "0"},
+            new String[] {"pipe_ring_siphonite", "siphonite", "0"});
+
+    /** Signature ids that belong to the motif blocks group. */
+    public static final List<String> MOTIFS = List.of("staurolite_scintillite", "pipe_ring_siphonite");
+
     public static String decorId(String d, String rock) {
         return d.equals("large_bricks") ? "large_" + rock + "_bricks" : rock + "_" + d;
     }
@@ -220,7 +238,7 @@ public final class SaxumBlocks {
                 boolean polished = form.equals("polished");
                 Function<BlockBehaviour.Properties, ? extends Block> f =
                         form.equals("pillar") ? RotatedPillarBlock::new : form.equals("raw") ? factory(r) : Block::new;
-                if (id.equals("polished_shinite")) f = p -> new AuroraSeedBlock(() -> get("aurora_shinite"), p);
+                if (id.equals("polished_shinite") && SaxumConfig.on(Group.GLOWING_ROCKS)) f = p -> new AuroraSeedBlock(() -> get("aurora_shinite"), p);
                 boolean raw = form.equals("raw");
                 DeferredBlock<? extends Block> base = BLOCKS.registerBlock(id, f, () -> raw ? rawProps(r) : props(r, polished));
                 ROCK_BLOCKS.put(id, base);
@@ -234,38 +252,49 @@ public final class SaxumBlocks {
                             () -> props(r, polished).forceSolidOn()));
                 }
             }
-            for (String d : DECOR) {
+            if (SaxumConfig.on(Group.DECOR_SETS)) for (String d : DECOR) {
                 String id = decorId(d, r.name());
                 ROCK_BLOCKS.put(id, BLOCKS.registerBlock(id, decorFactory(d), () -> decorProps(d, r)));
             }
         }
-        ROCK_BLOCKS.put("strata_trim", BLOCKS.registerBlock("strata_trim", Block::new, () -> BlockBehaviour.Properties.of()
+        if (SaxumConfig.on(Group.MOSAICS)) ROCK_BLOCKS.put("strata_trim", BLOCKS.registerBlock("strata_trim", Block::new, () -> BlockBehaviour.Properties.of()
                 .mapColor(MapColor.TERRACOTTA_ORANGE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
                 .strength(1.5F, 6.0F)));
-        for (String[] l : LIT) {
+        if (SaxumConfig.on(Group.GLOWING_ROCKS)) for (String[] l : LIT) {
             Rock r = java.util.stream.Stream.concat(ROCKS.stream(), SPECIALS.stream())
                     .filter(k -> k.name().equals(l[1])).findFirst().orElseThrow();
             int light = Integer.parseInt(l[2]);
             ROCK_BLOCKS.put(l[0], BLOCKS.registerBlock(l[0], Block::new, () -> props(r, false).lightLevel(s -> light)));
         }
+        for (String[] l : SIGNATURE) {
+            if (!SaxumConfig.on(MOTIFS.contains(l[0]) ? Group.MOTIF_BLOCKS : Group.SIGNATURE_FACES)) continue;
+            Rock r = java.util.stream.Stream.concat(ROCKS.stream(), SPECIALS.stream())
+                    .filter(k -> k.name().equals(l[1])).findFirst().orElseThrow();
+            int light = Integer.parseInt(l[2]);
+            ROCK_BLOCKS.put(l[0], BLOCKS.registerBlock(l[0], Block::new,
+                    () -> light > 0 ? props(r, false).lightLevel(st -> light) : props(r, false)));
+        }
+        // Tar from a seep: soft, sticky and slow to wade through, like honey.
+        if (SaxumConfig.on(Group.SIGNATURE_FACES)) ROCK_BLOCKS.put("tar_seep", BLOCKS.registerBlock("tar_seep", Block::new, () -> BlockBehaviour.Properties.of()
+                .mapColor(MapColor.COLOR_BLACK).strength(0.6F).sound(SoundType.HONEY_BLOCK).speedFactor(0.4F).jumpFactor(0.5F)));
         Rock shinite = ROCKS.stream().filter(k -> k.name().equals("shinite")).findFirst().orElseThrow();
-        ROCK_BLOCKS.put("aurora_shinite", BLOCKS.registerBlock("aurora_shinite", Block::new,
+        if (SaxumConfig.on(Group.GLOWING_ROCKS)) ROCK_BLOCKS.put("aurora_shinite", BLOCKS.registerBlock("aurora_shinite", Block::new,
                 () -> props(shinite, true).lightLevel(st -> 4)));
-        ROCK_BLOCKS.put("offcut_mosaic", BLOCKS.registerBlock("offcut_mosaic", p -> new MosaicBlock(2, p), () -> BlockBehaviour.Properties.of()
+        if (SaxumConfig.on(Group.MOSAICS)) ROCK_BLOCKS.put("offcut_mosaic", BLOCKS.registerBlock("offcut_mosaic", p -> new MosaicBlock(2, p), () -> BlockBehaviour.Properties.of()
                 .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
                 .strength(1.5F, 6.0F)));
-        ROCK_BLOCKS.put("sun_mosaic", BLOCKS.registerBlock("sun_mosaic", p -> new MosaicBlock(3, p), () -> BlockBehaviour.Properties.of()
+        if (SaxumConfig.on(Group.MOSAICS)) ROCK_BLOCKS.put("sun_mosaic", BLOCKS.registerBlock("sun_mosaic", p -> new MosaicBlock(3, p), () -> BlockBehaviour.Properties.of()
                 .mapColor(MapColor.TERRACOTTA_ORANGE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
                 .strength(1.5F, 6.0F)));
-        ROCK_BLOCKS.put("pebble_carpet", BLOCKS.registerBlock("pebble_carpet", PebbleCarpetBlock::new, () -> BlockBehaviour.Properties.of()
+        if (SaxumConfig.on(Group.MOSAICS)) ROCK_BLOCKS.put("pebble_carpet", BLOCKS.registerBlock("pebble_carpet", PebbleCarpetBlock::new, () -> BlockBehaviour.Properties.of()
                 .mapColor(MapColor.STONE).strength(0.3F).sound(SoundType.GRAVEL).pushReaction(PushReaction.DESTROY)));
-        for (String l : new String[] {"ember_lichen", "pulse_lichen"}) {
+        if (SaxumConfig.on(Group.LICHEN)) for (String l : new String[] {"ember_lichen", "pulse_lichen"}) {
             ROCK_BLOCKS.put(l, BLOCKS.registerBlock(l, LichenBlock::new, () -> BlockBehaviour.Properties.of()
                     .mapColor(MapColor.TERRACOTTA_GRAY).replaceable().noCollision().strength(0.2F).sound(SoundType.GLOW_LICHEN)
                     .lightLevel(st -> 7).pushReaction(PushReaction.DESTROY)));
         }
         // Pointed dripstone of the cave rocks. Guttalite drips water and hearthrock drips lava; hearthrock glows faintly.
-        for (String d : DRIPSTONE_ROCKS) {
+        if (SaxumConfig.on(Group.DRIPSTONE)) for (String d : DRIPSTONE_ROCKS) {
             Rock r = ROCKS.stream().filter(k -> k.name().equals(d)).findFirst().orElseThrow();
             boolean hot = d.equals("hearthrock");
             SimpleParticleType drip = hot ? ParticleTypes.DRIPPING_DRIPSTONE_LAVA
@@ -279,18 +308,18 @@ public final class SaxumBlocks {
         ROCK_BLOCKS.put("steam_vent",BLOCKS.registerBlock("steam_vent", SteamVentBlock::new, () -> BlockBehaviour.Properties.of()
                 .mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
                 .strength(2.5F, 6.0F).sound(SoundType.BASALT)));
-        ROCK_BLOCKS.put("quartz_cluster", BLOCKS.registerBlock("quartz_cluster", p -> new AmethystClusterBlock(7.0F, 3.0F, p),
+        if (SaxumConfig.on(Group.CRYSTALS)) ROCK_BLOCKS.put("quartz_cluster", BLOCKS.registerBlock("quartz_cluster", p -> new AmethystClusterBlock(7.0F, 3.0F, p),
                 () -> clusterProps(MapColor.QUARTZ)));
-        ROCK_BLOCKS.put("calcite_cluster", BLOCKS.registerBlock("calcite_cluster", p -> new AmethystClusterBlock(5.0F, 3.0F, p),
+        if (SaxumConfig.on(Group.CRYSTALS)) ROCK_BLOCKS.put("calcite_cluster", BLOCKS.registerBlock("calcite_cluster", p -> new AmethystClusterBlock(5.0F, 3.0F, p),
                 () -> clusterProps(MapColor.TERRACOTTA_WHITE)));
-        ROCK_BLOCKS.put("pyrite_cluster", BLOCKS.registerBlock("pyrite_cluster", p -> new AmethystClusterBlock(8.0F, 1.0F, p),
+        if (SaxumConfig.on(Group.CRYSTALS)) ROCK_BLOCKS.put("pyrite_cluster", BLOCKS.registerBlock("pyrite_cluster", p -> new AmethystClusterBlock(8.0F, 1.0F, p),
                 () -> clusterProps(MapColor.GOLD)));
-        ROCK_BLOCKS.put("olivine_cluster", BLOCKS.registerBlock("olivine_cluster", p -> new AmethystClusterBlock(5.0F, 3.0F, p),
+        if (SaxumConfig.on(Group.CRYSTALS)) ROCK_BLOCKS.put("olivine_cluster", BLOCKS.registerBlock("olivine_cluster", p -> new AmethystClusterBlock(5.0F, 3.0F, p),
                 () -> clusterProps(MapColor.COLOR_LIGHT_GREEN)));
         // Budding crystals: the bud stages and the budding block, grown like amethyst (the cluster is registered above).
         // Each row: crystal, map colour, then height and side inset of the small, medium and large bud shapes.
         // Amethyst-shaped buds use the vanilla sizes; pyrite buds are low cubes.
-        for (Object[] c : new Object[][] {
+        if (SaxumConfig.on(Group.CRYSTALS)) for (Object[] c : new Object[][] {
                 {"olivine", MapColor.COLOR_LIGHT_GREEN, 3F, 4F, 4F, 3F, 5F, 3F},
                 {"calcite", MapColor.TERRACOTTA_WHITE, 3F, 4F, 4F, 3F, 5F, 3F},
                 {"quartz", MapColor.QUARTZ, 3F, 4F, 4F, 3F, 5F, 3F},
@@ -307,8 +336,8 @@ public final class SaxumBlocks {
             ROCK_BLOCKS.put("budding_" + crystal, BLOCKS.registerBlock("budding_" + crystal,
                     p -> new BuddingCrystalBlock(crystal, p), () -> crystalProps(color).randomTicks().pushReaction(PushReaction.DESTROY)));
         }
-        ROCK_BLOCKS.put("pyrite_block", BLOCKS.registerBlock("pyrite_block", Block::new, () -> crystalProps(MapColor.GOLD)));
-        ROCK_BLOCKS.put("olivine_block", BLOCKS.registerBlock("olivine_block", Block::new, () -> crystalProps(MapColor.COLOR_LIGHT_GREEN)));
+        if (SaxumConfig.on(Group.CRYSTALS)) ROCK_BLOCKS.put("pyrite_block", BLOCKS.registerBlock("pyrite_block", Block::new, () -> crystalProps(MapColor.GOLD)));
+        if (SaxumConfig.on(Group.CRYSTALS)) ROCK_BLOCKS.put("olivine_block", BLOCKS.registerBlock("olivine_block", Block::new, () -> crystalProps(MapColor.COLOR_LIGHT_GREEN)));
         ROCK_BLOCKS.put("pitchblende", BLOCKS.registerBlock("pitchblende", Block::new, () -> BlockBehaviour.Properties.of()
                 .mapColor(MapColor.COLOR_BLACK).requiresCorrectToolForDrops().strength(4.0F, 6.0F).sound(SoundType.DEEPSLATE)
                 .instrument(NoteBlockInstrument.BASEDRUM)));

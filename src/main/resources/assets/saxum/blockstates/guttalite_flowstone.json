@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/sig/guttalite_flowstone"
+      },
+      {
+        "model": "saxum:block/sig/guttalite_flowstone_1"
+      },
+      {
+        "model": "saxum:block/sig/guttalite_flowstone_2"
+      }
+    ]
+  }
+}

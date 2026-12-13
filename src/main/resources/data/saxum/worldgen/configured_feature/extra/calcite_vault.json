@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "crystals"
+    }
+  ],
   "type": "saxum:cave_dressing",
   "config": {
     "block": {

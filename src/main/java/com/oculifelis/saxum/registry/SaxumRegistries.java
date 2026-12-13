@@ -11,6 +11,13 @@ import com.oculifelis.saxum.world.FindsFeature;
 import com.oculifelis.saxum.world.UraniumGlassFeature;
 import com.oculifelis.saxum.world.PipeFeature;
 import com.oculifelis.saxum.world.SpireFeature;
+import com.oculifelis.saxum.world.ColumnFieldFeature;
+import com.oculifelis.saxum.world.LandformFeature;
+import com.oculifelis.saxum.world.CurtainFeature;
+import com.oculifelis.saxum.world.RaftFeature;
+import com.oculifelis.saxum.world.PoolFeature;
+import com.oculifelis.saxum.world.SeamFeature;
+import com.oculifelis.saxum.world.CoatFeature;
 import com.oculifelis.saxum.world.SteamVentFeature;
 import com.oculifelis.saxum.world.BoulderFeature;
 import com.oculifelis.saxum.world.ProvinceExtrasFeature;
@@ -50,6 +57,20 @@ public final class SaxumRegistries {
             FEATURES.register("finds", () -> new FindsFeature(FindsFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, UraniumGlassFeature> URANIUM_GLASS =
             FEATURES.register("uranium_glass", () -> new UraniumGlassFeature(UraniumGlassFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, CoatFeature> COAT =
+            FEATURES.register("coat", () -> new CoatFeature(CoatFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, SeamFeature> SEAM =
+            FEATURES.register("seam", () -> new SeamFeature(SeamFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, PoolFeature> POOL =
+            FEATURES.register("pool", () -> new PoolFeature(PoolFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, RaftFeature> RAFT =
+            FEATURES.register("raft", () -> new RaftFeature(RaftFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, CurtainFeature> CURTAIN =
+            FEATURES.register("curtain", () -> new CurtainFeature(CurtainFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, ColumnFieldFeature> COLUMN_FIELD =
+            FEATURES.register("column_field", () -> new ColumnFieldFeature(ColumnFieldFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, LandformFeature> LANDFORM =
+            FEATURES.register("landform", () -> new LandformFeature(LandformFeature.Config.CODEC));
     public static final DeferredHolder<MapCodec<? extends LootItemCondition>, MapCodec<TraitChanceCondition>> TRAIT_CHANCE =
             LOOT_CONDITIONS.register("trait_chance", () -> TraitChanceCondition.MAP_CODEC);
 

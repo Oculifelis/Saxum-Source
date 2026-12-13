@@ -1,6 +1,14 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "outcrops"
+    }
+  ],
   "type": "neoforge:add_features",
   "biomes": "#minecraft:is_nether",
-  "features": "saxum:extra/sablite_masses",
+  "features": [
+    "saxum:extra/sablite_masses"
+  ],
   "step": "underground_decoration"
 }

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/sig/tar_seep"
+      },
+      {
+        "model": "saxum:block/sig/tar_seep_1"
+      },
+      {
+        "model": "saxum:block/sig/tar_seep_2"
+      }
+    ]
+  }
+}

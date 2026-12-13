@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "glowing_rocks"
+    }
+  ],
+  "type": "saxum:coat",
+  "config": {
+    "targets": [
+      "saxum:verdine"
+    ],
+    "block": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:bioluminescent_verdine"
+      }
+    },
+    "radius": 5,
+    "side": "any",
+    "chance": 0.35
+  }
+}

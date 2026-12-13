@@ -1,6 +1,27 @@
+- Added 18 rocks, each with polished, bricks, tiles, chiseled and pillar blocks, stairs, slabs and walls
+- Added eight rock provinces with their own surface biomes, layered bands, ores and boulders
+- Added Fossil Caves and Crystal Vaults underground biomes
+- Added prospecting hammers, rock samples and the Field Journal
+- Added fossil blocks, 16 fossil pieces, five fossil sets and brushing finds
+- Added geodes lined with calcite, amethyst, pyrite and olivine
+- Added budding quartz, calcite, pyrite and olivine that grow buds in their geodes
+- Added quartz geodes in the Nether
+- Added Sablite, a Nether rock found in netherrack, basalt and blackstone
+- Added steam vents, hot springs, spires and rock traits such as faster furnaces on Hearthrock
+- Added Pitchblende and rare uranium glass
+- Added Lepidite, a lilac mica rock that is a source of lithium
+- Added a Natalite compass that points to the block it is used on
+- Added sifting finds in suspicious gravel in cave floors
+- Added dripstone that hangs in Guttalite, Lustrine, Cretite, Terracite and Hearthrock caves
+- Added columns and flared columns for every rock that join into one shaft when stacked
+- Added hexagon column stubs that stack up to four in a block
+- Added large bricks that form one big pattern across several blocks
+- Added herringbone floors, joining framed inlay, grilles, friezes and keystones for every rock
+- Added Strata Trim, a striped block made from five rocks
+- Added seven glowing rocks, such as Ember Hearthrock Vent and Starfield Sablite
 - Added Offcut Mosaic, a floor that lays out in a two-block pattern of stone offcuts
 - Added Sun Mosaic, a floor that forms a three-by-three sun picture
 - Added Pebble Carpet, a thin layer of pebbles that joins with the carpet beside it
 - Added Ember Lichen and Pulse Lichen, glowing lichen that joins into one patch with the lichen beside it
 - Added Aurora Shinite, made by leaving polished shinite with an end rod on top under the open night sky
-- Added dripstone for Guttalite, Lustrine, Cretite, Terracite and Hearthrock, found hanging in caves of those rocks
+- Added Thaumaturge aspects for every block and item

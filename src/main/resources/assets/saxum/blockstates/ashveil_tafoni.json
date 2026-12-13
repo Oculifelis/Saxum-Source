@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/sig/ashveil_tafoni"
+      },
+      {
+        "model": "saxum:block/sig/ashveil_tafoni_1"
+      },
+      {
+        "model": "saxum:block/sig/ashveil_tafoni_2"
+      }
+    ]
+  }
+}

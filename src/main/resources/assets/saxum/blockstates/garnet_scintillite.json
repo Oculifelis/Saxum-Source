@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "saxum:block/sig/garnet_scintillite"
+      },
+      {
+        "model": "saxum:block/sig/garnet_scintillite_1"
+      },
+      {
+        "model": "saxum:block/sig/garnet_scintillite_2"
+      }
+    ]
+  }
+}

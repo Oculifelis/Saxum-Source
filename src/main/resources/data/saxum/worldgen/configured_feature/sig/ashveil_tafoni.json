@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "signature_faces"
+    }
+  ],
+  "type": "saxum:coat",
+  "config": {
+    "targets": [
+      "saxum:ashveil"
+    ],
+    "block": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:ashveil_tafoni"
+      }
+    },
+    "radius": 5,
+    "side": "wall",
+    "chance": 0.7
+  }
+}

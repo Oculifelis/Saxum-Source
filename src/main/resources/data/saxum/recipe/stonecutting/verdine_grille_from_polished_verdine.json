@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "decor_sets"
+    }
+  ],
   "type": "minecraft:stonecutting",
   "ingredient": "saxum:polished_verdine",
   "result": {
