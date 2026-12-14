@@ -28,7 +28,8 @@
     "saxum:gems/olivine_spears",
     "saxum:sig/verdine_slickensides",
     "saxum:sig/shinite_ripples",
-    "saxum:sig/spring_towers"
+    "saxum:sig/spring_towers",
+    "saxum:sig/shinite_arches"
   ],
   "boulder_chance": 0.1,
   "boulder_block": "saxum:verdine"

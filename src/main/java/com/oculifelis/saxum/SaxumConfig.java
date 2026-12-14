@@ -30,7 +30,7 @@ public final class SaxumConfig {
         DRIPSTONE(true, "Pointed dripstone of the cave rocks and its cave generation"),
         CRYSTALS(true, "Budding crystals, buds, clusters and crystal blocks, with the geodes and crystal caves made of them"),
         GIANT_CRYSTALS(true, "Giant olivine, garnet and pyrite crystals, crystal points and gem inlays"),
-        GEM_LIGHTING(true, "Crystal lanterns, pillar lamps, window lamps, veined crystal, vein bricks and stained glass"),
+        GEM_LIGHTING(true, "Crystal lanterns, pillar lamps, window lamps, chandeliers, sconces, veined crystal, vein bricks and stained glass"),
         MOSAICS(true, "Mosaics, strata trim and pebble carpet"),
         LANDFORMS(false, "Sinkholes, limestone pavement, scree fans, spring cones, spring towers, exfoliation domes and lava tubes"),
         SIGNATURE_FORMATIONS(false, "Signature formations of each province (hoodoos, curtains, terraces, rafts, seams and the rest)"),

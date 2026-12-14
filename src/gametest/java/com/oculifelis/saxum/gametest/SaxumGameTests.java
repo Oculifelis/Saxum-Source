@@ -5,6 +5,7 @@ import com.oculifelis.saxum.Saxum;
 import com.oculifelis.saxum.block.AccretingRockBlock;
 import com.oculifelis.saxum.block.FossilBlock;
 import com.oculifelis.saxum.block.FossilDisplayBlock;
+import com.oculifelis.saxum.block.GeyserVentBlock;
 import com.oculifelis.saxum.block.NataliteBlock;
 import com.oculifelis.saxum.block.BuddingCrystalBlock;
 import com.oculifelis.saxum.block.SaxumTags;
@@ -119,6 +120,8 @@ public final class SaxumGameTests {
         TESTS.put("landforms_load", new Test(SaxumGameTests::landformsLoad, 20));
         TESTS.put("motif_stonecutting", new Test(SaxumGameTests::motifStonecutting, 20));
         TESTS.put("config_groups", new Test(SaxumGameTests::configGroups, 20));
+        TESTS.put("geyser_lift", new Test(SaxumGameTests::geyserLift, 40));
+        TESTS.put("chandelier_drops", new Test(SaxumGameTests::chandelierDrops, 40));
     }
 
     private SaxumGameTests() {}
@@ -281,6 +284,36 @@ public final class SaxumGameTests {
         SteamVentBlock.launch(pig);
         h.assertTrue(pig.getDeltaMovement().y >= SteamVentBlock.LIFT, "vent throws the pig up");
         h.succeed();
+    }
+
+    private static void geyserLift(GameTestHelper h) {
+        BlockPos rel = new BlockPos(4, 2, 4);
+        h.setBlock(rel, block("geyser_vent"));
+        BlockPos abs = h.absolutePos(rel);
+        long start = h.getLevel().getGameTime();
+        int burst = 0;
+        for (int t = 0; t < GeyserVentBlock.CYCLE; t++) {
+            if (GeyserVentBlock.phase(start + t, abs) < GeyserVentBlock.ERUPTION) burst++;
+        }
+        h.assertValueEqual(burst, GeyserVentBlock.ERUPTION, "eruption length per cycle");
+        h.assertTrue(GeyserVentBlock.open(h.getLevel(), abs), "open vent");
+        Pig pig = h.spawn(EntityType.PIG, rel.above());
+        pig.fallDistance = 6.0;
+        GeyserVentBlock.launch(pig, 0);
+        h.assertTrue(pig.getDeltaMovement().y >= 1.5, "geyser throws the pig high");
+        h.assertTrue(pig.fallDistance == 0.0, "fall distance reset");
+        h.setBlock(rel.above(), Blocks.STONE);
+        h.assertTrue(!GeyserVentBlock.open(h.getLevel(), abs), "a block on top caps the vent");
+        h.succeed();
+    }
+
+    private static void chandelierDrops(GameTestHelper h) {
+        BlockPos rel = new BlockPos(4, 4, 4);
+        h.setBlock(rel.above(), Blocks.STONE);
+        h.setBlock(rel, block("olivine_chandelier"));
+        h.assertBlockPresent(block("olivine_chandelier"), rel);
+        h.setBlock(rel.above(), Blocks.AIR);
+        h.succeedWhen(() -> h.assertBlockPresent(Blocks.AIR, rel));
     }
 
     private static void froth_stoneRise(GameTestHelper h) {

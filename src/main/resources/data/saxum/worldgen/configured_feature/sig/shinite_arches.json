@@ -1,0 +1,40 @@
+{
+  "type": "saxum:landform",
+  "config": {
+    "shape": "arch",
+    "block": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "saxum:shinite"
+          },
+          "weight": 6
+        },
+        {
+          "data": {
+            "Name": "saxum:shinite_cobble"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 4,
+      "max_inclusive": 7
+    },
+    "accent_chance": 0.12,
+    "depth": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 5,
+      "max_inclusive": 9
+    },
+    "accent": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:mossy_shinite_cobble"
+      }
+    }
+  }
+}

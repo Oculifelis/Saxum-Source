@@ -27,14 +27,16 @@ import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvi
  * <li>scree: an apron of broken rock spilling down a slope;</li>
  * <li>cone: a stepped spring cone with a pool on top;</li>
  * <li>dome: an exfoliation dome peeling in curved sheets;</li>
- * <li>tower: a spring pool with knobbly travertine towers rising out of it and a crust round its rim.</li>
+ * <li>tower: a spring pool with knobbly travertine towers rising out of it and a crust round its rim;</li>
+ * <li>arch: a free-standing natural arch whose span runs along a random axis;</li>
+ * <li>erratic: a rounded boulder of foreign rock left on the land by old ice, sometimes with a smaller one beside it.</li>
  * </ul>
  * {@code block} is the main rock, {@code accent} the second material (wall dressing, grike floor, loose slabs, cone
- * banding, dome sheets, tower crust), {@code fill} the fluid or plant (sinkhole water, grike fern, cone and tower pools).
+ * banding, dome sheets, tower crust, arch weathering, erratic lichen), {@code fill} the fluid or plant (sinkhole water, grike fern, cone and tower pools).
  */
 public class LandformFeature extends Feature<LandformFeature.Config> {
     public enum Shape implements StringRepresentable {
-        SINKHOLE, PAVEMENT, SCREE, CONE, DOME, TOWER;
+        SINKHOLE, PAVEMENT, SCREE, CONE, DOME, TOWER, ARCH, ERRATIC;
 
         public static final Codec<Shape> CODEC = StringRepresentable.fromEnum(Shape::values);
 
@@ -45,7 +47,7 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
     }
 
     public record Config(Shape shape, BlockStateProvider block, Optional<BlockStateProvider> accent, float accentChance,
-            Optional<BlockState> fill, IntProvider radius, IntProvider depth) implements FeatureConfiguration {
+            Optional<BlockState> fill, IntProvider radius, IntProvider depth, boolean coast) implements FeatureConfiguration {
         public static final Codec<Config> CODEC = RecordCodecBuilder.create(i -> i.group(
                 Shape.CODEC.fieldOf("shape").forGetter(Config::shape),
                 BlockStateProvider.CODEC.fieldOf("block").forGetter(Config::block),
@@ -54,7 +56,8 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
                 BlockState.CODEC.optionalFieldOf("fill").forGetter(Config::fill),
                 IntProviders.codec(1, 10).fieldOf("radius").forGetter(Config::radius),
                 IntProviders.codec(1, 24).optionalFieldOf("depth", net.minecraft.util.valueproviders.ConstantInt.of(4))
-                        .forGetter(Config::depth))
+                        .forGetter(Config::depth),
+                Codec.BOOL.optionalFieldOf("coast", false).forGetter(Config::coast))
                 .apply(i, Config::new));
     }
 
@@ -80,6 +83,8 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
             case CONE -> cone(level, random, c, o.getX(), ground, o.getZ());
             case DOME -> dome(level, random, c, o.getX(), ground, o.getZ());
             case TOWER -> tower(level, random, c, o.getX(), ground, o.getZ());
+            case ARCH -> arch(level, random, c, o.getX(), ground, o.getZ());
+            case ERRATIC -> erratic(level, random, c, o.getX(), ground, o.getZ());
         };
     }
 
@@ -405,6 +410,123 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
             }
         }
         return true;
+    }
+
+    // ---------------------------------------------------------------- natural arch
+    /**
+     * A free-standing arch: radius is the half span, depth the height of the opening. The rib is an elliptical ring
+     * along the span axis, thick at the feet and thinner at the crown, with legs that reach down to the ground.
+     */
+    private static boolean arch(WorldGenLevel level, RandomSource random, Config c, int cx, int ground, int cz) {
+        int half = c.radius().sample(random);
+        int h = c.depth().sample(random);
+        float ang = random.nextFloat() * Mth.PI;
+        float ux = Mth.cos(ang), uz = Mth.sin(ang);
+        // Both feet need ground near the middle's height; a hollow underneath is fine.
+        int footA = groundAt(level, Math.round(cx + ux * half), Math.round(cz + uz * half));
+        int footB = groundAt(level, Math.round(cx - ux * half), Math.round(cz - uz * half));
+        if (Math.abs(footA - ground) > 4 || Math.abs(footB - ground) > 4) return false;
+        if (level.isOutsideBuildHeight(ground + h + 6)) return false;
+        if (c.coast() && !nearWater(level, cx, cz, half + 3, half + 10)) return false;
+        float rib = 1.6F + half * 0.12F;          // rib thickness at the crown
+        float width = 1.4F + random.nextFloat() * 0.8F;   // half width across the span
+        float p1 = random.nextFloat() * Mth.TWO_PI;
+        int base = Math.min(ground, Math.min(footA, footB)) - 2;
+        int ext = half + (int) Math.ceil(rib * 2) + 1;
+        BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();
+        for (int dx = -ext; dx <= ext; dx++) {
+            for (int dz = -ext; dz <= ext; dz++) {
+                float u = dx * ux + dz * uz;          // along the span
+                float v = -dx * uz + dz * ux;         // across it
+                float wv = width * (1.0F + 0.25F * Mth.sin(u * 0.7F + p1));
+                if (Math.abs(v) > wv + rib * 0.5F) continue;
+                int x = cx + dx, z = cz + dz;
+                for (int y = base; y <= ground + h + (int) Math.ceil(rib) + 1; y++) {
+                    float dy = y - ground;
+                    float t = Math.max(0.0F, Math.min(1.0F, dy / h));
+                    float th = rib * (1.6F - 0.6F * t);  // thicker low down
+                    float inner = (u / half) * (u / half) + (dy / h) * (dy / h);
+                    float ou = half + th, oy = h + th * 0.8F;
+                    float outer = (u / ou) * (u / ou) + (dy / oy) * (dy / oy);
+                    boolean solid;
+                    if (dy < 0) solid = Math.abs(u) >= half - 0.5F && Math.abs(u) <= half + th;   // legs into the ground
+                    else solid = outer <= 1.0F && inner > 1.0F;
+                    if (!solid) continue;
+                    // Rounded cross-section: narrower across the top of the rib.
+                    float across = wv * (dy > h * 0.6F ? 0.8F : 1.0F);
+                    if (Math.abs(v) > across + (random.nextFloat() < 0.3F ? 0.6F : 0.0F)) continue;
+                    m.set(x, y, z);
+                    if (blocked(level, m)) continue;
+                    BlockState here = level.getBlockState(m);
+                    if (!here.getFluidState().isEmpty()) continue;
+                    if (!here.canBeReplaced() && !here.is(net.minecraft.tags.BlockTags.DIRT)
+                            && !here.is(net.minecraft.tags.BlockTags.BASE_STONE_OVERWORLD)) continue;
+                    boolean worn = c.accent().isPresent() && random.nextFloat() < c.accentChance();
+                    level.setBlock(m, worn ? c.accent().get().getState(level, random, m) : c.block().getState(level, random, m), 2);
+                }
+            }
+        }
+        return true;
+    }
+
+    /** True when open water lies somewhere on a ring between the two distances (a sea or lake shore). */
+    private static boolean nearWater(WorldGenLevel level, int cx, int cz, int from, int to) {
+        for (int k = 0; k < 16; k++) {
+            float a = k * Mth.TWO_PI / 16;
+            for (int d = from; d <= to; d += 2) {
+                int x = cx + Math.round(Mth.cos(a) * d), z = cz + Math.round(Mth.sin(a) * d);
+                if (height(level, Heightmap.Types.WORLD_SURFACE_WG, x, z) > height(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z) + 1)
+                    return true;
+            }
+        }
+        return false;
+    }
+
+    // ---------------------------------------------------------------- glacial erratic
+    /**
+     * A rounded boulder of foreign rock sitting a little sunk into the ground; one in three has a smaller one beside it.
+     * The accent dresses the upper surface (moss or lichen).
+     */
+    private static boolean erratic(WorldGenLevel level, RandomSource random, Config c, int cx, int ground, int cz) {
+        if (!level.getFluidState(new BlockPos(cx, ground, cz)).isEmpty()) return false;
+        BlockState rock = c.block().getState(level, random, new BlockPos(cx, ground, cz));
+        float r = c.radius().sample(random) + random.nextFloat() * 0.6F;
+        boulder(level, random, c, rock, cx, ground, cz, r);
+        if (random.nextInt(3) == 0) {
+            float a = random.nextFloat() * Mth.TWO_PI;
+            float r2 = Math.max(1.2F, r * 0.5F);
+            int bx = cx + Math.round(Mth.cos(a) * (r + r2)), bz = cz + Math.round(Mth.sin(a) * (r + r2));
+            boulder(level, random, c, rock, bx, groundAt(level, bx, bz), bz, r2);
+        }
+        return true;
+    }
+
+    private static void boulder(WorldGenLevel level, RandomSource random, Config c, BlockState rock, int cx, int ground,
+            int cz, float r) {
+        float sq = 0.75F + random.nextFloat() * 0.2F;   // a little flattened
+        float p1 = random.nextFloat() * Mth.TWO_PI, p2 = random.nextFloat() * Mth.TWO_PI;
+        int sink = Math.max(1, Math.round(r * 0.3F));
+        int cy = ground - sink + Math.round(r * sq);
+        int ri = (int) Math.ceil(r * 1.3F);
+        BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();
+        for (int dx = -ri; dx <= ri; dx++) {
+            for (int dz = -ri; dz <= ri; dz++) {
+                float edge = rim(r, (float) Mth.atan2(dz, dx), p1, p2);
+                for (int y = ground - sink - 1; y <= cy + ri; y++) {
+                    float yy = (y - cy) / sq;
+                    float d = Mth.sqrt(dx * dx + dz * dz + yy * yy);
+                    if (d > edge + random.nextFloat() * 0.35F) continue;
+                    m.set(cx + dx, y, cz + dz);
+                    if (blocked(level, m)) continue;
+                    BlockState here = level.getBlockState(m);
+                    if (!here.getFluidState().isEmpty()) continue;
+                    if (!here.canBeReplaced() && !here.is(net.minecraft.tags.BlockTags.DIRT)
+                            && !here.is(net.minecraft.tags.BlockTags.BASE_STONE_OVERWORLD)) continue;
+                    boolean top = y > cy && c.accent().isPresent() && random.nextFloat() < c.accentChance();
+                    level.setBlock(m, top ? c.accent().get().getState(level, random, m) : rock, 2);
+                }
+            }
+        }
     }
 
     // ---------------------------------------------------------------- exfoliation dome

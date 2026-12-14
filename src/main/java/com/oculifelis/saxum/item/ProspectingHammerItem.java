@@ -105,6 +105,11 @@ public class ProspectingHammerItem extends Item {
         if (rockId.isPresent()) {
             RockDef rock = SaxumData.rocks().get(rockId.get());
             out.append(state.getBlock().getName()).append(" (").append(Component.translatable(rock.kind())).append("). ");
+            int home = homeOf(d, rockId.get());
+            if (here >= 0 && home >= 0 && !native_(d.provinceList().get(here), rockId.get())) {
+                out.append(Component.translatable("saxum.hammer.carried",
+                        Component.translatable(d.provinceList().get(home).name()))).append(" ");
+            }
         } else {
             out.append(state.getBlock().getName()).append(". ");
         }
@@ -134,6 +139,21 @@ public class ProspectingHammerItem extends Item {
             }
         }
         return out;
+    }
+
+    /** Whether the rock belongs in the province: its main rock or one of its bands. */
+    private static boolean native_(ProvinceDef p, Identifier rock) {
+        if (p.mainRock().equals(rock)) return true;
+        for (var b : p.bands()) if (b.block().equals(rock)) return true;
+        return false;
+    }
+
+    /** The province a rock comes from: the one with it as main rock, else the first with it in a band; -1 if none. */
+    private static int homeOf(SaxumData.Derived d, Identifier rock) {
+        List<ProvinceDef> l = d.provinceList();
+        for (int i = 0; i < l.size(); i++) if (l.get(i).mainRock().equals(rock)) return i;
+        for (int i = 0; i < l.size(); i++) if (native_(l.get(i), rock)) return i;
+        return -1;
     }
 
     /** The first other province along the facing direction within range, as {index, distance}, or null. */

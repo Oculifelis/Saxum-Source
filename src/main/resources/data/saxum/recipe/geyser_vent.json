@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " # ",
+    "#V#",
+    " # "
+  ],
+  "key": {
+    "#": "saxum:terracite",
+    "V": "saxum:steam_vent"
+  },
+  "result": {
+    "count": 1,
+    "id": "saxum:geyser_vent"
+  }
+}

@@ -17573,6 +17573,232 @@
           "amount": 2
         }
       ]
+    },
+    "saxum:olivine_chandelier": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:olivine_sconce": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:victus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:garnet_chandelier": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:garnet_sconce": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:pyrite_chandelier": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 4
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:pyrite_sconce": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:amethyst_chandelier": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:amethyst_sconce": {
+      "neoforge:conditions": [
+        {
+          "type": "saxum:enabled",
+          "group": "gem_lighting"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:vitreus",
+          "amount": 2
+        },
+        {
+          "aspect": "thaumaturge:praecantatio",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:metallum",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:lux",
+          "amount": 3
+        }
+      ]
+    },
+    "saxum:geyser_vent": {
+      "neoforge:conditions": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thaumaturge"
+        }
+      ],
+      "value": [
+        {
+          "aspect": "thaumaturge:terra",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:aqua",
+          "amount": 3
+        },
+        {
+          "aspect": "thaumaturge:ignis",
+          "amount": 1
+        },
+        {
+          "aspect": "thaumaturge:aer",
+          "amount": 2
+        }
+      ]
     }
   }
 }

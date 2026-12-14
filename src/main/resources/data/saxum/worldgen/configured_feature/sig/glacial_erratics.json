@@ -1,0 +1,59 @@
+{
+  "type": "saxum:landform",
+  "config": {
+    "shape": "erratic",
+    "block": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "saxum:lustrine"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "saxum:hearthrock"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "saxum:shinite"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "saxum:ashveil"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "saxum:cretite"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "saxum:guttalite"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 3
+    },
+    "accent_chance": 0.25,
+    "accent": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:moss_block"
+      }
+    }
+  }
+}

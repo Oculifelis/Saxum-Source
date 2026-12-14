@@ -13,6 +13,7 @@ import com.oculifelis.saxum.world.PipeFeature;
 import com.oculifelis.saxum.world.SpireFeature;
 import com.oculifelis.saxum.world.ColumnFieldFeature;
 import com.oculifelis.saxum.world.LandformFeature;
+import com.oculifelis.saxum.world.GeyserFeature;
 import com.oculifelis.saxum.world.CurtainFeature;
 import com.oculifelis.saxum.world.RaftFeature;
 import com.oculifelis.saxum.world.PoolFeature;
@@ -71,6 +72,8 @@ public final class SaxumRegistries {
             FEATURES.register("column_field", () -> new ColumnFieldFeature(ColumnFieldFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, LandformFeature> LANDFORM =
             FEATURES.register("landform", () -> new LandformFeature(LandformFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, GeyserFeature> GEYSER =
+            FEATURES.register("geyser", () -> new GeyserFeature(net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration.CODEC));
     public static final DeferredHolder<Feature<?>, com.oculifelis.saxum.world.LavaTubeFeature> LAVA_TUBE =
             FEATURES.register("lava_tube", () -> new com.oculifelis.saxum.world.LavaTubeFeature(com.oculifelis.saxum.world.LavaTubeFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, com.oculifelis.saxum.world.CrystalSpearFeature> CRYSTAL_SPEAR =

@@ -1,0 +1,6 @@
+- Added natural arches of Shinite in the Green Scar and of chalk along Chalk Downs shores
+- Added glacial erratics, boulders of rock from other provinces, on the Old Shield
+- Added a prospecting hammer line that names the province a rock comes from
+- Added gem chandeliers in olivine, garnet, pyrite and amethyst
+- Added gem wall sconces in each gem
+- Added geysers in the Ash Fields that erupt and throw players and mobs into the air

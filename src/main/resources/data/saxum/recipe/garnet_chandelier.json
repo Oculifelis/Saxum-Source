@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "gem_lighting"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "giant_crystals"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "pattern": [
+    " C ",
+    "GLG",
+    "P P"
+  ],
+  "key": {
+    "C": "minecraft:iron_chain",
+    "G": "minecraft:gold_ingot",
+    "L": "saxum:garnet_lantern",
+    "P": "saxum:garnet_crystal_point"
+  },
+  "result": {
+    "count": 1,
+    "id": "saxum:garnet_chandelier"
+  }
+}

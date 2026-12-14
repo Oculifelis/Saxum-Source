@@ -2526,6 +2526,135 @@
     {
       "id": "saxum:amethyst_vein_bricks",
       "required": false
+    },
+    {
+      "id": "saxum:olivine_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_sconce",
+      "required": false
+    },
+    "saxum:geyser_vent",
+    {
+      "id": "saxum:olivine_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:olivine_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:garnet_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:pyrite_sconce",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_chandelier",
+      "required": false
+    },
+    {
+      "id": "saxum:amethyst_sconce",
+      "required": false
     }
   ]
 }

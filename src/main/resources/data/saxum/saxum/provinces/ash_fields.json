@@ -39,7 +39,8 @@
     "saxum:sig/ashveil_tafoni",
     "saxum:sig/pumice_rafts",
     "saxum:sig/terracite_terraces",
-    "saxum:sig/spring_cones"
+    "saxum:sig/spring_cones",
+    "saxum:sig/geysers"
   ],
   "boulder_chance": 0.08,
   "boulder_block": "saxum:ashveil",

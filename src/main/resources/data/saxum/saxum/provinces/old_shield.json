@@ -34,7 +34,8 @@
     "saxum:sig/garnet_schist",
     "saxum:sig/lodestone_outcrops",
     "saxum:sig/gneiss_scree",
-    "saxum:sig/exfoliation_domes"
+    "saxum:sig/exfoliation_domes",
+    "saxum:sig/glacial_erratics"
   ],
   "boulder_chance": 0.14,
   "boulder_block": "saxum:vittalite"

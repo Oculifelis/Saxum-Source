@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "gem_lighting"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "decorations",
+  "pattern": [
+    " C ",
+    "GLG",
+    "P P"
+  ],
+  "key": {
+    "C": "minecraft:iron_chain",
+    "G": "minecraft:gold_ingot",
+    "L": "saxum:amethyst_lantern",
+    "P": "minecraft:amethyst_shard"
+  },
+  "result": {
+    "count": 1,
+    "id": "saxum:amethyst_chandelier"
+  }
+}

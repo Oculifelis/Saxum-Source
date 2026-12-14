@@ -1,6 +1,7 @@
 {
   "values": [
     "minecraft:magma_block",
-    "saxum:steam_vent"
+    "saxum:steam_vent",
+    "saxum:geyser_vent"
   ]
 }

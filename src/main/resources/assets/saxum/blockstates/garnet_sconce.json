@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "saxum:block/garnet_sconce"
+    },
+    "facing=east": {
+      "model": "saxum:block/garnet_sconce",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "saxum:block/garnet_sconce",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "saxum:block/garnet_sconce",
+      "y": 270
+    }
+  }
+}

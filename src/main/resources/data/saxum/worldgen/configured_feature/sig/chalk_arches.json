@@ -1,0 +1,30 @@
+{
+  "type": "saxum:landform",
+  "config": {
+    "shape": "arch",
+    "block": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:cretite"
+      }
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 4,
+      "max_inclusive": 8
+    },
+    "accent_chance": 0.15,
+    "depth": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 5,
+      "max_inclusive": 10
+    },
+    "accent": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:mossy_cretite_cobble"
+      }
+    },
+    "coast": true
+  }
+}

@@ -14,6 +14,9 @@ import com.oculifelis.saxum.block.GlintRockBlock;
 import com.oculifelis.saxum.block.NataliteBlock;
 import com.oculifelis.saxum.block.BitumiteBlock;
 import com.oculifelis.saxum.block.SteamVentBlock;
+import com.oculifelis.saxum.block.GeyserVentBlock;
+import com.oculifelis.saxum.block.GemChandelierBlock;
+import com.oculifelis.saxum.block.GemSconceBlock;
 import com.oculifelis.saxum.block.GrilleBlock;
 import com.oculifelis.saxum.block.HexColumnBlock;
 import com.oculifelis.saxum.block.InlayBlock;
@@ -312,6 +315,10 @@ public final class SaxumBlocks {
         ROCK_BLOCKS.put("steam_vent",BLOCKS.registerBlock("steam_vent", SteamVentBlock::new, () -> BlockBehaviour.Properties.of()
                 .mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
                 .strength(2.5F, 6.0F).sound(SoundType.BASALT)));
+        // Ash Fields geyser mouth (0.8.0): erupts every thirty seconds; placed by the geyser formation.
+        ROCK_BLOCKS.put("geyser_vent", BLOCKS.registerBlock("geyser_vent", GeyserVentBlock::new, () -> BlockBehaviour.Properties.of()
+                .mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
+                .strength(2.5F, 6.0F).sound(SoundType.CALCITE).randomTicks()));
         if (SaxumConfig.on(Group.CRYSTALS)) ROCK_BLOCKS.put("quartz_cluster", BLOCKS.registerBlock("quartz_cluster", p -> new AmethystClusterBlock(7.0F, 3.0F, p),
                 () -> clusterProps(MapColor.QUARTZ)));
         if (SaxumConfig.on(Group.CRYSTALS)) ROCK_BLOCKS.put("calcite_cluster", BLOCKS.registerBlock("calcite_cluster", p -> new AmethystClusterBlock(5.0F, 3.0F, p),
@@ -377,6 +384,11 @@ public final class SaxumBlocks {
                     () -> glassProps(color)));
             ROCK_BLOCKS.put(gem + "_stained_glass_pane", BLOCKS.registerBlock(gem + "_stained_glass_pane", IronBarsBlock::new,
                     () -> glassProps(color)));
+            // gold chandelier and wall sconce holding the gem's crystals (0.8.0)
+            ROCK_BLOCKS.put(gem + "_chandelier", BLOCKS.registerBlock(gem + "_chandelier", GemChandelierBlock::new,
+                    () -> fixtureProps()));
+            ROCK_BLOCKS.put(gem + "_sconce", BLOCKS.registerBlock(gem + "_sconce", GemSconceBlock::new,
+                    () -> fixtureProps()));
         }
         ROCK_BLOCKS.put("pitchblende", BLOCKS.registerBlock("pitchblende", Block::new, () -> BlockBehaviour.Properties.of()
                 .mapColor(MapColor.COLOR_BLACK).requiresCorrectToolForDrops().strength(4.0F, 6.0F).sound(SoundType.DEEPSLATE)
@@ -412,6 +424,12 @@ public final class SaxumBlocks {
                 .noOcclusion().instrument(NoteBlockInstrument.HAT).isValidSpawn((st, l, ps, t) -> false)
                 .isRedstoneConductor((st, l, ps) -> false).isSuffocating((st, l, ps) -> false)
                 .isViewBlocking((st, l, ps) -> false);
+    }
+
+    /** Gold chandeliers and sconces: hang like lanterns, full light, drop when their support goes. */
+    private static BlockBehaviour.Properties fixtureProps() {
+        return BlockBehaviour.Properties.of().mapColor(MapColor.GOLD).strength(3.5F).sound(SoundType.LANTERN)
+                .lightLevel(st -> 15).noOcclusion().pushReaction(PushReaction.DESTROY);
     }
 
     private static BlockBehaviour.Properties lampProps(MapColor color, int light) {
