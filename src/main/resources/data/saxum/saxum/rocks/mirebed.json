@@ -24,7 +24,17 @@
     "saxum:polished_mirebed_wall",
     "saxum:mirebed_brick_stairs",
     "saxum:mirebed_brick_slab",
-    "saxum:mirebed_brick_wall"
+    "saxum:mirebed_brick_wall",
+    "saxum:mirebed_column",
+    "saxum:mirebed_flared_column",
+    "saxum:mirebed_spire",
+    "saxum:mirebed_hex_column",
+    "saxum:mirebed_keystone",
+    "saxum:large_mirebed_bricks",
+    "saxum:mirebed_herringbone",
+    "saxum:mirebed_inlay",
+    "saxum:mirebed_grille",
+    "saxum:mirebed_frieze"
   ],
   "kind": "saxum.kind.sedimentary",
   "traits": [

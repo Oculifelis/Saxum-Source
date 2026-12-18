@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "uranium"
+    }
+  ],
   "type": "saxum:uranium_glass",
   "config": {
     "ore": {

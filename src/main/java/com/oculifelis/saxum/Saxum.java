@@ -19,12 +19,17 @@ public final class Saxum {
     public Saxum(IEventBus bus, ModContainer container) {
         SaxumConfig.register(bus, container);
         SaxumRegistries.register(bus);
+        com.oculifelis.saxum.registry.SaxumLodes.register(bus);
+        // the Crystal Vaults biome is placed only while its geodes and crystals are on
+        com.fundamentum.biome.BiomeSlices.registerToggle(id("crystal_vaults"),
+                () -> SaxumConfig.on(SaxumConfig.Group.GEODES) && SaxumConfig.on(SaxumConfig.Group.CRYSTALS));
         bus.addListener((net.neoforged.neoforge.event.BlockEntityTypeAddBlocksEvent e) ->
                 e.modify(net.minecraft.world.level.block.entity.BlockEntityType.BRUSHABLE_BLOCK,
                         com.oculifelis.saxum.registry.SaxumBlocks.GUTTALITE_FOSSIL.get()));
         NeoForge.EVENT_BUS.addListener(SaxumData::onReload);
         NeoForge.EVENT_BUS.addListener(SaxumEvents::onPickup);
         NeoForge.EVENT_BUS.addListener(SaxumEvents::onSpawnCheck);
+        NeoForge.EVENT_BUS.addListener(com.oculifelis.saxum.block.GeyserVentBlock::onFall);
     }
 
     public static Identifier id(String path) {

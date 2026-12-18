@@ -100,8 +100,9 @@ public class LichenBlock extends Block {
     @Override
     protected void onPlace(BlockState state, net.minecraft.world.level.Level level, BlockPos pos, BlockState oldState, boolean movedByPiston) {
         super.onPlace(state, level, pos, oldState, movedByPiston);
-        int t = tile(pos, state.getValue(FACING));
-        if (state.getValue(TILE) != t) level.setBlock(pos, state.setValue(TILE, t), net.minecraft.world.level.block.Block.UPDATE_CLIENTS);
+        if (level.isClientSide()) return;
+        BlockState want = connect(level, pos, state.getValue(FACING));
+        if (state != want) level.setBlock(pos, want, Block.UPDATE_CLIENTS);
     }
 
     @Override

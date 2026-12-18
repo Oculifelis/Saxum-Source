@@ -31,8 +31,8 @@ public class RaftFeature extends Feature<RaftFeature.Config> {
         WorldGenLevel level = ctx.level();
         RandomSource random = ctx.random();
         BlockPos o = ctx.origin();
-        int surface = level.getHeight(Heightmap.Types.WORLD_SURFACE_WG, o.getX(), o.getZ());
-        if (surface <= level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ())) return false;
+        int surface = SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, o.getX(), o.getZ());
+        if (surface <= SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ())) return false;
         int y = surface - 1;
         int r = ctx.config().radius().sample(random);
         int n = 0;

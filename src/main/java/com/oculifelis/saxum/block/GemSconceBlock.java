@@ -12,17 +12,23 @@ import net.minecraft.world.level.ScheduledTickAccess;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.HorizontalDirectionalBlock;
+import net.minecraft.world.level.block.SimpleWaterloggedBlock;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.BooleanProperty;
+import net.minecraft.world.level.material.FluidState;
+import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
-import org.jetbrains.annotations.Nullable;
+import org.jspecify.annotations.Nullable;
 
 /**
  * A gold wall sconce holding one gem crystal. {@link #FACING} points away from the wall it hangs on; it needs a sturdy
  * face there and drops as an item once that wall is gone.
  */
-public class GemSconceBlock extends HorizontalDirectionalBlock {
+public class GemSconceBlock extends HorizontalDirectionalBlock implements SimpleWaterloggedBlock {
+    public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
     public static final MapCodec<GemSconceBlock> CODEC = simpleCodec(GemSconceBlock::new);
     private static final Map<Direction, VoxelShape> SHAPES = Map.of(
             Direction.NORTH, Block.box(5, 4, 8, 11, 14, 16),
@@ -32,7 +38,7 @@ public class GemSconceBlock extends HorizontalDirectionalBlock {
 
     public GemSconceBlock(Properties properties) {
         super(properties);
-        registerDefaultState(stateDefinition.any().setValue(FACING, Direction.NORTH));
+        registerDefaultState(stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(WATERLOGGED, false));
     }
 
     @Override
@@ -42,7 +48,7 @@ public class GemSconceBlock extends HorizontalDirectionalBlock {
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(FACING);
+        builder.add(FACING, WATERLOGGED);
     }
 
     @Override
@@ -59,9 +65,10 @@ public class GemSconceBlock extends HorizontalDirectionalBlock {
 
     @Override
     public @Nullable BlockState getStateForPlacement(BlockPlaceContext context) {
+        boolean water = context.getLevel().getFluidState(context.getClickedPos()).is(Fluids.WATER);
         for (Direction d : context.getNearestLookingDirections()) {
             if (d.getAxis().isVertical()) continue;
-            BlockState s = defaultBlockState().setValue(FACING, d.getOpposite());
+            BlockState s = defaultBlockState().setValue(FACING, d.getOpposite()).setValue(WATERLOGGED, water);
             if (s.canSurvive(context.getLevel(), context.getClickedPos())) return s;
         }
         return null;
@@ -70,7 +77,13 @@ public class GemSconceBlock extends HorizontalDirectionalBlock {
     @Override
     protected BlockState updateShape(BlockState state, LevelReader level, ScheduledTickAccess ticks, BlockPos pos,
                                      Direction dir, BlockPos neighbourPos, BlockState neighbourState, RandomSource random) {
+        if (state.getValue(WATERLOGGED)) ticks.scheduleTick(pos, Fluids.WATER, Fluids.WATER.getTickDelay(level));
         if (dir == state.getValue(FACING).getOpposite() && !state.canSurvive(level, pos)) return Blocks.AIR.defaultBlockState();
         return super.updateShape(state, level, ticks, pos, dir, neighbourPos, neighbourState, random);
+    }
+
+    @Override
+    protected FluidState getFluidState(BlockState state) {
+        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
     }
 }

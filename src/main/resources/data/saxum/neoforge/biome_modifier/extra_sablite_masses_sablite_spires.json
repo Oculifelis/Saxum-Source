@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "landforms"
+    }
+  ],
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": [
+    "saxum:sig/sablite_spires"
+  ],
+  "step": "underground_decoration"
+}

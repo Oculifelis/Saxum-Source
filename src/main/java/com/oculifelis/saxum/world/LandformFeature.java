@@ -71,8 +71,8 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
     public boolean place(FeaturePlaceContext<Config> ctx) {
         WorldGenLevel level = ctx.level();
         BlockPos o = ctx.origin();
-        int ground = height(level, Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ());
-        if (ground != height(level, Heightmap.Types.WORLD_SURFACE_WG, o.getX(), o.getZ())) return false;
+        int ground = SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ());
+        if (ground != SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, o.getX(), o.getZ())) return false;
         if (!level.getBlockState(new BlockPos(o.getX(), ground - 1, o.getZ())).isSolidRender()) return false;
         Config c = ctx.config();
         RandomSource random = ctx.random();
@@ -89,11 +89,11 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
     }
 
     private static int groundAt(WorldGenLevel level, int x, int z) {
-        return height(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z);
+        return SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z);
     }
 
     private static boolean blocked(WorldGenLevel level, BlockPos p) {
-        return level.isOutsideBuildHeight(p) || level.getBlockState(p).hasBlockEntity();
+        return SaxumWorld.locked(level, p);
     }
 
     /** Wobbly outline: the radius each way round, from two low sine harmonics. */
@@ -196,7 +196,7 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
 
     /** Air with open sky above it belongs to the sinkhole; air under rock is a cave. */
     private static boolean insideCarve(WorldGenLevel level, BlockPos q) {
-        return q.getY() >= height(level, Heightmap.Types.WORLD_SURFACE_WG, q.getX(), q.getZ());
+        return q.getY() >= SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, q.getX(), q.getZ());
     }
 
     // ---------------------------------------------------------------- pavement
@@ -215,7 +215,7 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
                 if (d > rim(r, (float) Mth.atan2(dz, dx), p1, p2)) continue;
                 int x = cx + dx, z = cz + dz;
                 int top = groundAt(level, x, z);
-                if (Math.abs(top - ground) > 1 || top != height(level, Heightmap.Types.WORLD_SURFACE_WG, x, z) && top != ground) continue;
+                if (Math.abs(top - ground) > 1 || top != SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, x, z) && top != ground) continue;
                 int y = ground - 1;
                 // Clints are long blocks; joints run straight one way and staggered the other.
                 int a = alongX ? dx : dz, b = alongX ? dz : dx;
@@ -286,7 +286,7 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
                 int x = cx + down.getStepX() * along + down.getClockWise().getStepX() * side;
                 int z = cz + down.getStepZ() * along + down.getClockWise().getStepZ() * side;
                 int top = groundAt(level, x, z);
-                if (top != height(level, Heightmap.Types.WORLD_SURFACE_WG, x, z)) continue;
+                if (top != SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, x, z)) continue;
                 m.set(x, top - 1, z);
                 if (blocked(level, m) || !level.getBlockState(m).isSolidRender()) continue;
                 level.setBlock(m, c.block().getState(level, random, m), 2);
@@ -475,7 +475,8 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
             float a = k * Mth.TWO_PI / 16;
             for (int d = from; d <= to; d += 2) {
                 int x = cx + Math.round(Mth.cos(a) * d), z = cz + Math.round(Mth.sin(a) * d);
-                if (height(level, Heightmap.Types.WORLD_SURFACE_WG, x, z) > height(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z) + 1)
+                if (!SaxumWorld.reachable(level, x, z)) continue;   // past the generating region
+                if (SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, x, z) > SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z) + 1)
                     return true;
             }
         }
@@ -557,16 +558,6 @@ public class LandformFeature extends Feature<LandformFeature.Config> {
             }
         }
         return true;
-    }
-
-    /**
-     * The worldgen heightmaps only exist while a chunk generates; a finished chunk (a feature placed by command)
-     * keeps the final ones instead.
-     */
-    private static int height(WorldGenLevel level, Heightmap.Types wg, int x, int z) {
-        boolean done = level.getChunk(x >> 4, z >> 4) instanceof net.minecraft.world.level.chunk.LevelChunk;
-        Heightmap.Types t = !done ? wg : wg == Heightmap.Types.OCEAN_FLOOR_WG ? Heightmap.Types.OCEAN_FLOOR : Heightmap.Types.WORLD_SURFACE;
-        return level.getHeight(t, x, z);
     }
 
 }

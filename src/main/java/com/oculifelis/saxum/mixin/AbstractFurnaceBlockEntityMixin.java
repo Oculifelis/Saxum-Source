@@ -44,11 +44,16 @@ public abstract class AbstractFurnaceBlockEntityMixin {
             }
             saxum$bonus = best;
         }
-        if (saxum$bonus <= 0 || litTimeRemaining <= 0 || cookingTimer <= 0 || cookingTimer >= cookingTotalTime - 1) return;
+        if (saxum$bonus <= 0) {
+            saxum$extra = 0;
+            return;
+        }
+        if (litTimeRemaining <= 0 || cookingTimer <= 0 || cookingTimer >= cookingTotalTime - 1) return;
         saxum$extra += saxum$bonus;
-        if (saxum$extra >= 1.0F) {
-            saxum$extra -= 1.0F;
-            cookingTimer++;
+        int whole = (int) saxum$extra;
+        if (whole > 0) {
+            saxum$extra -= whole;
+            cookingTimer = Math.min(cookingTotalTime - 1, cookingTimer + whole);
         }
     }
 }

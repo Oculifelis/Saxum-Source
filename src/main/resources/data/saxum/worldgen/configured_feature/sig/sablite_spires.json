@@ -1,0 +1,124 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "landforms"
+    }
+  ],
+  "type": "saxum:sablite_pinnacle",
+  "config": {
+    "body": {
+      "Name": "saxum:sablite"
+    },
+    "sizes": [
+      {
+        "weight": 30,
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 4,
+          "max_inclusive": 8
+        },
+        "radius": 1,
+        "twin_chance": 0.35
+      },
+      {
+        "weight": 28,
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 10,
+          "max_inclusive": 18
+        },
+        "radius": 2
+      },
+      {
+        "weight": 12,
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 16,
+          "max_inclusive": 24
+        },
+        "radius": 2,
+        "taper": 0.9
+      },
+      {
+        "weight": 10,
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 10,
+          "max_inclusive": 16
+        },
+        "radius": 3,
+        "taper": 0.6,
+        "twin_chance": 0.25
+      },
+      {
+        "weight": 9,
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 20,
+          "max_inclusive": 32
+        },
+        "radius": 3,
+        "needles": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 2,
+          "max_inclusive": 4
+        }
+      },
+      {
+        "weight": 3,
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 30,
+          "max_inclusive": 42
+        },
+        "radius": 4,
+        "taper": 0.88,
+        "needles": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 3,
+          "max_inclusive": 5
+        }
+      }
+    ],
+    "veins": {
+      "ore": {
+        "Name": "minecraft:nether_gold_ore"
+      },
+      "crossing": {
+        "Name": "minecraft:gilded_blackstone"
+      },
+      "accent": {
+        "Name": "minecraft:nether_quartz_ore"
+      },
+      "accent_chance": 0.3,
+      "base": 1,
+      "per_radius": 1.0,
+      "branch_chance": 0.35,
+      "swell_chance": 0.15,
+      "ring_chance": 0.35
+    },
+    "skirt": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "minecraft:basalt",
+            "Properties": {
+              "axis": "y"
+            }
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "minecraft:blackstone"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "skirt_width": 3,
+    "max_reach": 13
+  }
+}

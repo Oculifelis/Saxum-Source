@@ -6,17 +6,22 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.decoration.ArmorStand;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
+import net.neoforged.neoforge.event.entity.living.LivingFallEvent;
 
 /**
  * The mouth of an Ash Fields geyser. It erupts for three seconds of every thirty, throwing anything in the column above
- * it high into the air, and steams lightly in between. A solid block over the mouth stops it. Each vent keeps its own
- * timing from its position, so neighbouring geysers go off at different times.
+ * it high into the air, and steams lightly in between. A solid block over the mouth stops it, and a solid block higher
+ * up ends the column there. Only living things are thrown (no armor stands, boats, minecarts or items), and the first
+ * landing after a throw does no fall damage. Each vent keeps its own timing from its position, so neighbouring geysers
+ * go off at different times.
  */
 public class GeyserVentBlock extends Block {
     public static final int CYCLE = 600;
@@ -25,6 +30,10 @@ public class GeyserVentBlock extends Block {
     public static final double COLUMN = 12.0;
     public static final double PEAK = 18.0;
     private static final int STEP = 2;
+    /** Game time of the last throw, kept on the thrown entity until it lands. */
+    private static final String THROWN = "saxum_geyser_thrown";
+    /** A landing this long after a throw no longer counts as the throw's landing. */
+    private static final long LANDING_WINDOW = 200;
 
     public GeyserVentBlock(Properties properties) {
         super(properties);
@@ -45,6 +54,21 @@ public class GeyserVentBlock extends Block {
         return !level.getBlockState(up).isCollisionShapeFullBlock(level, up);
     }
 
+    /** How far the column reaches above the mouth: up to {@link #COLUMN}, ending under the first full solid block. */
+    public static double column(BlockGetter level, BlockPos pos) {
+        BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();
+        for (int dy = 2; dy <= (int) COLUMN; dy++) {
+            m.setWithOffset(pos, 0, dy, 0);
+            if (level.getBlockState(m).isCollisionShapeFullBlock(level, m)) return dy - 1;
+        }
+        return COLUMN;
+    }
+
+    /** Living things ride the geyser; armor stands, boats, minecarts, items and spectators do not. */
+    public static boolean throwable(Entity e) {
+        return e instanceof LivingEntity && !(e instanceof ArmorStand) && !e.isSpectator() && !e.noPhysics;
+    }
+
     /** Upward speed that carries something at {@code height} above the mouth to about {@link #PEAK}. */
     public static double lift(double height) {
         return Math.sqrt(2 * 0.08 * Math.max(1.0, PEAK - height)) * 1.12;
@@ -57,6 +81,17 @@ public class GeyserVentBlock extends Block {
         e.setDeltaMovement(v.x * 0.5, up, v.z * 0.5);
         e.hurtMarked = true;
         e.resetFallDistance();
+        e.getPersistentData().putLong(THROWN, e.level().getGameTime());
+    }
+
+    /** The first landing after a throw does no fall damage. */
+    public static void onFall(LivingFallEvent event) {
+        LivingEntity e = event.getEntity();
+        var data = e.getPersistentData();
+        if (!data.contains(THROWN)) return;
+        long thrown = data.getLongOr(THROWN, 0L);
+        data.remove(THROWN);
+        if (e.level().getGameTime() - thrown <= LANDING_WINDOW) event.setDamageMultiplier(0.0F);
     }
 
     @Override
@@ -82,15 +117,16 @@ public class GeyserVentBlock extends Block {
 
     private static void erupt(ServerLevel level, BlockPos pos, RandomSource random) {
         double base = pos.getY() + 1.0;
-        AABB column = new AABB(pos.getX() - 0.15, base, pos.getZ() - 0.15, pos.getX() + 1.15, base + COLUMN, pos.getZ() + 1.15);
-        for (Entity e : level.getEntities((Entity) null, column, e -> !e.isSpectator() && !e.noPhysics)) {
+        double height = column(level, pos);
+        AABB column = new AABB(pos.getX() - 0.15, base, pos.getZ() - 0.15, pos.getX() + 1.15, base + height, pos.getZ() + 1.15);
+        for (Entity e : level.getEntities((Entity) null, column, GeyserVentBlock::throwable)) {
             launch(e, e.getY() - base);
         }
         double x = pos.getX() + 0.5;
         double z = pos.getZ() + 0.5;
         level.sendParticles(ParticleTypes.SPLASH, x, base + 0.2, z, 12, 0.2, 0.1, 0.2, 0.4);
         for (int i = 0; i < 4; i++) {
-            double y = base + random.nextDouble() * COLUMN;
+            double y = base + random.nextDouble() * height;
             level.sendParticles(ParticleTypes.CLOUD, x, y, z, 2, 0.18, 0.4, 0.18, 0.04);
             level.sendParticles(ParticleTypes.FALLING_WATER, x, y, z, 2, 0.45, 0.4, 0.45, 0.0);
         }

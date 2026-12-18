@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "province": "saxum:ash_fields",
+  "features": [
+    "saxum:lode/ash_fields_gold"
+  ]
+}

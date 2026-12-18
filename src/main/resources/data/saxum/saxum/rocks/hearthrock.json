@@ -24,7 +24,17 @@
     "saxum:polished_hearthrock_wall",
     "saxum:hearthrock_brick_stairs",
     "saxum:hearthrock_brick_slab",
-    "saxum:hearthrock_brick_wall"
+    "saxum:hearthrock_brick_wall",
+    "saxum:hearthrock_column",
+    "saxum:hearthrock_flared_column",
+    "saxum:hearthrock_spire",
+    "saxum:hearthrock_hex_column",
+    "saxum:hearthrock_keystone",
+    "saxum:large_hearthrock_bricks",
+    "saxum:hearthrock_herringbone",
+    "saxum:hearthrock_inlay",
+    "saxum:hearthrock_grille",
+    "saxum:hearthrock_frieze"
   ],
   "kind": "saxum.kind.igneous",
   "traits": [

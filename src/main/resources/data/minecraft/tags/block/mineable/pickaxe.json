@@ -2655,6 +2655,22 @@
     {
       "id": "saxum:amethyst_sconce",
       "required": false
-    }
+    },
+    "saxum:ammonite_fossil",
+    "saxum:trilobite_fossil",
+    "saxum:fern_fossil",
+    "saxum:fish_fossil",
+    "saxum:crinoid_fossil",
+    "saxum:sea_urchin_fossil",
+    "saxum:shark_tooth",
+    "saxum:amber_insect",
+    "saxum:raptor_claw",
+    "saxum:mammoth_tusk",
+    "saxum:nautilus_fossil",
+    "saxum:belemnite_fossil",
+    "saxum:coral_fossil",
+    "saxum:ginkgo_fossil",
+    "saxum:sand_dollar_fossil",
+    "saxum:dinosaur_egg_fossil"
   ]
 }

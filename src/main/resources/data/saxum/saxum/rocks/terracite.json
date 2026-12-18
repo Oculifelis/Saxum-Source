@@ -24,7 +24,17 @@
     "saxum:polished_terracite_wall",
     "saxum:terracite_brick_stairs",
     "saxum:terracite_brick_slab",
-    "saxum:terracite_brick_wall"
+    "saxum:terracite_brick_wall",
+    "saxum:terracite_column",
+    "saxum:terracite_flared_column",
+    "saxum:terracite_spire",
+    "saxum:terracite_hex_column",
+    "saxum:terracite_keystone",
+    "saxum:large_terracite_bricks",
+    "saxum:terracite_herringbone",
+    "saxum:terracite_inlay",
+    "saxum:terracite_grille",
+    "saxum:terracite_frieze"
   ],
   "kind": "saxum.kind.sedimentary",
   "traits": [

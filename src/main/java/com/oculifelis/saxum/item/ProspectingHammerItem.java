@@ -57,6 +57,7 @@ public class ProspectingHammerItem extends Item {
         BlockPos pos = ctx.getClickedPos();
         BlockState state = level.getBlockState(pos);
         if (player.isShiftKeyDown() && tryChisel(level, pos, state, player)) {
+            if (level.getBlockState(pos) != state) ctx.getItemInHand().hurtAndBreak(1, player, ctx.getHand());
             return InteractionResult.SUCCESS_SERVER;
         }
         if (player.getCooldowns().isOnCooldown(ctx.getItemInHand())) return InteractionResult.PASS;
@@ -66,7 +67,7 @@ public class ProspectingHammerItem extends Item {
         return InteractionResult.SUCCESS_SERVER;
     }
 
-    /** Turns a polished rock into its chiseled form once that rock's journal page is full. */
+    /** Turns a polished rock into its chiseled form once that rock's journal page is full. The caller takes the durability. */
     public static boolean tryChisel(ServerLevel level, BlockPos pos, BlockState state, Player player) {
         Identifier id = BuiltInRegistries.BLOCK.getKey(state.getBlock());
         if (!id.getNamespace().equals(Saxum.MODID) || !id.getPath().startsWith("polished_")) return false;

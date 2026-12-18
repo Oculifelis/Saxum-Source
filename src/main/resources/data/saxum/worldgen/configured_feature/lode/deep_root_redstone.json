@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "type": "saxum:lode",
+  "config": {
+    "host": {
+      "predicate_type": "minecraft:block_match",
+      "block": "saxum:hearthrock"
+    },
+    "ore": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:redstone_ore"
+      }
+    },
+    "deep_ore": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:deepslate_redstone_ore"
+      }
+    },
+    "ore_chance": 0.7,
+    "gangue": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:lustrine"
+      }
+    },
+    "gangue_chance": 0.6,
+    "salt": 5,
+    "shape": {
+      "spacing": 64,
+      "min_length": 20,
+      "max_length": 60,
+      "min_thickness": 2.0,
+      "max_thickness": 4.0,
+      "chance": 0.45,
+      "min_y": -62,
+      "max_y": 8
+    }
+  }
+}

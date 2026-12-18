@@ -122,6 +122,10 @@ public final class SaxumGameTests {
         TESTS.put("config_groups", new Test(SaxumGameTests::configGroups, 20));
         TESTS.put("geyser_lift", new Test(SaxumGameTests::geyserLift, 40));
         TESTS.put("chandelier_drops", new Test(SaxumGameTests::chandelierDrops, 40));
+        TESTS.put("hoodoo_heights", new Test(SaxumGameTests::hoodooHeights, 20));
+        TESTS.put("sea_stack_heights", new Test(SaxumGameTests::seaStackHeights, 20));
+        TESTS.put("spire_deep_floor", new Test(SaxumGameTests::spireDeepFloor, 20));
+        if (metallurgy()) TESTS.put("metallurgy_flux", new Test(SaxumGameTests::metallurgyFlux, 1600));
     }
 
     private SaxumGameTests() {}
@@ -148,6 +152,191 @@ public final class SaxumGameTests {
         return FakePlayerFactory.get(h.getLevel(), new GameProfile(UUID.nameUUIDFromBytes(name.getBytes()), name));
     }
 
+    private static boolean metallurgy() {
+        return net.neoforged.fml.ModList.get().isLoaded("metallurgy");
+    }
+
+    private static int metallurgyProgress(net.minecraft.world.Container machine) {
+        try {
+            return machine.getClass().getField("progress").getInt(machine);
+        } catch (ReflectiveOperationException e) {
+            throw new IllegalStateException("Metallurgy machine has no progress field", e);
+        }
+    }
+
+    /**
+     * Runs only with Metallurgy installed. Three alloyers make bronze (three copper and one tin give four bronze).
+     * One stands on Cretite, a fluxing rock, and must give one extra ingot on every fourth batch. One stands on plain
+     * ground and gives exactly four per batch. The third stands on Cretite and has its copper taken out shortly before
+     * each batch would end, by both ways a player can take it; its output must never grow.
+     */
+    private static void metallurgyFlux(GameTestHelper h) {
+        Block alloyer = BuiltInRegistries.BLOCK.getOptional(Identifier.fromNamespaceAndPath("metallurgy", "alloyer"))
+                .orElseThrow(() -> h.assertionException("metallurgy:alloyer missing"));
+        Item tin = BuiltInRegistries.ITEM.getOptional(Identifier.fromNamespaceAndPath("metallurgy", "tin_ingot"))
+                .orElseThrow(() -> h.assertionException("metallurgy:tin_ingot missing"));
+        Item bronze = BuiltInRegistries.ITEM.getOptional(Identifier.fromNamespaceAndPath("metallurgy", "bronze_ingot"))
+                .orElseThrow(() -> h.assertionException("metallurgy:bronze_ingot missing"));
+        BlockPos flux = new BlockPos(2, 2, 2), plain = new BlockPos(6, 2, 2), taken = new BlockPos(2, 2, 6);
+        BlockPos[] at = {flux, plain, taken};
+        for (BlockPos p : at) {
+            h.setBlock(p.below(), p == plain ? Blocks.STONE.defaultBlockState() : block("cretite").defaultBlockState());
+            h.setBlock(p, alloyer);
+        }
+        net.minecraft.world.Container[] m = new net.minecraft.world.Container[3];
+        for (int i = 0; i < 3; i++) {
+            if (!(h.getBlockEntity(at[i], net.minecraft.world.level.block.entity.BlockEntity.class) instanceof net.minecraft.world.Container c))
+                throw h.assertionException("alloyer has no container");
+            m[i] = c;
+            c.setItem(0, new ItemStack(Items.COPPER_INGOT, 48));
+            c.setItem(1, new ItemStack(tin, 16));
+            c.setItem(2, new ItemStack(Items.COAL, 8));
+        }
+        m[2].setItem(3, new ItemStack(bronze, 10));
+        int[] batches = new int[2];
+        int[] lastIn = {48, 48};
+        int[] cuts = {0};
+        h.onEachTick(() -> {
+            for (int i = 0; i < 2; i++) {
+                int in = m[i].getItem(0).getCount();
+                if (in < lastIn[i]) batches[i]++;
+                lastIn[i] = in;
+            }
+            net.minecraft.world.Container t = m[2];
+            if (t.getItem(0).isEmpty()) {
+                t.setItem(0, new ItemStack(Items.COPPER_INGOT, 48));
+            } else if (metallurgyProgress(t) >= 128) {
+                // A player's click goes through removeItem, which leaves progress alone; setItem resets it.
+                if (cuts[0] % 2 == 0) t.removeItem(0, 64);
+                else t.setItem(0, ItemStack.EMPTY);
+                cuts[0]++;
+            }
+        });
+        h.succeedWhen(() -> {
+            if (batches[0] < 5 || batches[1] < 5 || cuts[0] < 6) throw h.assertionException("still running");
+            int plainOut = m[1].getItem(3).getCount(), fluxOut = m[0].getItem(3).getCount(), takenOut = m[2].getItem(3).getCount();
+            if (plainOut != batches[1] * 4) throw h.assertionException("plain alloyer gave " + plainOut + " for " + batches[1] + " batches");
+            if (fluxOut != batches[0] * 4 + batches[0] / 4)
+                throw h.assertionException("fluxed alloyer gave " + fluxOut + " for " + batches[0] + " batches");
+            if (takenOut != 10) throw h.assertionException("emptied alloyer output grew to " + takenOut + " after " + cuts[0] + " cuts");
+            com.mojang.logging.LogUtils.getLogger().info("Metallurgy flux check: plain {} batches -> {}, fluxed {} batches -> {}, emptied {} times -> {}",
+                    batches[1], plainOut, batches[0], fluxOut, cuts[0], takenOut);
+        });
+    }
+
+    /**
+     * A pad of built ground well away from the test grid, on finished chunks the level hands out, so the hoodoo, sea
+     * stack and spire features read the real heightmaps there. Clears the box, lays stone under {@code groundY} and
+     * returns the centre column at ground level.
+     */
+    private static BlockPos pad(GameTestHelper h, int index, int groundY, int half, int airAbove) {
+        ServerLevel level = h.getLevel();
+        BlockPos o = h.absolutePos(BlockPos.ZERO);
+        int cx = o.getX() + 3000 + index * 48, cz = o.getZ() + 3000;
+        for (int x = (cx - half - 16) >> 4; x <= (cx + half + 16) >> 4; x++)
+            for (int z = (cz - half - 16) >> 4; z <= (cz + half + 16) >> 4; z++) level.getChunk(x, z);
+        BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();
+        for (int x = cx - half; x <= cx + half; x++) for (int z = cz - half; z <= cz + half; z++) {
+            for (int y = groundY - 4; y < groundY; y++) level.setBlock(m.set(x, y, z), Blocks.STONE.defaultBlockState(), 2);
+            for (int y = groundY; y < groundY + airAbove; y++) level.setBlock(m.set(x, y, z), Blocks.AIR.defaultBlockState(), 2);
+        }
+        return new BlockPos(cx, groundY, cz);
+    }
+
+    private static boolean placeSig(GameTestHelper h, String feature, BlockPos at, long seed) {
+        var cf = h.getLevel().registryAccess().lookupOrThrow(Registries.CONFIGURED_FEATURE)
+                .getOrThrow(ResourceKey.create(Registries.CONFIGURED_FEATURE, Saxum.id("sig/" + feature))).value();
+        return cf.place(h.getLevel(), h.getLevel().getChunkSource().getGenerator(), RandomSource.create(seed), at);
+    }
+
+    /**
+     * Hoodoo houses on flat ground, placed on finished chunks: the house stands on the ground (rooms open at ground
+     * level over solid rock), and the ladder runs unbroken from the ground floor to the top floor, every rung held.
+     */
+    private static void hoodooHeights(GameTestHelper h) {
+        ServerLevel level = h.getLevel();
+        int groundY = 200;
+        for (int i = 0; i < 6; i++) {
+            BlockPos c = pad(h, i, groundY, 12, 30);
+            h.assertValueEqual(SaxumWorld.height(level, net.minecraft.world.level.levelgen.Heightmap.Types.OCEAN_FLOOR_WG, c.getX(), c.getZ()),
+                    groundY, "pad ground height");
+            h.assertTrue(placeSig(h, "hoodoo_houses", c.above(10), i + 1), "hoodoo " + i + " placed on flat ground");
+            h.assertTrue(level.getBlockState(c).isAir() && level.getBlockState(c.above()).isAir() && level.getBlockState(c.above(2)).isAir(),
+                    "hoodoo " + i + " ground room is open at ground level");
+            h.assertTrue(level.getBlockState(c.below()).isSolidRender(), "hoodoo " + i + " stands on solid ground");
+            int low = Integer.MAX_VALUE, high = Integer.MIN_VALUE, rungs = 0;
+            BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();
+            for (int x = -5; x <= 5; x++) for (int z = -5; z <= 5; z++) for (int y = -2; y < 25; y++) {
+                m.set(c.getX() + x, groundY + y, c.getZ() + z);
+                BlockState s = level.getBlockState(m);
+                if (!s.is(Blocks.LADDER)) continue;
+                h.assertTrue(s.canSurvive(level, m), "hoodoo " + i + " rung at " + m.toShortString() + " is held by the wall");
+                low = Math.min(low, m.getY());
+                high = Math.max(high, m.getY());
+                rungs++;
+            }
+            h.assertValueEqual(low, groundY, "hoodoo " + i + " ladder starts on the ground floor");
+            h.assertTrue(high >= groundY + com.oculifelis.saxum.world.HoodooShape.STOREY, "hoodoo " + i + " ladder reaches an upper floor");
+            h.assertValueEqual(rungs, high - low + 1, "hoodoo " + i + " ladder is one unbroken column");
+            com.mojang.logging.LogUtils.getLogger().info("Hoodoo house {}: ladder y {}..{} on ground {}", i, low, high, groundY);
+        }
+        h.succeed();
+    }
+
+    /** Sea stacks in shallow water beside land, placed on finished chunks: the foot sits on the sea floor and the top stands clear of the water. */
+    private static void seaStackHeights(GameTestHelper h) {
+        ServerLevel level = h.getLevel();
+        int sea = 200, seaFloor = 195;
+        Block rock = block("cretite"), rubble = block("cretite_cobble");
+        for (int i = 0; i < 6; i++) {
+            BlockPos c = pad(h, 10 + i, seaFloor, 16, 40);
+            BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();
+            for (int x = -16; x <= 16; x++) for (int z = -16; z <= 16; z++)
+                for (int y = seaFloor; y < sea; y++)
+                    level.setBlock(m.set(c.getX() + x, y, c.getZ() + z), x >= 9 ? Blocks.STONE.defaultBlockState() : Blocks.WATER.defaultBlockState(), 2);
+            h.assertTrue(placeSig(h, "sea_stacks", new BlockPos(c.getX(), sea + 10, c.getZ()), i + 1), "sea stack " + i + " placed in shallows");
+            BlockState foot = level.getBlockState(new BlockPos(c.getX(), seaFloor, c.getZ()));
+            h.assertTrue(foot.is(rock) || foot.is(rubble), "sea stack " + i + " foot on the sea floor, found " + foot);
+            h.assertTrue(level.getBlockState(new BlockPos(c.getX(), seaFloor - 1, c.getZ())).isSolidRender(), "sea stack " + i + " sea floor still solid");
+            int top = Integer.MIN_VALUE, bottom = Integer.MAX_VALUE;
+            for (int x = -6; x <= 6; x++) for (int z = -6; z <= 6; z++) for (int y = seaFloor - 4; y < sea + 30; y++) {
+                BlockState s = level.getBlockState(m.set(c.getX() + x, y, c.getZ() + z));
+                if (s.is(rock) || s.is(rubble)) {
+                    top = Math.max(top, y);
+                    bottom = Math.min(bottom, y);
+                }
+            }
+            h.assertTrue(top >= sea + 3, "sea stack " + i + " stands clear of the water, top " + top);
+            h.assertTrue(bottom >= seaFloor - 2, "sea stack " + i + " not sunk into the bed, bottom " + bottom);
+            com.mojang.logging.LogUtils.getLogger().info("Sea stack {}: rock y {}..{}, sea floor {}, sea {}", i, bottom, top, seaFloor, sea);
+        }
+        h.succeed();
+    }
+
+    /** Sablite spires on a cave floor below y 0: they find that floor and stand on it, rooted at most two blocks into it. */
+    private static void spireDeepFloor(GameTestHelper h) {
+        ServerLevel level = h.getLevel();
+        int floorY = level.getMinY() + 16;
+        h.assertTrue(floorY < 0, "test floor lies below y 0");
+        Block sablite = block("sablite");
+        for (int i = 0; i < 8; i++) {
+            BlockPos c = pad(h, 20 + i, floorY, 14, 48);
+            h.assertTrue(placeSig(h, "sablite_spires", c.above(12), i + 1), "spire " + i + " placed on the floor at y " + floorY);
+            int low = Integer.MAX_VALUE, nearCentre = 0;
+            BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();
+            for (int x = -14; x <= 14; x++) for (int z = -14; z <= 14; z++) for (int y = -4; y < 46; y++) {
+                BlockState s = level.getBlockState(m.set(c.getX() + x, floorY + y, c.getZ() + z));
+                if (y == 0 && Math.abs(x) <= 1 && Math.abs(z) <= 1 && !s.isAir() && !s.is(Blocks.STONE)) nearCentre++;
+                if (s.is(sablite)) low = Math.min(low, m.getY());
+            }
+            h.assertTrue(low >= floorY - 2 && low <= floorY, "spire " + i + " foot sits on the floor at y " + floorY + ", lowest block " + low);
+            h.assertTrue(nearCentre > 0, "spire " + i + " foot is at the placed column");
+            h.assertTrue(level.getBlockState(c.below()).isSolidRender(), "spire " + i + " floor under it is still solid");
+            com.mojang.logging.LogUtils.getLogger().info("Sablite spire {}: foot y {} on floor {}", i, low, floorY);
+        }
+        h.succeed();
+    }
+
     private static Block block(String path) {
         return BuiltInRegistries.BLOCK.getOptional(Saxum.id(path)).orElseThrow(() -> new IllegalStateException("missing block " + path));
     }
@@ -164,7 +353,11 @@ public final class SaxumGameTests {
         h.assertTrue(SaxumData.rockOf(block("polished_hearthrock")).isPresent(), "polished hearthrock is a rock");
         h.assertTrue(SaxumData.rockOf(block("verdine_brick_wall")).isPresent(), "verdine brick wall is a rock");
         h.assertTrue(SaxumData.rockOf(block("siphonite")).isPresent(), "siphonite is a rock");
-        h.assertTrue(SaxumData.provinceOres().isEmpty(), "metallurgy veins load only with metallurgy");
+        boolean metallurgy = net.neoforged.fml.ModList.get().isLoaded("metallurgy");
+        long metallurgyTables = SaxumData.provinceOres().keySet().stream().filter(k -> k.getPath().startsWith("metallurgy_")).count();
+        h.assertTrue(metallurgy || metallurgyTables == 0, "metallurgy veins load only with metallurgy");
+        long lodeTables = SaxumData.provinceOres().keySet().stream().filter(k -> k.getPath().startsWith("lodes_")).count();
+        h.assertValueEqual(lodeTables, com.oculifelis.saxum.SaxumConfig.on(com.oculifelis.saxum.SaxumConfig.Group.LODES) ? 8L : 0L, "lode tables");
         h.succeed();
     }
 
@@ -302,6 +495,12 @@ public final class SaxumGameTests {
         GeyserVentBlock.launch(pig, 0);
         h.assertTrue(pig.getDeltaMovement().y >= 1.5, "geyser throws the pig high");
         h.assertTrue(pig.fallDistance == 0.0, "fall distance reset");
+        h.assertTrue(GeyserVentBlock.throwable(pig), "the geyser throws living things");
+        h.assertTrue(!GeyserVentBlock.throwable(h.spawn(EntityType.ARMOR_STAND, rel.above(2))), "armor stands stay put");
+        for (int dy = 2; dy <= 12; dy++) h.setBlock(rel.above(dy), Blocks.AIR);   // clear whatever sits above the test platform
+        h.assertValueEqual(GeyserVentBlock.column(h.getLevel(), abs), GeyserVentBlock.COLUMN, "open column height");
+        h.setBlock(rel.above(4), Blocks.STONE);
+        h.assertValueEqual(GeyserVentBlock.column(h.getLevel(), abs), 3.0, "a ceiling ends the column");
         h.setBlock(rel.above(), Blocks.STONE);
         h.assertTrue(!GeyserVentBlock.open(h.getLevel(), abs), "a block on top caps the vent");
         h.succeed();
@@ -401,8 +600,8 @@ public final class SaxumGameTests {
                 "extra/fossil_cave", "extra/pitch_pockets", "extra/froth_stone_pockets", "extra/natalite_pockets", "extra/lepidite_pockets", "extra/lepidite_granite_pockets", "extra/sablite_masses", "extra/emerald")) {
             h.assertTrue(placed.get(ResourceKey.create(Registries.PLACED_FEATURE, Saxum.id(id))).isPresent(), "placed feature " + id);
         }
-        h.assertTrue(placed.get(ResourceKey.create(Registries.PLACED_FEATURE, Saxum.id("compat/metallurgy/manganese"))).isEmpty(),
-                "metallurgy features load only with metallurgy");
+        h.assertValueEqual(placed.get(ResourceKey.create(Registries.PLACED_FEATURE, Saxum.id("compat/metallurgy/manganese"))).isPresent(),
+                metallurgy(), "metallurgy features load with metallurgy and only then");
         boolean sulfur = BuiltInRegistries.BLOCK.containsKey(Identifier.withDefaultNamespace("sulfur"));
         h.assertValueEqual(placed.get(ResourceKey.create(Registries.PLACED_FEATURE, Saxum.id("compat/sulfur_ore"))).isPresent(), sulfur,
                 "sulfur ore follows the game's sulfur");

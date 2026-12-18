@@ -3,6 +3,10 @@
     {
       "type": "saxum:enabled",
       "group": "signature_faces"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "signature_formations"
     }
   ],
   "type": "saxum:spire",

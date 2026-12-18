@@ -1,4 +1,5 @@
 {
+  "toggle": "saxum:crystal_vaults",
   "biome": "saxum:crystal_vaults",
   "dimension": "minecraft:overworld",
   "climate": {

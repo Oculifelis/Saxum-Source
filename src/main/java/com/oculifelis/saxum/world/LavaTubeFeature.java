@@ -62,6 +62,11 @@ public class LavaTubeFeature extends Feature<LavaTubeFeature.Config> {
 
         // the centre line: walk both ways from the origin, turning slowly, never more than 22 blocks out
         int half = c.halfLength().sample(random);
+        // keep every block the tube touches (walls, nodules, skylight rim) inside the origin chunk and its neighbours,
+        // the only chunks a generating region can read and write
+        int margin = c.width().maxInclusive() + 3;
+        int chunkX = o.getX() & ~15, chunkZ = o.getZ() & ~15;
+        int minX = chunkX - 16 + margin, maxX = chunkX + 31 - margin, minZ = chunkZ - 16 + margin, maxZ = chunkZ + 31 - margin;
         float angle = random.nextFloat() * Mth.TWO_PI;
         List<double[]> line = new ArrayList<>();
         for (int dir = -1; dir <= 1; dir += 2) {
@@ -74,13 +79,14 @@ public class LavaTubeFeature extends Feature<LavaTubeFeature.Config> {
                 z += Mth.sin(a);
                 if (random.nextInt(6) == 0) y += random.nextBoolean() ? 1 : -1;
                 if (Math.abs(x - o.getX()) > 22 || Math.abs(z - o.getZ()) > 22) break;
+                int fx = Mth.floor(x), fz = Mth.floor(z);
+                if (fx < minX || fx > maxX || fz < minZ || fz > maxZ) break;
             }
         }
         int w = c.width().sample(random), h = c.height().sample(random);
 
         // carve: a flat-floored oval section around every point of the line, only through solid rock
         Set<BlockPos> air = new HashSet<>();
-        Set<BlockPos> floor = new HashSet<>();
         BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();
         for (double[] p : line) {
             int px = Mth.floor(p[0]), py = Mth.floor(p[1]), pz = Mth.floor(p[2]);
@@ -94,7 +100,6 @@ public class LavaTubeFeature extends Feature<LavaTubeFeature.Config> {
                         if (!carvable(level, m)) continue;
                         air.add(m.immutable());
                     }
-                    floor.add(new BlockPos(px + dx, py - 1, pz + dz));
                 }
             }
         }
@@ -142,8 +147,8 @@ public class LavaTubeFeature extends Feature<LavaTubeFeature.Config> {
         int x = Mth.floor(p[0]), z = Mth.floor(p[2]);
         int roof = Mth.floor(p[1]);
         while (air.contains(new BlockPos(x, roof + 1, z))) roof++;
-        int surface = height(level, Heightmap.Types.WORLD_SURFACE_WG, x, z);
-        int ocean = height(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z);
+        int surface = SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, x, z);
+        int ocean = SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z);
         if (surface != ocean || surface - roof > c.skylightDepth() || surface - roof < 3) return;
         BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();
         for (int y = roof + 1; y <= surface; y++) {
@@ -161,7 +166,7 @@ public class LavaTubeFeature extends Feature<LavaTubeFeature.Config> {
         for (int dx = -1; dx <= 1; dx++) {
             for (int dz = -1; dz <= 1; dz++) {
                 m.set(x + dx, floorY, z + dz);
-                if (level.getBlockState(m).isAir() && (dx == 0 && dz == 0 || random.nextBoolean())) {
+                if (!level.isOutsideBuildHeight(m) && level.getBlockState(m).isAir() && (dx == 0 && dz == 0 || random.nextBoolean())) {
                     level.setBlock(m, c.host(), 2);
                 }
             }
@@ -170,7 +175,7 @@ public class LavaTubeFeature extends Feature<LavaTubeFeature.Config> {
 
     private static boolean carvable(WorldGenLevel level, BlockPos p) {
         BlockState s = level.getBlockState(p);
-        if (s.isAir() || !s.getFluidState().isEmpty() || s.is(BlockTags.FEATURES_CANNOT_REPLACE)) return false;
+        if (s.isAir() || !s.getFluidState().isEmpty() || SaxumWorld.locked(level, p)) return false;
         if (!level.getFluidState(p.above()).isEmpty()) return false;
         for (Direction d : Direction.Plane.HORIZONTAL) {
             if (!level.getFluidState(p.relative(d)).isEmpty()) return false;
@@ -180,18 +185,12 @@ public class LavaTubeFeature extends Feature<LavaTubeFeature.Config> {
 
     /** Lava only goes where rock surrounds it below and on all four sides, so it never spills. */
     private static boolean contained(WorldGenLevel level, BlockPos q) {
+        if (SaxumWorld.locked(level, q)) return false;
         if (!level.getBlockState(q).isSolidRender() || !level.getBlockState(q.below()).isSolidRender()) return false;
         for (Direction d : Direction.Plane.HORIZONTAL) {
             BlockState n = level.getBlockState(q.relative(d));
             if (!n.isSolidRender() && !n.is(Blocks.LAVA)) return false;
         }
         return true;
-    }
-
-    /** Worldgen heightmaps exist only while a chunk generates; finished chunks keep the final ones. */
-    private static int height(WorldGenLevel level, Heightmap.Types wg, int x, int z) {
-        boolean done = level.getChunk(x >> 4, z >> 4) instanceof net.minecraft.world.level.chunk.LevelChunk;
-        Heightmap.Types t = !done ? wg : wg == Heightmap.Types.OCEAN_FLOOR_WG ? Heightmap.Types.OCEAN_FLOOR : Heightmap.Types.WORLD_SURFACE;
-        return level.getHeight(t, x, z);
     }
 }

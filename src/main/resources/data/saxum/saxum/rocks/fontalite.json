@@ -24,7 +24,17 @@
     "saxum:polished_fontalite_wall",
     "saxum:fontalite_brick_stairs",
     "saxum:fontalite_brick_slab",
-    "saxum:fontalite_brick_wall"
+    "saxum:fontalite_brick_wall",
+    "saxum:fontalite_column",
+    "saxum:fontalite_flared_column",
+    "saxum:fontalite_spire",
+    "saxum:fontalite_hex_column",
+    "saxum:fontalite_keystone",
+    "saxum:large_fontalite_bricks",
+    "saxum:fontalite_herringbone",
+    "saxum:fontalite_inlay",
+    "saxum:fontalite_grille",
+    "saxum:fontalite_frieze"
   ],
   "kind": "saxum.kind.sedimentary",
   "traits": [],

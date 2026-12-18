@@ -3,6 +3,10 @@
     {
       "type": "neoforge:mod_loaded",
       "modid": "metallurgy"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "metallurgy"
     }
   ],
   "feature": "saxum:compat/metallurgy/platinum",

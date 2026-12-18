@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "province": "saxum:old_shield",
+  "features": [
+    "saxum:lode/old_shield_iron"
+  ]
+}

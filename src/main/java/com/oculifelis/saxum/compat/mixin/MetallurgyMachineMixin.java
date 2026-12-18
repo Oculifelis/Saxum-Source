@@ -1,5 +1,6 @@
 package com.oculifelis.saxum.compat.mixin;
 
+import com.oculifelis.saxum.compat.MetallurgyFlux;
 import com.oculifelis.saxum.data.SaxumData;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -8,6 +9,8 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.storage.ValueInput;
+import net.minecraft.world.level.storage.ValueOutput;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;
 import org.spongepowered.asm.mixin.Shadow;
@@ -18,21 +21,19 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 /**
  * Metallurgy's crusher and alloyer, with rock around them. Heat-holding rock touching a machine speeds it by the
- * trait's value, like a furnace. Fluxing rock touching an alloyer adds one ingot to every fourth batch. Applies only
- * when Metallurgy is installed.
+ * trait's value, like a furnace. Fluxing rock touching an alloyer adds one ingot to every fourth finished batch.
+ * Applies only when Metallurgy is installed.
  */
 @Pseudo
 @Mixin(targets = "it.hurts.metallurgy_reforged.machine.MachineEntity", remap = false)
 public abstract class MetallurgyMachineMixin {
-    @Unique private static final int SAXUM_DONE = 140;
-    @Unique private static final int SAXUM_FLUX_EVERY = 4;
-
     @Shadow(remap = false) public int progress;
     @Shadow(remap = false) public int burnTime;
-    @Shadow(remap = false) public int fuelBoost;
     @Shadow(remap = false) public boolean alloy;
 
     @Unique private int saxum$before;
+    @Unique private int saxum$inputBefore;
+    @Unique private int saxum$outputBefore;
     @Unique private int saxum$check;
     @Unique private float saxum$heat;
     @Unique private boolean saxum$flux;
@@ -43,7 +44,10 @@ public abstract class MetallurgyMachineMixin {
 
     @Inject(method = "tick", at = @At("HEAD"), remap = false)
     private void saxum$head(CallbackInfo ci) {
+        Container c = (Container) (Object) this;
         saxum$before = progress;
+        saxum$inputBefore = c.getItem(0).getCount();
+        saxum$outputBefore = c.getItem(firstOutput()).getCount();
     }
 
     @Inject(method = "tick", at = @At("TAIL"), remap = false)
@@ -64,25 +68,33 @@ public abstract class MetallurgyMachineMixin {
             saxum$heat = heat;
             saxum$flux = flux;
         }
-        if (progress == 0 && saxum$before >= SAXUM_DONE - Math.max(1, fuelBoost)) {
-            if (alloy && saxum$flux && ++saxum$batches % SAXUM_FLUX_EVERY == 0) {
-                Container c = (Container) (Object) this;
-                for (int i = firstOutput(); i < c.getContainerSize(); i++) {
-                    ItemStack out = c.getItem(i);
-                    if (!out.isEmpty() && out.getCount() < out.getMaxStackSize()) {
-                        out.grow(1);
-                        self.setChanged();
-                        break;
-                    }
-                }
+        Container c = (Container) (Object) this;
+        ItemStack out = c.getItem(firstOutput());
+        if (MetallurgyFlux.batchFinished(saxum$inputBefore, c.getItem(0).getCount(), saxum$outputBefore, out.getCount())) {
+            if (alloy && saxum$flux && ++saxum$batches % MetallurgyFlux.EVERY == 0
+                    && out.getCount() < Math.min(64, out.getMaxStackSize())) {
+                out.grow(1);
+                self.setChanged();
             }
             return;
         }
-        if (saxum$heat <= 0 || burnTime <= 0 || progress <= 0 || progress >= SAXUM_DONE - 1) return;
+        // Metallurgy finishes a batch inside its own tick, so after it progress is always short of the end; one more
+        // tick of progress at most reaches it, and the batch then completes on Metallurgy's next tick.
+        if (saxum$heat <= 0 || burnTime <= 0 || !MetallurgyFlux.mayHeat(saxum$before, progress)) return;
         saxum$extra += saxum$heat;
         if (saxum$extra >= 1.0F) {
             saxum$extra -= 1.0F;
             progress++;
         }
+    }
+
+    @Inject(method = "saveAdditional", at = @At("TAIL"), remap = false)
+    private void saxum$save(ValueOutput tag, CallbackInfo ci) {
+        tag.putInt("saxum_flux_batches", saxum$batches);
+    }
+
+    @Inject(method = "loadAdditional", at = @At("TAIL"), remap = false)
+    private void saxum$load(ValueInput tag, CallbackInfo ci) {
+        saxum$batches = tag.getIntOr("saxum_flux_batches", 0);
     }
 }

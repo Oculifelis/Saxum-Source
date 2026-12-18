@@ -1,0 +1,75 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "type": "saxum:lode",
+  "config": {
+    "host": {
+      "predicate_type": "minecraft:block_match",
+      "block": "saxum:verdine"
+    },
+    "ore": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "minecraft:copper_ore"
+          },
+          "weight": 9
+        },
+        {
+          "data": {
+            "Name": "minecraft:emerald_ore"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "deep_ore": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "minecraft:deepslate_copper_ore"
+          },
+          "weight": 9
+        },
+        {
+          "data": {
+            "Name": "minecraft:deepslate_emerald_ore"
+          },
+          "weight": 1
+        }
+      ]
+    },
+    "ore_chance": 0.7,
+    "raw": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:raw_copper_block"
+      }
+    },
+    "raw_chance": 0.02,
+    "gangue": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:shinite"
+      }
+    },
+    "gangue_chance": 0.6,
+    "salt": 3,
+    "shape": {
+      "spacing": 64,
+      "min_length": 20,
+      "max_length": 60,
+      "min_thickness": 2.0,
+      "max_thickness": 4.0,
+      "chance": 0.5,
+      "min_y": -8,
+      "max_y": 76
+    }
+  }
+}

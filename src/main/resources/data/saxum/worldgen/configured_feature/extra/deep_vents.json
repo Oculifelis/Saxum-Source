@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "outcrops"
+    }
+  ],
   "type": "saxum:steam_vents",
   "config": {
     "vent": {

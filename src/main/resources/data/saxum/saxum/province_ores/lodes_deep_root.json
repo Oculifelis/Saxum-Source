@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "province": "saxum:deep_root",
+  "features": [
+    "saxum:lode/deep_root_redstone"
+  ]
+}

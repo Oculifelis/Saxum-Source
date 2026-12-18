@@ -8,6 +8,10 @@
     {
       "id": "saxum:tar_seep",
       "required": false
+    },
+    {
+      "id": "saxum:pebble_carpet",
+      "required": false
     }
   ]
 }

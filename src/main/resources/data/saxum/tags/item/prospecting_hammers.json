@@ -6,8 +6,17 @@
     "saxum:gold_prospecting_hammer",
     "saxum:diamond_prospecting_hammer",
     "saxum:netherite_prospecting_hammer",
-    "saxum:bronze_prospecting_hammer",
-    "saxum:brass_prospecting_hammer",
-    "saxum:steel_prospecting_hammer"
+    {
+      "id": "saxum:bronze_prospecting_hammer",
+      "required": false
+    },
+    {
+      "id": "saxum:brass_prospecting_hammer",
+      "required": false
+    },
+    {
+      "id": "saxum:steel_prospecting_hammer",
+      "required": false
+    }
   ]
 }

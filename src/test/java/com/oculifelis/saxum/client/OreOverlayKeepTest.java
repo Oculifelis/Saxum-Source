@@ -31,6 +31,10 @@ class OreOverlayKeepTest {
         assertTrue(OreOverlaySource.isStoneOre("deepslate_diamond_ore"));
         assertFalse(OreOverlaySource.isStoneOre("nether_gold_ore"));
         assertFalse(OreOverlaySource.isStoneOre("raw_iron_block"));
+        assertFalse(OreOverlaySource.isStoneOre("blackstone_gold_ore"));
+        assertFalse(OreOverlaySource.isStoneOre("tuff_copper_ore"));
+        assertFalse(OreOverlaySource.isStoneOre("basalt_iron_ore"));
+        assertTrue(OreOverlaySource.isStoneOre("tin_ore"));
     }
 
     @Test

@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "giant_crystals"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "feature": "saxum:lode/folded_belt_copper",
+  "placement": []
+}

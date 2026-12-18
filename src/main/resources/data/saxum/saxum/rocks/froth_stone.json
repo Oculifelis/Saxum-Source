@@ -24,7 +24,17 @@
     "saxum:polished_froth_stone_wall",
     "saxum:froth_stone_brick_stairs",
     "saxum:froth_stone_brick_slab",
-    "saxum:froth_stone_brick_wall"
+    "saxum:froth_stone_brick_wall",
+    "saxum:froth_stone_column",
+    "saxum:froth_stone_flared_column",
+    "saxum:froth_stone_spire",
+    "saxum:froth_stone_hex_column",
+    "saxum:froth_stone_keystone",
+    "saxum:large_froth_stone_bricks",
+    "saxum:froth_stone_herringbone",
+    "saxum:froth_stone_inlay",
+    "saxum:froth_stone_grille",
+    "saxum:froth_stone_frieze"
   ],
   "kind": "saxum.kind.igneous",
   "traits": [],

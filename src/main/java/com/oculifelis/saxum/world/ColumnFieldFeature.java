@@ -36,8 +36,8 @@ public class ColumnFieldFeature extends Feature<ColumnFieldFeature.Config> {
         RandomSource random = ctx.random();
         Config c = ctx.config();
         BlockPos o = ctx.origin();
-        int ground = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ());
-        if (ground != level.getHeight(Heightmap.Types.WORLD_SURFACE_WG, o.getX(), o.getZ())) return false;
+        int ground = SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ());
+        if (ground != SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, o.getX(), o.getZ())) return false;
         int r = c.radius().sample(random);
         int peak = c.height().sample(random);
         int n = 0;
@@ -47,8 +47,8 @@ public class ColumnFieldFeature extends Feature<ColumnFieldFeature.Config> {
                 float d = Mth.sqrt(dx * dx + dz * dz);
                 if (d > r + 0.3F || random.nextInt(7) == 0) continue;
                 int x = o.getX() + dx, z = o.getZ() + dz;
-                int g = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, x, z);
-                if (g != level.getHeight(Heightmap.Types.WORLD_SURFACE_WG, x, z) || Math.abs(g - ground) > 3) continue;
+                int g = SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z);
+                if (g != SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, x, z) || Math.abs(g - ground) > 3) continue;
                 int h = Math.max(1, peak - Math.round(d * 1.2F) + random.nextInt(3) - 1);
                 for (int k = 1; k <= 3; k++) {
                     m.set(x, g - k, z);

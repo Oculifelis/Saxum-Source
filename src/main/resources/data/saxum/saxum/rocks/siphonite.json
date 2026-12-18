@@ -24,7 +24,17 @@
     "saxum:polished_siphonite_wall",
     "saxum:siphonite_brick_stairs",
     "saxum:siphonite_brick_slab",
-    "saxum:siphonite_brick_wall"
+    "saxum:siphonite_brick_wall",
+    "saxum:siphonite_column",
+    "saxum:siphonite_flared_column",
+    "saxum:siphonite_spire",
+    "saxum:siphonite_hex_column",
+    "saxum:siphonite_keystone",
+    "saxum:large_siphonite_bricks",
+    "saxum:siphonite_herringbone",
+    "saxum:siphonite_inlay",
+    "saxum:siphonite_grille",
+    "saxum:siphonite_frieze"
   ],
   "kind": "saxum.kind.igneous",
   "traits": [],

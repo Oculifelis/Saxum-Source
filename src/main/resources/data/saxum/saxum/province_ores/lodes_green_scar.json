@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "province": "saxum:green_scar",
+  "features": [
+    "saxum:lode/green_scar_copper"
+  ]
+}

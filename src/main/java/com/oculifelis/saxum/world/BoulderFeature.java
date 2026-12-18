@@ -32,12 +32,14 @@ public class BoulderFeature extends Feature<NoneFeatureConfiguration> {
         int z = cp.getMinBlockZ() + 3 + random.nextInt(10);
         ProvinceDef p = SaxumData.derived().provinceList().get(SaxumWorld.provinceAt(level, map, x, z));
         if (p.boulderBlock().isEmpty() || random.nextDouble() >= p.boulderChance()) return false;
-        int y = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, x, z);
+        int y = SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z);
         BlockPos ground = new BlockPos(x, y - 1, z);
         BlockState below = level.getBlockState(ground);
         if (!below.is(BlockTags.DIRT) && !below.is(BlockTags.BASE_STONE_OVERWORLD) && !below.is(BlockTags.SAND)) return false;
         if (!level.getFluidState(ground.above()).isEmpty()) return false;
-        BlockState rock = BuiltInRegistries.BLOCK.getValue(p.boulderBlock().get()).defaultBlockState();
+        var block = BuiltInRegistries.BLOCK.getOptional(p.boulderBlock().get()).filter(b -> b != net.minecraft.world.level.block.Blocks.AIR);
+        if (block.isEmpty()) return false;   // unknown or disabled block id
+        BlockState rock = block.get().defaultBlockState();
         float r = 1.0F + random.nextFloat() * 1.2F;
         int ri = (int) Math.ceil(r);
         BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();

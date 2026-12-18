@@ -40,7 +40,8 @@
     "saxum:sig/pumice_rafts",
     "saxum:sig/terracite_terraces",
     "saxum:sig/spring_cones",
-    "saxum:sig/geysers"
+    "saxum:sig/geysers",
+    "saxum:sig/hoodoo_houses"
   ],
   "boulder_chance": 0.08,
   "boulder_block": "saxum:ashveil",

@@ -201,7 +201,6 @@ public final class SaxumBlocks {
     public static String shapeBase(String form, String rock) {
         return switch (form) {
             case "bricks" -> rock + "_brick";
-            case "tiles" -> rock + "_tile";
             default -> formId(form, rock);
         };
     }

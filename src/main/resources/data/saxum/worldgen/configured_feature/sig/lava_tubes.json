@@ -7,6 +7,10 @@
     {
       "type": "saxum:enabled",
       "group": "dripstone"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "landforms"
     }
   ],
   "type": "saxum:lava_tube",

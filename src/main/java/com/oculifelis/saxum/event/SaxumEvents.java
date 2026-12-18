@@ -22,12 +22,19 @@ public final class SaxumEvents {
     public static void onPickup(ItemEntityPickupEvent.Post event) {
         if (!(event.getPlayer() instanceof ServerPlayer sp)) return;
         ItemStack stack = event.getOriginalStack();
+        int count = picked(stack.getCount(), event.getCurrentStack().getCount());
+        if (count <= 0) return;
         for (Map.Entry<String, ? extends net.neoforged.neoforge.registries.DeferredItem<Item>> e : SaxumItems.SAMPLES.entrySet()) {
             if (stack.is(e.getValue().get())) {
-                addSamples(sp, e.getKey(), stack.getCount());
+                addSamples(sp, e.getKey(), count);
                 return;
             }
         }
+    }
+
+    /** How many items a pickup moved into the inventory: a full inventory may take only part of the stack. */
+    public static int picked(int original, int leftOnGround) {
+        return Math.max(0, original - leftOnGround);
     }
 
     /** Mobs tagged saxum:slick_rock_shy (slimes) never spawn on blocks tagged saxum:repels_slimes. */

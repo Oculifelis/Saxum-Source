@@ -24,7 +24,17 @@
     "saxum:polished_ashveil_wall",
     "saxum:ashveil_brick_stairs",
     "saxum:ashveil_brick_slab",
-    "saxum:ashveil_brick_wall"
+    "saxum:ashveil_brick_wall",
+    "saxum:ashveil_column",
+    "saxum:ashveil_flared_column",
+    "saxum:ashveil_spire",
+    "saxum:ashveil_hex_column",
+    "saxum:ashveil_keystone",
+    "saxum:large_ashveil_bricks",
+    "saxum:ashveil_herringbone",
+    "saxum:ashveil_inlay",
+    "saxum:ashveil_grille",
+    "saxum:ashveil_frieze"
   ],
   "kind": "saxum.kind.igneous",
   "traits": [

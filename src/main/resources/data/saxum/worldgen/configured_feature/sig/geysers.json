@@ -1,4 +1,29 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "signature_formations"
+    }
+  ],
   "type": "saxum:geyser",
-  "config": {}
+  "config": {
+    "rock": {
+      "Name": "saxum:terracite"
+    },
+    "accent": {
+      "Name": "saxum:polished_terracite"
+    },
+    "vent": {
+      "Name": "saxum:geyser_vent"
+    },
+    "heat": {
+      "Name": "minecraft:magma_block"
+    },
+    "pool": {
+      "Name": "minecraft:water",
+      "Properties": {
+        "level": "0"
+      }
+    }
+  }
 }

@@ -59,7 +59,7 @@ public class FindsFeature extends Feature<FindsFeature.Config> {
         Optional<Identifier> rock = SaxumData.rockOf(host.getBlock());
         if (rock.isEmpty()) return false;
         if (!level.getBlockState(pos.above()).isAir()) return false;
-        if (level.getBlockState(pos.below()).isAir()) return false;
+        if (level.isOutsideBuildHeight(pos.below()) || !level.getBlockState(pos.below()).isSolidRender()) return false; // gravel needs a solid floor
         Optional<FindsDef> finds = SaxumData.findsFor(rock.get());
         if (finds.isEmpty()) return false;
         level.setBlock(pos, Blocks.SUSPICIOUS_GRAVEL.defaultBlockState(), 2);

@@ -39,7 +39,8 @@
     "saxum:sig/karst_flowstone",
     "saxum:sig/rimstone_pools",
     "saxum:sig/chalk_dolines",
-    "saxum:sig/chalk_arches"
+    "saxum:sig/chalk_arches",
+    "saxum:sig/sea_stacks"
   ],
   "boulder_chance": 0.1,
   "boulder_block": "saxum:cretite",

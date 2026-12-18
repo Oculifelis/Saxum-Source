@@ -3,6 +3,10 @@
     {
       "type": "saxum:enabled",
       "group": "decor_sets"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "signature_formations"
     }
   ],
   "type": "saxum:column_field",

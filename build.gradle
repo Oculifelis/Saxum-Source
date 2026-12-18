@@ -47,6 +47,10 @@ dependencies {
     runtimeOnly "top.theillusivec4.curios:curios-neoforge:${curios_version}"
     testImplementation 'org.junit.jupiter:junit-jupiter:5.12.2'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    // -Pmetallurgy_jar=<path> puts Metallurgy on the GameTest server only, for the compat GameTests.
+    if (project.hasProperty('metallurgy_jar')) {
+        gametestRuntimeOnly files(project.property('metallurgy_jar'))
+    }
 }
 
 neoForge {

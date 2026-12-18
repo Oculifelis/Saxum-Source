@@ -51,8 +51,8 @@ public class HotSpringFeature extends Feature<HotSpringFeature.Config> {
             for (int dz = -r - 1; dz <= r + 1; dz++) {
                 int x = o.getX() + dx;
                 int z = o.getZ() + dz;
-                int h = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, x, z);
-                if (h != level.getHeight(Heightmap.Types.WORLD_SURFACE_WG, x, z)) return false;
+                int h = SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z);
+                if (h != SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, x, z)) return false;
                 lo = Math.min(lo, h);
                 hi = Math.max(hi, h);
             }

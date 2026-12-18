@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "province": "saxum:old_seabed",
+  "features": [
+    "saxum:lode/old_seabed_coal"
+  ]
+}

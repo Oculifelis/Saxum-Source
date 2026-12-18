@@ -40,6 +40,7 @@ public class LargeBrickBlock extends Block {
     @Override
     protected void onPlace(BlockState state, Level level, BlockPos pos, BlockState oldState, boolean movedByPiston) {
         super.onPlace(state, level, pos, oldState, movedByPiston);
+        if (level.isClientSide()) return;
         BlockState want = at(pos);
         if (state != want) level.setBlock(pos, want, Block.UPDATE_CLIENTS);
     }

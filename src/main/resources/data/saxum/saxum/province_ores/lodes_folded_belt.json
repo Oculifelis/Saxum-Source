@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "province": "saxum:folded_belt",
+  "features": [
+    "saxum:lode/folded_belt_copper"
+  ]
+}

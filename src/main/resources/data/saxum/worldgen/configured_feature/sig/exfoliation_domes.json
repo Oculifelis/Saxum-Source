@@ -1,4 +1,10 @@
 {
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "landforms"
+    }
+  ],
   "type": "saxum:landform",
   "config": {
     "shape": "dome",

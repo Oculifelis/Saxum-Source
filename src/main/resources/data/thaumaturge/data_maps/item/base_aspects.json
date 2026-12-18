@@ -10801,6 +10801,10 @@
         {
           "type": "neoforge:mod_loaded",
           "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "metallurgy"
         }
       ],
       "value": [
@@ -10823,6 +10827,10 @@
         {
           "type": "neoforge:mod_loaded",
           "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "metallurgy"
         }
       ],
       "value": [
@@ -10845,6 +10853,10 @@
         {
           "type": "neoforge:mod_loaded",
           "modid": "thaumaturge"
+        },
+        {
+          "type": "saxum:enabled",
+          "group": "metallurgy"
         }
       ],
       "value": [

@@ -5,6 +5,7 @@ import com.oculifelis.saxum.Saxum;
 import com.oculifelis.saxum.world.BandSampler;
 import com.oculifelis.saxum.world.ProvinceMap;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
@@ -79,7 +80,7 @@ public final class SaxumData {
         @Override
         protected void apply(Map<Identifier, T> map, ResourceManager manager, ProfilerFiller profiler) {
             synchronized (SaxumData.class) {
-                sink.accept(Map.copyOf(new TreeMap<>(map)));
+                sink.accept(Collections.unmodifiableMap(new TreeMap<>(map)));
                 derived = null;
             }
             Saxum.LOG.info("Loaded {} entries from {}", map.size(), folder);
@@ -109,7 +110,7 @@ public final class SaxumData {
     /** Every province ore table for a province, in id order. */
     public static List<ProvinceOresDef> oresFor(Identifier province) {
         List<ProvinceOresDef> out = new ArrayList<>();
-        for (ProvinceOresDef o : new TreeMap<>(provinceOres).values()) {
+        for (ProvinceOresDef o : provinceOres.values()) {
             if (o.province().equals(province)) out.add(o);
         }
         return out;
@@ -121,7 +122,7 @@ public final class SaxumData {
 
     /** The finds table for a rock, if any; the first by id wins when several name the same rock. */
     public static Optional<FindsDef> findsFor(Identifier rock) {
-        for (FindsDef f : new TreeMap<>(finds).values()) {
+        for (FindsDef f : finds.values()) {
             if (f.rock().equals(rock)) return Optional.of(f);
         }
         return Optional.empty();

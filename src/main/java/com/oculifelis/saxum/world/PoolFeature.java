@@ -54,10 +54,10 @@ public class PoolFeature extends Feature<PoolFeature.Config> {
                     break;
                 }
             }
-            if (y0 == Integer.MIN_VALUE || y0 >= level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ()) - 4) return false;
+            if (y0 == Integer.MIN_VALUE || y0 >= SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ()) - 4) return false;
         } else {
-            int ground = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ());
-            if (ground != level.getHeight(Heightmap.Types.WORLD_SURFACE_WG, o.getX(), o.getZ())) return false;
+            int ground = SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ());
+            if (ground != SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, o.getX(), o.getZ())) return false;
             if (!level.getBlockState(new BlockPos(o.getX(), ground - 1, o.getZ())).isSolidRender()) return false;
             y0 = ground - 1;
         }
@@ -87,7 +87,7 @@ public class PoolFeature extends Feature<PoolFeature.Config> {
                         if (!blocked(level, m) && !level.getBlockState(m).isAir()) level.setBlock(m, AIR, 2);
                     }
                     m.set(x, y - 1, z);
-                    if (!level.getBlockState(m).isSolidRender()) level.setBlock(m, c.rim().getState(level, random, m), 2);
+                    if (!blocked(level, m) && !level.getBlockState(m).isSolidRender()) level.setBlock(m, c.rim().getState(level, random, m), 2);
                 } else {
                     level.setBlock(m, c.rim().getState(level, random, m), 2);
                     m.set(x, y + 1, z);
@@ -105,6 +105,6 @@ public class PoolFeature extends Feature<PoolFeature.Config> {
     private static final BlockState AIR = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState();
 
     private static boolean blocked(WorldGenLevel level, BlockPos p) {
-        return level.isOutsideBuildHeight(p) || level.getBlockState(p).hasBlockEntity();
+        return SaxumWorld.locked(level, p);
     }
 }

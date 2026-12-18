@@ -22,6 +22,8 @@ import com.oculifelis.saxum.world.CoatFeature;
 import com.oculifelis.saxum.world.SteamVentFeature;
 import com.oculifelis.saxum.world.BoulderFeature;
 import com.oculifelis.saxum.world.ProvinceExtrasFeature;
+import com.oculifelis.saxum.world.FeatureGroups;
+import java.util.function.Supplier;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
@@ -37,47 +39,59 @@ public final class SaxumRegistries {
             DeferredRegister.create(Registries.LOOT_CONDITION_TYPE, Saxum.MODID);
 
     public static final DeferredHolder<Feature<?>, BandFeature> BANDS =
-            FEATURES.register("rock_bands", () -> new BandFeature(NoneFeatureConfiguration.CODEC));
+            feature("rock_bands", () -> new BandFeature(NoneFeatureConfiguration.CODEC));
     public static final DeferredHolder<Feature<?>, ProvinceExtrasFeature> PROVINCE_EXTRAS =
-            FEATURES.register("province_extras", () -> new ProvinceExtrasFeature(NoneFeatureConfiguration.CODEC));
+            feature("province_extras", () -> new ProvinceExtrasFeature(NoneFeatureConfiguration.CODEC));
     public static final DeferredHolder<Feature<?>, BoulderFeature> BOULDERS =
-            FEATURES.register("boulders", () -> new BoulderFeature(NoneFeatureConfiguration.CODEC));
+            feature("boulders", () -> new BoulderFeature(NoneFeatureConfiguration.CODEC));
     public static final DeferredHolder<Feature<?>, SpireFeature> SPIRE =
-            FEATURES.register("spire", () -> new SpireFeature(SpireFeature.Config.CODEC));
+            feature("spire", () -> new SpireFeature(SpireFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, HotSpringFeature> HOT_SPRING =
-            FEATURES.register("hot_spring", () -> new HotSpringFeature(HotSpringFeature.Config.CODEC));
+            feature("hot_spring", () -> new HotSpringFeature(HotSpringFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, CaveDressingFeature> CAVE_DRESSING =
-            FEATURES.register("cave_dressing", () -> new CaveDressingFeature(CaveDressingFeature.Config.CODEC));
+            feature("cave_dressing", () -> new CaveDressingFeature(CaveDressingFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, RockDripstoneFeature> ROCK_DRIPSTONE =
-            FEATURES.register("rock_dripstone", () -> new RockDripstoneFeature(RockDripstoneFeature.Config.CODEC));
+            feature("rock_dripstone", () -> new RockDripstoneFeature(RockDripstoneFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, SteamVentFeature> STEAM_VENTS =
-            FEATURES.register("steam_vents", () -> new SteamVentFeature(SteamVentFeature.Config.CODEC));
+            feature("steam_vents", () -> new SteamVentFeature(SteamVentFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, PipeFeature> PIPE =
-            FEATURES.register("pipe", () -> new PipeFeature(PipeFeature.Config.CODEC));
+            feature("pipe", () -> new PipeFeature(PipeFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, FindsFeature> FINDS =
-            FEATURES.register("finds", () -> new FindsFeature(FindsFeature.Config.CODEC));
+            feature("finds", () -> new FindsFeature(FindsFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, UraniumGlassFeature> URANIUM_GLASS =
-            FEATURES.register("uranium_glass", () -> new UraniumGlassFeature(UraniumGlassFeature.Config.CODEC));
+            feature("uranium_glass", () -> new UraniumGlassFeature(UraniumGlassFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, CoatFeature> COAT =
-            FEATURES.register("coat", () -> new CoatFeature(CoatFeature.Config.CODEC));
+            feature("coat", () -> new CoatFeature(CoatFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, SeamFeature> SEAM =
-            FEATURES.register("seam", () -> new SeamFeature(SeamFeature.Config.CODEC));
+            feature("seam", () -> new SeamFeature(SeamFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, PoolFeature> POOL =
-            FEATURES.register("pool", () -> new PoolFeature(PoolFeature.Config.CODEC));
+            feature("pool", () -> new PoolFeature(PoolFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, RaftFeature> RAFT =
-            FEATURES.register("raft", () -> new RaftFeature(RaftFeature.Config.CODEC));
+            feature("raft", () -> new RaftFeature(RaftFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, CurtainFeature> CURTAIN =
-            FEATURES.register("curtain", () -> new CurtainFeature(CurtainFeature.Config.CODEC));
+            feature("curtain", () -> new CurtainFeature(CurtainFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, ColumnFieldFeature> COLUMN_FIELD =
-            FEATURES.register("column_field", () -> new ColumnFieldFeature(ColumnFieldFeature.Config.CODEC));
+            feature("column_field", () -> new ColumnFieldFeature(ColumnFieldFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, LandformFeature> LANDFORM =
-            FEATURES.register("landform", () -> new LandformFeature(LandformFeature.Config.CODEC));
+            feature("landform", () -> new LandformFeature(LandformFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, GeyserFeature> GEYSER =
-            FEATURES.register("geyser", () -> new GeyserFeature(net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration.CODEC));
+            feature("geyser", () -> new GeyserFeature(GeyserFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, com.oculifelis.saxum.world.HoodooHouseFeature> HOODOO_HOUSE =
+            feature("hoodoo_house", () -> new com.oculifelis.saxum.world.HoodooHouseFeature(com.oculifelis.saxum.world.HoodooHouseFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, com.oculifelis.saxum.world.SeaStackFeature> SEA_STACK =
+            feature("sea_stack", () -> new com.oculifelis.saxum.world.SeaStackFeature(com.oculifelis.saxum.world.SeaStackFeature.Config.CODEC));
+    public static final DeferredHolder<Feature<?>, com.oculifelis.saxum.world.SablitePinnacleFeature> SABLITE_PINNACLE =
+            feature("sablite_pinnacle", () -> new com.oculifelis.saxum.world.SablitePinnacleFeature(com.oculifelis.saxum.world.SablitePinnacleFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, com.oculifelis.saxum.world.LavaTubeFeature> LAVA_TUBE =
-            FEATURES.register("lava_tube", () -> new com.oculifelis.saxum.world.LavaTubeFeature(com.oculifelis.saxum.world.LavaTubeFeature.Config.CODEC));
+            feature("lava_tube", () -> new com.oculifelis.saxum.world.LavaTubeFeature(com.oculifelis.saxum.world.LavaTubeFeature.Config.CODEC));
     public static final DeferredHolder<Feature<?>, com.oculifelis.saxum.world.CrystalSpearFeature> CRYSTAL_SPEAR =
-            FEATURES.register("crystal_spear", () -> new com.oculifelis.saxum.world.CrystalSpearFeature(com.oculifelis.saxum.world.CrystalSpearFeature.Config.CODEC));
+            feature("crystal_spear", () -> new com.oculifelis.saxum.world.CrystalSpearFeature(com.oculifelis.saxum.world.CrystalSpearFeature.Config.CODEC));
+    /** Registers a feature type only while one of its config groups is on (see {@link FeatureGroups}). */
+    private static <F extends Feature<?>> DeferredHolder<Feature<?>, F> feature(String name, Supplier<? extends F> f) {
+        if (FeatureGroups.wanted(name)) return FEATURES.register(name, f);
+        return DeferredHolder.create(Registries.FEATURE, Saxum.id(name));
+    }
+
     public static final DeferredHolder<MapCodec<? extends LootItemCondition>, MapCodec<TraitChanceCondition>> TRAIT_CHANCE =
             LOOT_CONDITIONS.register("trait_chance", () -> TraitChanceCondition.MAP_CODEC);
 

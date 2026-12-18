@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "province": "saxum:chalk_downs",
+  "features": [
+    "saxum:lode/chalk_downs_coal"
+  ]
+}

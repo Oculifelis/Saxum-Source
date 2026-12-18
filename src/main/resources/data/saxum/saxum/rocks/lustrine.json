@@ -24,7 +24,17 @@
     "saxum:polished_lustrine_wall",
     "saxum:lustrine_brick_stairs",
     "saxum:lustrine_brick_slab",
-    "saxum:lustrine_brick_wall"
+    "saxum:lustrine_brick_wall",
+    "saxum:lustrine_column",
+    "saxum:lustrine_flared_column",
+    "saxum:lustrine_spire",
+    "saxum:lustrine_hex_column",
+    "saxum:lustrine_keystone",
+    "saxum:large_lustrine_bricks",
+    "saxum:lustrine_herringbone",
+    "saxum:lustrine_inlay",
+    "saxum:lustrine_grille",
+    "saxum:lustrine_frieze"
   ],
   "kind": "saxum.kind.metamorphic",
   "traits": [],

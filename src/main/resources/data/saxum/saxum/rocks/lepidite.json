@@ -24,7 +24,17 @@
     "saxum:polished_lepidite_wall",
     "saxum:lepidite_brick_stairs",
     "saxum:lepidite_brick_slab",
-    "saxum:lepidite_brick_wall"
+    "saxum:lepidite_brick_wall",
+    "saxum:lepidite_column",
+    "saxum:lepidite_flared_column",
+    "saxum:lepidite_spire",
+    "saxum:lepidite_hex_column",
+    "saxum:lepidite_keystone",
+    "saxum:large_lepidite_bricks",
+    "saxum:lepidite_herringbone",
+    "saxum:lepidite_inlay",
+    "saxum:lepidite_grille",
+    "saxum:lepidite_frieze"
   ],
   "kind": "saxum.kind.igneous",
   "traits": [

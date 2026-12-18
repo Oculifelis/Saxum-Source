@@ -1,0 +1,57 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "giant_crystals"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "type": "saxum:lode",
+  "config": {
+    "host": {
+      "predicate_type": "minecraft:block_match",
+      "block": "saxum:schizolith"
+    },
+    "ore": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:copper_ore"
+      }
+    },
+    "deep_ore": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:deepslate_copper_ore"
+      }
+    },
+    "ore_chance": 0.7,
+    "raw": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:raw_copper_block"
+      }
+    },
+    "raw_chance": 0.02,
+    "gangue": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:pyrite_crystal"
+      }
+    },
+    "gangue_chance": 0.6,
+    "salt": 4,
+    "shape": {
+      "spacing": 64,
+      "min_length": 20,
+      "max_length": 60,
+      "min_thickness": 2.0,
+      "max_thickness": 4.0,
+      "chance": 0.5,
+      "min_y": -18,
+      "max_y": 76
+    }
+  }
+}

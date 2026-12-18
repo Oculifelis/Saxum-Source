@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "type": "saxum:lode",
+  "config": {
+    "host": {
+      "predicate_type": "minecraft:block_match",
+      "block": "saxum:ashveil"
+    },
+    "ore": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:gold_ore"
+      }
+    },
+    "ore_chance": 0.7,
+    "raw": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:raw_gold_block"
+      }
+    },
+    "raw_chance": 0.015,
+    "gangue": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "saxum:terracite"
+      }
+    },
+    "gangue_chance": 0.6,
+    "salt": 6,
+    "shape": {
+      "spacing": 64,
+      "min_length": 20,
+      "max_length": 60,
+      "min_thickness": 2.0,
+      "max_thickness": 4.0,
+      "chance": 0.4,
+      "min_y": 22,
+      "max_y": 96
+    }
+  }
+}

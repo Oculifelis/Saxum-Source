@@ -24,7 +24,17 @@
     "saxum:polished_vittalite_wall",
     "saxum:vittalite_brick_stairs",
     "saxum:vittalite_brick_slab",
-    "saxum:vittalite_brick_wall"
+    "saxum:vittalite_brick_wall",
+    "saxum:vittalite_column",
+    "saxum:vittalite_flared_column",
+    "saxum:vittalite_spire",
+    "saxum:vittalite_hex_column",
+    "saxum:vittalite_keystone",
+    "saxum:large_vittalite_bricks",
+    "saxum:vittalite_herringbone",
+    "saxum:vittalite_inlay",
+    "saxum:vittalite_grille",
+    "saxum:vittalite_frieze"
   ],
   "kind": "saxum.kind.metamorphic",
   "traits": [

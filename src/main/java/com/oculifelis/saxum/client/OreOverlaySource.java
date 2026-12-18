@@ -35,9 +35,16 @@ public final class OreOverlaySource implements SpriteSource {
         return Saxum.id("ore_overlay/" + oreSprite.getNamespace() + "/" + oreSprite.getPath());
     }
 
-    /** Whether an ore name sits in overworld stone. Nether and end ores are left alone. */
+    /** Host words that mean an ore does not sit in plain stone or deepslate, so the stone cut-out would not fit it. */
+    private static final java.util.List<String> OTHER_HOSTS = java.util.List.of("nether", "end_", "blackstone", "basalt",
+            "tuff", "granite", "diorite", "andesite", "calcite", "sandstone", "gravel", "sand_", "dirt", "netherrack",
+            "obsidian", "dripstone", "mud", "clay", "soul", "ice", "snow", "terracotta", "cobble");
+
+    /** Whether an ore name sits in overworld stone or deepslate. Ores in any other host rock are left alone. */
     public static boolean isStoneOre(String name) {
-        return name.endsWith("_ore") && !name.contains("nether") && !name.contains("end_");
+        if (!name.endsWith("_ore")) return false;
+        for (String host : OTHER_HOSTS) if (name.contains(host)) return false;
+        return true;
     }
 
     @Override

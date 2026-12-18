@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "saxum:ember_lichen",
+      "required": false
+    },
+    {
+      "id": "saxum:pulse_lichen",
+      "required": false
+    }
+  ]
+}

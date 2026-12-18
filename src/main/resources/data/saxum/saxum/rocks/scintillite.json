@@ -24,7 +24,17 @@
     "saxum:polished_scintillite_wall",
     "saxum:scintillite_brick_stairs",
     "saxum:scintillite_brick_slab",
-    "saxum:scintillite_brick_wall"
+    "saxum:scintillite_brick_wall",
+    "saxum:scintillite_column",
+    "saxum:scintillite_flared_column",
+    "saxum:scintillite_spire",
+    "saxum:scintillite_hex_column",
+    "saxum:scintillite_keystone",
+    "saxum:large_scintillite_bricks",
+    "saxum:scintillite_herringbone",
+    "saxum:scintillite_inlay",
+    "saxum:scintillite_grille",
+    "saxum:scintillite_frieze"
   ],
   "kind": "saxum.kind.metamorphic",
   "traits": [

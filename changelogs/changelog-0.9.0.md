@@ -1,0 +1,3 @@
+- Added hoodoo houses, hollow Ashveil towers with ladders, windows and a loot chest, in the Ash Fields
+- Added sea stacks, chalk pillars standing in shallow water off Chalk Downs shores
+- Added Sablite spires with gold and quartz veins across the Nether floor, in small, medium and large sizes

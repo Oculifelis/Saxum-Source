@@ -120,7 +120,7 @@ public final class HostRockModel implements DynamicBlockStateModel {
     static BakedQuad remap(BakedQuad q, TextureAtlasSprite from, TextureAtlasSprite to) {
         BakedQuad.MaterialInfo mi = q.materialInfo();
         BakedQuad.MaterialInfo info = new BakedQuad.MaterialInfo(to, ChunkSectionLayer.CUTOUT, Sheets.cutoutBlockItemSheet(),
-                -1, mi.shade(), mi.lightEmission(), mi.ambientOcclusion());
+                mi.tintIndex(), mi.shade(), mi.lightEmission(), mi.ambientOcclusion());
         return new BakedQuad(q.position0(), q.position1(), q.position2(), q.position3(),
                 uv(q.packedUV0(), from, to), uv(q.packedUV1(), from, to), uv(q.packedUV2(), from, to), uv(q.packedUV3(), from, to),
                 q.direction(), info, q.bakedNormals(), q.bakedColors());

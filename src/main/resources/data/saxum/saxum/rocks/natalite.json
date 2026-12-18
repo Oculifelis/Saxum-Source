@@ -24,7 +24,17 @@
     "saxum:polished_natalite_wall",
     "saxum:natalite_brick_stairs",
     "saxum:natalite_brick_slab",
-    "saxum:natalite_brick_wall"
+    "saxum:natalite_brick_wall",
+    "saxum:natalite_column",
+    "saxum:natalite_flared_column",
+    "saxum:natalite_spire",
+    "saxum:natalite_hex_column",
+    "saxum:natalite_keystone",
+    "saxum:large_natalite_bricks",
+    "saxum:natalite_herringbone",
+    "saxum:natalite_inlay",
+    "saxum:natalite_grille",
+    "saxum:natalite_frieze"
   ],
   "kind": "saxum.kind.igneous",
   "traits": [],

@@ -24,7 +24,17 @@
     "saxum:polished_sablite_wall",
     "saxum:sablite_brick_stairs",
     "saxum:sablite_brick_slab",
-    "saxum:sablite_brick_wall"
+    "saxum:sablite_brick_wall",
+    "saxum:sablite_column",
+    "saxum:sablite_flared_column",
+    "saxum:sablite_spire",
+    "saxum:sablite_hex_column",
+    "saxum:sablite_keystone",
+    "saxum:large_sablite_bricks",
+    "saxum:sablite_herringbone",
+    "saxum:sablite_inlay",
+    "saxum:sablite_grille",
+    "saxum:sablite_frieze"
   ],
   "kind": "saxum.kind.metamorphic",
   "traits": [

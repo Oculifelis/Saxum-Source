@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "lodes"
+    }
+  ],
+  "province": "saxum:marble_hollow",
+  "features": [
+    "saxum:lode/marble_hollow_lapis"
+  ]
+}

@@ -24,7 +24,17 @@
     "saxum:polished_schizolith_wall",
     "saxum:schizolith_brick_stairs",
     "saxum:schizolith_brick_slab",
-    "saxum:schizolith_brick_wall"
+    "saxum:schizolith_brick_wall",
+    "saxum:schizolith_column",
+    "saxum:schizolith_flared_column",
+    "saxum:schizolith_spire",
+    "saxum:schizolith_hex_column",
+    "saxum:schizolith_keystone",
+    "saxum:large_schizolith_bricks",
+    "saxum:schizolith_herringbone",
+    "saxum:schizolith_inlay",
+    "saxum:schizolith_grille",
+    "saxum:schizolith_frieze"
   ],
   "kind": "saxum.kind.metamorphic",
   "traits": [

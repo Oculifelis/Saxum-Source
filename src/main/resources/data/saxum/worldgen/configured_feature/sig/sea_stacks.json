@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "landforms"
+    }
+  ],
+  "type": "saxum:sea_stack",
+  "config": {
+    "rock": {
+      "Name": "saxum:cretite"
+    },
+    "rubble": {
+      "Name": "saxum:cretite_cobble"
+    },
+    "turf": {
+      "Name": "minecraft:grass_block"
+    },
+    "plant": {
+      "Name": "minecraft:short_grass"
+    }
+  }
+}

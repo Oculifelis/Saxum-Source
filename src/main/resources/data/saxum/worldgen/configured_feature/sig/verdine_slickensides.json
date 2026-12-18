@@ -3,6 +3,10 @@
     {
       "type": "saxum:enabled",
       "group": "glowing_rocks"
+    },
+    {
+      "type": "saxum:enabled",
+      "group": "signature_formations"
     }
   ],
   "type": "saxum:coat",

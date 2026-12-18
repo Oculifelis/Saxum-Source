@@ -24,7 +24,17 @@
     "saxum:polished_verdine_wall",
     "saxum:verdine_brick_stairs",
     "saxum:verdine_brick_slab",
-    "saxum:verdine_brick_wall"
+    "saxum:verdine_brick_wall",
+    "saxum:verdine_column",
+    "saxum:verdine_flared_column",
+    "saxum:verdine_spire",
+    "saxum:verdine_hex_column",
+    "saxum:verdine_keystone",
+    "saxum:large_verdine_bricks",
+    "saxum:verdine_herringbone",
+    "saxum:verdine_inlay",
+    "saxum:verdine_grille",
+    "saxum:verdine_frieze"
   ],
   "kind": "saxum.kind.metamorphic",
   "traits": [

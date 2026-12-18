@@ -39,8 +39,8 @@ public class SteamVentFeature extends Feature<SteamVentFeature.Config> {
         Config c = ctx.config();
         BlockPos o = ctx.origin();
         if (c.surface()) {
-            int y = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ());
-            if (y != level.getHeight(Heightmap.Types.WORLD_SURFACE_WG, o.getX(), o.getZ())) return false;
+            int y = SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ());
+            if (y != SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, o.getX(), o.getZ())) return false;
             BlockPos ground = new BlockPos(o.getX(), y - 1, o.getZ());
             if (!level.getBlockState(ground).isSolidRender()) return false;
             set(level, random, c, ground);
@@ -56,7 +56,7 @@ public class SteamVentFeature extends Feature<SteamVentFeature.Config> {
             m.set(x0 + 2 + random.nextInt(12), lo + random.nextInt(hi - lo), z0 + 2 + random.nextInt(12));
             if (!level.getBlockState(m).isAir()) continue;
             BlockPos ground = m.below();
-            if (!level.getBlockState(ground).isSolidRender()) continue;
+            if (!level.getBlockState(ground).isSolidRender() || SaxumWorld.locked(level, ground)) continue;
             set(level, random, c, ground);
             return true;
         }
@@ -67,9 +67,9 @@ public class SteamVentFeature extends Feature<SteamVentFeature.Config> {
         level.setBlock(ground, c.vent(), 2);
         for (Direction d : Direction.Plane.HORIZONTAL) {
             BlockPos p = ground.relative(d);
-            if (level.getBlockState(p).isSolidRender()) level.setBlock(p, c.rim().getState(level, random, p), 2);
+            if (level.getBlockState(p).isSolidRender() && !SaxumWorld.locked(level, p)) level.setBlock(p, c.rim().getState(level, random, p), 2);
         }
         BlockPos under = ground.below();
-        if (level.getBlockState(under).isSolidRender()) level.setBlock(under, c.rim().getState(level, random, under), 2);
+        if (level.getBlockState(under).isSolidRender() && !SaxumWorld.locked(level, under)) level.setBlock(under, c.rim().getState(level, random, under), 2);
     }
 }

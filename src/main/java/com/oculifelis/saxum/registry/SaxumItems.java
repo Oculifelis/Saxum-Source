@@ -2,6 +2,7 @@ package com.oculifelis.saxum.registry;
 
 import com.oculifelis.saxum.Saxum;
 import com.oculifelis.saxum.item.FieldJournalItem;
+import com.oculifelis.saxum.SaxumConfig;
 import com.oculifelis.saxum.item.ProspectingHammerItem;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -67,6 +68,7 @@ public final class SaxumItems {
 
     static {
         for (Hammer h : HAMMERS) {
+            if (!switchedOn(h)) continue;
             HAMMER_ITEMS.put(h.name(), ITEMS.registerItem(h.name() + "_prospecting_hammer",
                     p -> new ProspectingHammerItem(h.readout(), p), () -> {
                         Item.Properties p = new Item.Properties().pickaxe(h.material(), 1.0F, -2.8F);
@@ -88,8 +90,13 @@ public final class SaxumItems {
     public static final DeferredItem<FieldJournalItem> FIELD_JOURNAL = ITEMS.registerItem("field_journal",
             FieldJournalItem::new, () -> new Item.Properties().stacksTo(1));
 
+    /** Compat hammers register only while their compat group is on. */
+    private static boolean switchedOn(Hammer h) {
+        return !METALLURGY.equals(h.mod()) || SaxumConfig.on(SaxumConfig.Group.METALLURGY);
+    }
+
     public static boolean available(Hammer h) {
-        return h.mod() == null || ModList.get().isLoaded(h.mod());
+        return switchedOn(h) && (h.mod() == null || ModList.get().isLoaded(h.mod()));
     }
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = TABS.register("main", () -> CreativeModeTab.builder()

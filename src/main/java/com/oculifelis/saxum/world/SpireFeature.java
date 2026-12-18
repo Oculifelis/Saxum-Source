@@ -43,8 +43,8 @@ public class SpireFeature extends Feature<SpireFeature.Config> {
         RandomSource random = ctx.random();
         Config c = ctx.config();
         BlockPos o = ctx.origin();
-        int ground = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ());
-        if (ground != level.getHeight(Heightmap.Types.WORLD_SURFACE_WG, o.getX(), o.getZ())) return false;
+        int ground = SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, o.getX(), o.getZ());
+        if (ground != SaxumWorld.height(level, Heightmap.Types.WORLD_SURFACE_WG, o.getX(), o.getZ())) return false;
         BlockState below = level.getBlockState(new BlockPos(o.getX(), ground - 1, o.getZ()));
         if (!below.isSolidRender()) return false;
         int height = c.height().sample(random);
@@ -91,7 +91,7 @@ public class SpireFeature extends Feature<SpireFeature.Config> {
                     float d = (float) Math.sqrt(dx * dx + dz * dz);
                     if (d > hr || random.nextFloat() > 1.0F - d / hr * 0.7F) continue;
                     int x = o.getX() + dx, z = o.getZ() + dz;
-                    int g = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, x, z) - 1;
+                    int g = SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z) - 1;
                     m.set(x, g, z);
                     BlockState here = level.getBlockState(m);
                     if (!here.isSolidRender() || here.hasBlockEntity() || Math.abs(g - ground) > 4) continue;

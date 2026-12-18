@@ -100,13 +100,18 @@ public class RockDripstoneFeature extends Feature<RockDripstoneFeature.Config> {
      */
     public static int column(WorldGenLevel level, BlockPos start, Direction tip, RockDripstoneBlock d, int want) {
         int len = 0;
-        while (len < want && level.getBlockState(start.relative(tip, len)).isAir()) len++;
-        if (len < want && len > 0 && !level.getBlockState(start.relative(tip, len)).isAir()) len--; // leave a gap before rock
+        while (len < want && open(level, start.relative(tip, len))) len++;
+        if (len < want && len > 0 && !open(level, start.relative(tip, len))) len--; // leave a gap before rock or the world's edge
         if (len <= 0) return 0;
         DripstoneThickness[] parts = COLUMN[len - 1];
         for (int i = 0; i < len; i++) {
             level.setBlock(start.relative(tip, i), d.part(tip, parts[i]), 2);
         }
         return len;
+    }
+
+    /** Air inside the world; the void air past the top and bottom also reads as air. */
+    private static boolean open(WorldGenLevel level, BlockPos p) {
+        return !level.isOutsideBuildHeight(p) && level.getBlockState(p).isAir();
     }
 }

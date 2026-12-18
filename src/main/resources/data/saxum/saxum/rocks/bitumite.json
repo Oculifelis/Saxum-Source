@@ -24,7 +24,17 @@
     "saxum:polished_bitumite_wall",
     "saxum:bitumite_brick_stairs",
     "saxum:bitumite_brick_slab",
-    "saxum:bitumite_brick_wall"
+    "saxum:bitumite_brick_wall",
+    "saxum:bitumite_column",
+    "saxum:bitumite_flared_column",
+    "saxum:bitumite_spire",
+    "saxum:bitumite_hex_column",
+    "saxum:bitumite_keystone",
+    "saxum:large_bitumite_bricks",
+    "saxum:bitumite_herringbone",
+    "saxum:bitumite_inlay",
+    "saxum:bitumite_grille",
+    "saxum:bitumite_frieze"
   ],
   "kind": "saxum.kind.sedimentary",
   "traits": [

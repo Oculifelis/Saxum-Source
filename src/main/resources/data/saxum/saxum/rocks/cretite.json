@@ -24,7 +24,17 @@
     "saxum:polished_cretite_wall",
     "saxum:cretite_brick_stairs",
     "saxum:cretite_brick_slab",
-    "saxum:cretite_brick_wall"
+    "saxum:cretite_brick_wall",
+    "saxum:cretite_column",
+    "saxum:cretite_flared_column",
+    "saxum:cretite_spire",
+    "saxum:cretite_hex_column",
+    "saxum:cretite_keystone",
+    "saxum:large_cretite_bricks",
+    "saxum:cretite_herringbone",
+    "saxum:cretite_inlay",
+    "saxum:cretite_grille",
+    "saxum:cretite_frieze"
   ],
   "kind": "saxum.kind.sedimentary",
   "traits": [

@@ -41,7 +41,7 @@ public class PipeFeature extends Feature<PipeFeature.Config> {
         int x = (ctx.origin().getX() & ~15) + 4 + random.nextInt(8);
         int z = (ctx.origin().getZ() & ~15) + 4 + random.nextInt(8);
         int bottom = Math.max(c.minY(), level.getMinY() + 1);
-        int top = level.getHeight(Heightmap.Types.OCEAN_FLOOR_WG, x, z) - c.belowSurface();
+        int top = SaxumWorld.height(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z) - c.belowSurface();
         if (top <= bottom + 8) return false;
         BlockPos.MutableBlockPos m = new BlockPos.MutableBlockPos();
         double wx = 0;

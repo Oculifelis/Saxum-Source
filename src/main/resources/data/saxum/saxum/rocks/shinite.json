@@ -24,7 +24,17 @@
     "saxum:polished_shinite_wall",
     "saxum:shinite_brick_stairs",
     "saxum:shinite_brick_slab",
-    "saxum:shinite_brick_wall"
+    "saxum:shinite_brick_wall",
+    "saxum:shinite_column",
+    "saxum:shinite_flared_column",
+    "saxum:shinite_spire",
+    "saxum:shinite_hex_column",
+    "saxum:shinite_keystone",
+    "saxum:large_shinite_bricks",
+    "saxum:shinite_herringbone",
+    "saxum:shinite_inlay",
+    "saxum:shinite_grille",
+    "saxum:shinite_frieze"
   ],
   "kind": "saxum.kind.metamorphic",
   "traits": [

@@ -25,7 +25,17 @@
     "saxum:guttalite_brick_stairs",
     "saxum:guttalite_brick_slab",
     "saxum:guttalite_brick_wall",
-    "saxum:guttalite_fossil"
+    "saxum:guttalite_fossil",
+    "saxum:guttalite_column",
+    "saxum:guttalite_flared_column",
+    "saxum:guttalite_spire",
+    "saxum:guttalite_hex_column",
+    "saxum:guttalite_keystone",
+    "saxum:large_guttalite_bricks",
+    "saxum:guttalite_herringbone",
+    "saxum:guttalite_inlay",
+    "saxum:guttalite_grille",
+    "saxum:guttalite_frieze"
   ],
   "kind": "saxum.kind.sedimentary",
   "traits": [

@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "saxum:enabled",
+      "group": "signature_formations"
+    }
+  ],
+  "type": "saxum:hoodoo_house",
+  "config": {
+    "rock": {
+      "Name": "saxum:ashveil"
+    },
+    "cobble": {
+      "Name": "saxum:ashveil_cobble"
+    },
+    "cap": {
+      "Name": "saxum:hearthrock"
+    },
+    "door": {
+      "Name": "minecraft:spruce_door"
+    },
+    "ladder": {
+      "Name": "minecraft:ladder"
+    },
+    "chest": {
+      "Name": "minecraft:chest"
+    },
+    "lantern": {
+      "Name": "minecraft:lantern"
+    }
+  }
+}

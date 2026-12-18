@@ -51,9 +51,9 @@ public class ProvinceExtrasFeature extends Feature<NoneFeatureConfiguration> {
             if (f.isPresent()) any |= f.get().value().place(level, ctx.chunkGenerator(), random, origin);
         }
         if (p.fossilBlock().isPresent() && p.fossilHost().isPresent() && random.nextDouble() < p.fossilChance()) {
-            Block fossil = BuiltInRegistries.BLOCK.getValue(p.fossilBlock().get());
-            Block host = BuiltInRegistries.BLOCK.getValue(p.fossilHost().get());
-            any |= placeFossils(level, random, cp, fossil.defaultBlockState(), host);
+            var fossil = BuiltInRegistries.BLOCK.getOptional(p.fossilBlock().get()).filter(b -> b != net.minecraft.world.level.block.Blocks.AIR);
+            var host = BuiltInRegistries.BLOCK.getOptional(p.fossilHost().get()).filter(b -> b != net.minecraft.world.level.block.Blocks.AIR);
+            if (fossil.isPresent() && host.isPresent()) any |= placeFossils(level, random, cp, fossil.get().defaultBlockState(), host.get());
         }
         return any;
     }

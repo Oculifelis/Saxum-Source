@@ -2,6 +2,10 @@
   "neoforge:conditions": [
     {
       "type": "saxum:enabled",
+      "group": "crystal_spears"
+    },
+    {
+      "type": "saxum:enabled",
       "group": "giant_crystals"
     }
   ],
